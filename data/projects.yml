@@ -15,23 +15,28 @@
 # Hands
 - {repo: spyjacob/steam-frame-hand-tracking, provides: [hands], note: "Optical hand tracking for PC streaming"}
 - {repo: eyfeldb/frame-hands, provides: [hands, input], runs_on: headset, note: "Experimental hand tracking with SteamVR input"}
+- {repo: wassan0330/frame-finger-correction, provides: [input], runs_on: headset, note: "Per-finger dead zones for controller finger curl (Japanese README, English UI)"}
 - {repo: CreoleVR/QuestLHSync, provides: [input], note: "Aligns Lighthouse trackers and controllers to the Frame's tracking"}
 - {repo: Rulez777/FramePicoTracker, provides: [input], note: "Research on using PICO body trackers with the Frame"}
 
 # Eyes and face
+- {repo: Shark1nat0r/frame-eyecal, provides: [eyes, tooling], runs_on: headset, note: "Eye-tracking calibration by hand, and an accuracy test"}
 - {repo: konsti219/frameeyeosc, provides: [eyes], note: "Eye-tracking data over OSC"}
 - {repo: sasaken1102r/frameeyeosc, provides: [eyes, face], note: "frameeyeosc fork: gaze, eyelids, pupils over OSC, LiveLink and a VRCFT module"}
 - {repo: hakumaguro/vrcft-steam-frame, provides: [eyes, face], note: "VRCFaceTracking module with a tuning tool"}
 - {repo: miyu0-bit/frameeye-helper, provides: [eyes, tooling], note: "Installer for frameeyeosc"}
 - {repo: Project-Babble/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Eye and mouth expressions on the headset, into VRCFaceTracking"}
+- {repo: Vamprigamer005/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Babble Frame Runtime fork: the HTC Vive Facial Tracker as the mouth camera"}
+- {repo: finaea/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Babble Frame Runtime fork: adds squint, gaze smoothing and blink hold"}
 - {repo: huntergcook/SquintThru, provides: [eyes, passthrough], note: "Squint to toggle passthrough"}
-- {repo: steffandonal/SRanipatch, provides: [face], runs_on: both}
+- {repo: SteffanDonal/SRanipatch, provides: [face], runs_on: both, note: "VIVE Facial Tracker on the headset, into VRCFaceTracking, without the SRanipal SDK"}
 
 # Passthrough
 - {repo: KominoVR/frame-passthrough-shortcuts, provides: [passthrough, input], note: "Controller shortcuts for passthrough, including the colour camera module"}
 - {repo: bod09/frame-autopass, provides: [passthrough], note: "Switches between colour and IR passthrough automatically"}
 - {repo: VioletTides/KnockThru, provides: [passthrough], note: "Double-knock to toggle passthrough"}
 - {repo: spyjacob/steam-frame-chroma-key, provides: [passthrough, streaming], note: "Chroma-key mixed reality for PC streaming"}
+- {repo: wazooda/cockpit-portal, provides: [passthrough, streaming], runs_on: both, note: "Passthrough window inside PC-streamed flight and racing sims"}
 - {repo: thunderheronight/splat-workshop, provides: [passthrough, tooling], note: "Turns colour-camera recordings into Gaussian splats"}
 
 # Streaming
@@ -42,6 +47,8 @@
 - {repo: demonixis/oxrsys, provides: [streaming], runs_on: pc, note: "OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30)"}
 - {repo: nickgkg/FrameCast, provides: [streaming, media], runs_on: headset, note: "Casts the headset view to a Chromecast, with sound"}
 - {repo: arealjim/frame-stream, provides: [streaming], runs_on: both, note: "Streams macOS OpenXR apps to the Frame"}
+- {repo: elliotttate/SteamFrame-Advanced-Options, provides: [streaming, tooling], runs_on: pc, note: "Windows app: streaming bitrate and foveation controls, encoder diagnostics, driver bitrate patch"}
+- {repo: Lropss/SteamFrame-Advanced-Options, provides: [streaming, tooling], runs_on: pc, note: "SteamFrame Advanced Options fork: Auto Tune on SteamVR 2.18.4"}
 
 # Input and voice
 - {repo: baketnk/frame-yap, provides: [voice, input], runs_on: headset, note: "Voice typing on the headset"}
@@ -49,6 +56,7 @@
 - {repo: techieyann/frame-voice, provides: [voice, input], note: "Controller-triggered voice input"}
 - {repo: juanramosjr1/frame-voice, provides: [voice, input], note: "Voice input with copy and paste"}
 - {repo: groffta/whisper-frame, provides: [voice, input], note: "Push-to-talk Whisper dictation"}
+- {repo: Oliver-S3/frameassist, provides: [voice, input], runs_on: both, note: "Voice typing on the headset, or into a streamed Windows PC through a paired helper"}
 - {repo: sasaken1102r/frame-jp-keyboard, provides: [input], note: "Japanese flick keyboard"}
 - {repo: sasaken1102r/frame-aux-shortcuts, provides: [input], note: "Shortcuts on the auxiliary buttons"}
 - {repo: Andalu30/frame-unboundedMouse-vibed, provides: [input], note: "A mouse drives the laser pointer"}
@@ -57,17 +65,20 @@
 - {repo: PhoenixSheppy/lhctl, provides: [hardware, overlay], note: "Control your SteamVR Base Stations 2.0 directly from your Steam Frame over Bluetooth"}
 
 # Desktop and windows
+- {repo: konsti219/frame-shell, provides: [desktop], runs_on: headset, note: "Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn"}
 - {repo: tovakai/frametop, provides: [desktop], note: "Frametop fork with a plugin framework"}
 - {repo: wayvr-org/wayvr, provides: [desktop, overlay], runs_on: headset, note: "Wayland and X11 windows in VR"}
 - {repo: SteamFramelyHomebrew/framely, provides: [desktop], note: "Spatial launcher"}
 - {repo: goodpuppies/petplay, provides: [overlay], note: "Modular overlay and augmented-reality system"}
 
 # Overlays
+- {repo: guix8/framedock, provides: [overlay], runs_on: headset, note: "Wrist dock: performance HUD, colour correction, browser panel, device controls, gaze-following sharpening"}
 - {repo: sasaken1102r/frame-perf-overlay, provides: [overlay], runs_on: headset, note: "Frame rate, CPU and GPU load, temperatures, power and link overlay"}
 - {repo: sasaken1102r/frame-mic-tuner, provides: [overlay, voice], note: "Microphone echo and noise settings panel"}
 - {repo: beko-kerbecotton/framecolor, provides: [overlay], note: "Display colour adjustment"}
 - {repo: Emisune/frame-power-notifier, provides: [overlay], note: "Charging notification"}
 - {repo: Toastconcern/FrameStudio, provides: [overlay], note: "Custom environments"}
+- {repo: Brobert-in-aus/cuff, provides: [overlay, voice, input], runs_on: both, note: "Wrist panel: time, batteries, charging alert, quick actions, plugin tabs; optional Windows companion"}
 
 # Tooling
 - {repo: saphid/frame-control, provides: [tooling], runs_on: pc, note: "Cross-platform headset manager over SSH: view, install, files"}
@@ -81,6 +92,8 @@
 - {repo: AstronautCheetah/frame-tweaks, provides: [tooling], note: "Tweak installer"}
 - {repo: JonahSimon/steam-frame-harness, provides: [tooling], note: "Drives the headset with nobody wearing it, for testing"}
 - {repo: saphid/chromium-webxr-steam-frame, provides: [tooling, compat-fix], note: "Chromium build with immersive WebXR"}
+- {repo: frame-commons/xr-tweak, provides: [tooling], runs_on: headset, note: "OpenXR layer: per-app render resolution, sharpening and foveation level"}
+- {repo: frame-commons/charge-watch, provides: [tooling], runs_on: headset, note: "Warns out loud when the headset is plugged in but not charging, and says why (stuck QPH2 charger, no input, weak charger, 5 V only)"}
 
 # Compatibility fixes
 - {repo: jareqpl/steam-frame-fixes, provides: [compat-fix], note: "Proton and Turnip fixes for games"}
@@ -99,6 +112,9 @@
 - {repo: astromaddie/sfvr, provides: [game], note: "Shared helpers behind a set of VR ports"}
 - {repo: PodeCaradox/GalaxyFrame, provides: [game]}
 - {repo: Cesarus85/mjolnir-vr, provides: [game]}
+- {repo: neitey/OpenXWA-Quest, provides: [game], note: "X-Wing Alliance VR (OpenXWA), with a Steam Frame port"}
+- {repo: davidciglesias/before-your-frames, provides: [game, eyes], note: "Before Your Eyes VR mod using the Frame's eye tracking"}
+- {repo: SULSTERMINATOR/BotW-BetterVR, provides: [game], note: "BotW VR mod for Cemu; this fork adds an unofficial Linux port (not tested on the Frame)"}
 
 # Sorted from the steam-frame topic, 2026-11-01
 - {repo: astromaddie/banjo-vr, provides: [game]}
@@ -124,6 +140,11 @@
 - {repo: ElHombreAlex/FTL-Faster-Than-Light-VR, provides: [game]}
 - {repo: SpeedBreakerProject/speedbreaker-carbon, provides: [game]}
 - {repo: Cuteminded/JellyXR, provides: [media], note: "Jellyfin movies and shows in VR"}
+- {repo: remotesojourner/frameplayerx, provides: [media], runs_on: headset, note: "Native video player: local files and media servers, hardware decode"}
+- {repo: yellkell/frameplayer, provides: [media], runs_on: headset, note: "The video player FramePlayerX forked from"}
+- {repo: seaweeduk/VideoFrameVR, provides: [media], runs_on: both, note: "Native video player with hardware decode and eye-tracked foveated rendering"}
+- {repo: guix8/framedepth, provides: [media], runs_on: headset, note: "Live 2D-to-3D for video and pictures in Chrome, on the headset"}
+- {repo: FauxxYT/StreamXR, provides: [media], runs_on: pc, note: "Browser extension: YouTube in SteamVR from a Windows PC"}
 - {repo: its-ven/FrameDepth, provides: [media], note: "Media in SteamVR with 3D depth"}
 - {repo: phit/video2webxr, provides: [media], note: "360° and VR180 web video through WebXR (Chromium extension)"}
 - {repo: isaac-ranger/sleepframe, provides: [media], note: "Sleep sounds"}
@@ -141,4 +162,6 @@
 - {repo: ravngr/3dscan-ArcturusCamera, provides: [hardware], note: "3D scan of the colour camera module"}
 - {repo: sirrenderstudios/Lainframe, provides: [overlay], note: "A character companion in the Steam menu"}
 - {repo: Crypto90/frameload, provides: [compat-fix, tooling], note: "Installs and ports Android VR games to the Frame"}
+- {repo: Gabiga71/ReFrame, provides: [compat-fix], runs_on: pc, note: "Revive fork for Oculus PC VR games streamed to the Frame"}
+- {repo: tpmullan/steam-frame-android, provides: [compat-fix, tooling], runs_on: headset, note: "Android apps with Google Play through rootless Waydroid"}
 - {repo: curiousjtuber/curiousj-framekit, provides: [tooling], runs_on: headset, note: "Setup scripts: Tailscale, distrobox from Desktop Mode, mouse cursor"}
