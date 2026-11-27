@@ -358,7 +358,10 @@ bin/fc-catalog build                           # rebuild everything (uses GITHUB
 python3 -m unittest discover tests             # tests, no network
 ```
 
-Part of [frame-commons](https://github.com/frame-commons). Not affiliated with Valve. Made with help from Claude.
+Part of [frame-commons](https://github.com/frame-commons). Not affiliated with Valve.
 
-**Licences:** the code is MIT ([LICENSE](LICENSE)). The manifest spec is CC0 ([spec/LICENSE](spec/LICENSE)).
-The catalog data (`catalog.json`, the tables, COMPAT.md) is CC0 too: copy it into anything.
+**Licences:** the code is MIT ([LICENSE](LICENSE)). The manifest spec, the catalog data (`catalog.json`, the
+tables, COMPAT.md, `data/`) and the field guide (GUIDE.md) are CC0 1.0 ([LICENSE-data](LICENSE-data); the spec
+also carries its own copy, [spec/LICENSE](spec/LICENSE)): copy them into anything.
+
+Made with help from Claude.
