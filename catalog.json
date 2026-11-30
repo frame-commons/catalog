@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T01:35:59Z",
+ "generated": "2026-11-30T19:20:16Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -79,7 +79,7 @@
    "note": "Streams macOS OpenXR apps to the Frame",
    "license": "MIT",
    "stars": 12,
-   "pushed_at": "2026-11-03",
+   "pushed_at": "2026-11-27",
    "archived": false,
    "provides": [
     "streaming"
@@ -402,8 +402,8 @@
    "description": "Checklist installer for a batch of VR & Desktop-mode tweaks for the Valve Steam Frame: dictation, arrow pad, phone mirror, shared KDE wallet, and more.",
    "note": "Tweak installer",
    "license": "MIT",
-   "stars": 5,
-   "pushed_at": "2026-11-26",
+   "stars": 6,
+   "pushed_at": "2026-11-29",
    "archived": false,
    "provides": [
     "tooling",
@@ -542,7 +542,7 @@
    "description": "Turn a flat PC game into a full VR mod: 6DoF, motion controls, physics hands, holsters, reloads, IK body, in-VR settings menu. A Claude skill that interviews you, plans the build, and tracks bugs.",
    "note": "Claude skill that turns a flat PC game into a VR mod",
    "license": "MIT",
-   "stars": 32,
+   "stars": 33,
    "pushed_at": "2026-09-06",
    "archived": false,
    "provides": [
@@ -596,7 +596,7 @@
    "note": null,
    "license": "AGPL-3.0",
    "stars": 25,
-   "pushed_at": "2026-11-19",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "game"
@@ -703,7 +703,7 @@
    "description": "Lighthouse trackers and controllers aligned to a rooted Quest's or Steam Frame's own tracking, from its cameras seeing SteamVR base stations",
    "note": "Aligns Lighthouse trackers and controllers to the Frame's tracking",
    "license": "MIT",
-   "stars": 285,
+   "stars": 293,
    "pushed_at": "2026-11-01",
    "archived": false,
    "provides": [
@@ -794,7 +794,7 @@
    "note": "Jellyfin movies and shows in VR",
    "license": "Apache-2.0",
    "stars": 14,
-   "pushed_at": "2026-11-22",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "media"
@@ -866,8 +866,8 @@
    "description": "OXRSys is an OpenXR runtime for MacOS, unlocking native PCVR on MacOS with various VR headsets, including Meta Quest and Apple Vision Pro",
    "note": "OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30)",
    "license": "MPL-2.0",
-   "stars": 129,
-   "pushed_at": "2026-11-04",
+   "stars": 132,
+   "pushed_at": "2026-11-28",
    "archived": false,
    "provides": [
     "streaming"
@@ -937,8 +937,8 @@
    "description": "A spiritual successor to old DOS stealth fighter simulations, with dynamic realtime campaign, multiplayer and VR support",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 14,
-   "pushed_at": "2026-11-26",
+   "stars": 15,
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "game"
@@ -1005,8 +1005,8 @@
    "description": "Foveated rendering for SteamVR and OpenXR games: less GPU work per frame on any PC VR headset.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 0,
-   "pushed_at": "2026-11-25",
+   "stars": 5,
+   "pushed_at": "2026-11-27",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1021,8 +1021,8 @@
    "description": "VR fitness tracker for every SteamVR game: calories, active minutes and heart rate. Your data stays on your PC.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 0,
-   "pushed_at": "2026-11-25",
+   "stars": 1,
+   "pushed_at": "2026-11-28",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1037,8 +1037,8 @@
    "description": "VR desktop overlay for SteamVR: your screens in VR, a VR keyboard and a wrist watch. Windows and Linux.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 1,
-   "pushed_at": "2026-11-25",
+   "stars": 2,
+   "pushed_at": "2026-11-27",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1054,7 +1054,7 @@
    "note": null,
    "license": "other",
    "stars": 36,
-   "pushed_at": "2026-11-10",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1069,7 +1069,7 @@
    "description": "Catalog of Steam Frame community software, the steam-frame.yml manifest spec, and a compatibility table",
    "note": null,
    "license": "other",
-   "stars": 3,
+   "stars": 4,
    "pushed_at": "2026-11-27",
    "archived": false,
    "provides": [
@@ -1087,8 +1087,8 @@
    "description": "Loud warnings (and optional phone push and auto-shutdown) when a Steam Frame is plugged in but not charging",
    "note": null,
    "license": "MIT",
-   "stars": 9,
-   "pushed_at": "2026-11-20",
+   "stars": 11,
+   "pushed_at": "2026-11-29",
    "archived": false,
    "provides": [
     "tooling"
@@ -1123,8 +1123,8 @@
    "description": "Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR)",
    "note": "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental channel; held back from stable for its CPU cost)",
    "license": "MIT",
-   "stars": 428,
-   "pushed_at": "2026-11-26",
+   "stars": 432,
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "desktop",
@@ -1146,7 +1146,7 @@
    "note": null,
    "license": null,
    "stars": 0,
-   "pushed_at": "2026-11-23",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1178,7 +1178,7 @@
    "note": "Modular overlay and augmented-reality system",
    "license": null,
    "stars": 24,
-   "pushed_at": "2026-11-26",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "overlay"
@@ -1230,7 +1230,7 @@
    "description": "Real-time 2D-to-3D for video and images in Chrome on the Steam Frame (unofficial)",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 20,
+   "stars": 21,
    "pushed_at": "2026-11-14",
    "archived": false,
    "provides": [],
@@ -1246,7 +1246,7 @@
    "description": "Eye tracking for Steam Frame in VRChat: VRCFaceTracking module, guided tuning tool and headset setup scripts (unofficial)",
    "note": "VRCFaceTracking module with a tuning tool",
    "license": "MIT",
-   "stars": 14,
+   "stars": 15,
    "pushed_at": "2026-11-11",
    "archived": false,
    "provides": [
@@ -1300,8 +1300,8 @@
    "description": "Running PC Version VRchat On Steam Frame",
    "note": null,
    "license": "Apache-2.0",
-   "stars": 6,
-   "pushed_at": "2026-11-09",
+   "stars": 7,
+   "pushed_at": "2026-11-27",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1528,6 +1528,22 @@
    "source": "curated"
   },
   {
+   "repo": "legowerewolf/deck-tailscale",
+   "url": "https://github.com/legowerewolf/deck-tailscale",
+   "description": "Install Tailscale on SteamOS as a systemd system extension",
+   "note": null,
+   "license": null,
+   "stars": 5,
+   "pushed_at": "2026-11-28",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "topic"
+  },
+  {
    "repo": "lhns/steam-frame-nix",
    "url": "https://github.com/lhns/steam-frame-nix",
    "description": "Home Manager modules with fixes and tweaks for the Valve Steam Frame (SteamOS)",
@@ -1707,8 +1723,8 @@
    "description": "Steam Frame Companion App",
    "note": "Phone companion app",
    "license": "GPL-3.0",
-   "stars": 159,
-   "pushed_at": "2026-10-22",
+   "stars": 162,
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "tooling"
@@ -1814,7 +1830,7 @@
    "description": "Watch YouTube 360°/VR180 videos and videos on other sites in your PC VR headset via WebXR (Chromium extension)",
    "note": "360° and VR180 web video through WebXR (Chromium extension)",
    "license": "ISC",
-   "stars": 17,
+   "stars": 18,
    "pushed_at": "2026-11-16",
    "archived": false,
    "provides": [
@@ -1878,7 +1894,7 @@
    "description": "Steam Frame Babble Runtime",
    "note": "Eye and mouth expressions on the headset, into VRCFaceTracking",
    "license": "GPL-3.0",
-   "stars": 72,
+   "stars": 79,
    "pushed_at": "2026-11-23",
    "archived": false,
    "provides": [
@@ -1915,7 +1931,7 @@
    "description": "Fix for Steam Frame audio going silent on USB-C adapters, USB DACs and Bluetooth headphones when the mic is in use (VRChat, Discord). Runs on the Frame in Konsole and reconnects audio automatically. Includes a diagnose mode. Workaround for SteamOS issue #2896.",
    "note": "USB and Bluetooth audio fix",
    "license": "MIT",
-   "stars": 7,
+   "stars": 8,
    "pushed_at": "2026-10-16",
    "archived": false,
    "provides": [
@@ -1964,6 +1980,38 @@
    "source": "curated"
   },
   {
+   "repo": "RxVreality/FrameGrab",
+   "url": "https://github.com/RxVreality/FrameGrab",
+   "description": "Play a Switch 2 (or any HDMI source) through a USB capture card on a big screen in the Steam Frame, natively on the headset.",
+   "note": null,
+   "license": "MIT",
+   "stars": 5,
+   "pushed_at": "2026-11-29",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "topic"
+  },
+  {
+   "repo": "RxVreality/ocuframe",
+   "url": "https://github.com/RxVreality/ocuframe",
+   "description": "OcuFrame: Meta/Oculus PC games on the Steam Frame (fork of LibreVR/Revive)",
+   "note": null,
+   "license": "other",
+   "stars": 1,
+   "pushed_at": "2026-11-29",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "topic"
+  },
+  {
    "repo": "RxVreality/Portaballs",
    "url": "https://github.com/RxVreality/Portaballs",
    "description": "VR proof of concept: throw paint by hand and the splats become portals you can walk through. Runs on s&box built from source.",
@@ -1986,7 +2034,7 @@
    "note": null,
    "license": "MIT",
    "stars": 14,
-   "pushed_at": "2026-11-25",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -2002,7 +2050,7 @@
    "note": "Chromium build with immersive WebXR",
    "license": "BSD-3-Clause",
    "stars": 39,
-   "pushed_at": "2026-11-23",
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "tooling",
@@ -2020,8 +2068,8 @@
    "description": "Frame Control: a free, open-source app for Valve Steam Frame on macOS, Windows, Linux and iPhone. View the headset, install games and apps, transfer files, and manage your Frame.",
    "note": "Cross-platform headset manager over SSH: view, install, files",
    "license": "MIT",
-   "stars": 177,
-   "pushed_at": "2026-11-24",
+   "stars": 184,
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [
     "tooling"
@@ -2038,8 +2086,8 @@
    "description": "Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands for 1-5 presses and a long press (unofficial) / Steam Frame の aux ボタンのショートカット（非公式）",
    "note": "Shortcuts on the auxiliary buttons",
    "license": "MIT",
-   "stars": 10,
-   "pushed_at": "2026-10-17",
+   "stars": 12,
+   "pushed_at": "2026-11-29",
    "archived": false,
    "provides": [
     "input"
@@ -2074,7 +2122,7 @@
    "description": "SteamVR dashboard panel to switch the Steam Frame mic's echo cancellation and noise suppression (unofficial)",
    "note": "Microphone echo and noise settings panel",
    "license": "MIT",
-   "stars": 63,
+   "stars": 64,
    "pushed_at": "2026-11-22",
    "archived": false,
    "provides": [
@@ -2093,7 +2141,7 @@
    "description": "Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame 用のパフォーマンス表示オーバーレイ（非公式）",
    "note": "Frame rate, CPU and GPU load, temperatures, power and link overlay",
    "license": "MIT",
-   "stars": 55,
+   "stars": 56,
    "pushed_at": "2026-11-26",
    "archived": false,
    "provides": [
@@ -2111,8 +2159,8 @@
    "description": "Steam Frame eye tracking for VRChat: gaze, eyelids with widen and squint, pupils from the eye cameras, and optional brows. Sends over OSC, LiveLink or its own VRCFaceTracking module. Fork of konsti219/frameeyeosc.",
    "note": "frameeyeosc fork: gaze, eyelids, pupils over OSC, LiveLink and a VRCFT module",
    "license": "MIT",
-   "stars": 154,
-   "pushed_at": "2026-11-26",
+   "stars": 155,
+   "pushed_at": "2026-11-28",
    "archived": false,
    "provides": [
     "eyes",
@@ -2130,8 +2178,8 @@
    "description": "VR video player for the Steam Frame and Linux SteamVR: smooth 8K HEVC playback, eye-tracked foveated rendering at 120 Hz, passthrough videos, stereo focus for 3D video, and Stash integration.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 31,
-   "pushed_at": "2026-11-23",
+   "stars": 38,
+   "pushed_at": "2026-11-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -2180,7 +2228,7 @@
    "description": "Moonlight XR for Frame: native game streaming client for the Steam Frame (OpenXR, Vulkan, hardware decode, 3D, rooms)",
    "note": "Native Moonlight game-streaming client",
    "license": "GPL-3.0",
-   "stars": 29,
+   "stars": 31,
    "pushed_at": "2026-11-25",
    "archived": false,
    "provides": [
@@ -2235,7 +2283,7 @@
    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 728,
+   "stars": 733,
    "pushed_at": "2026-11-25",
    "archived": false,
    "provides": [
@@ -2253,7 +2301,7 @@
    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus a Windows beta (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 76,
+   "stars": 78,
    "pushed_at": "2026-11-09",
    "archived": false,
    "provides": [
@@ -2271,7 +2319,7 @@
    "description": "Port games to work with the Steam Frame",
    "note": "Installs and patches games to run on the headset",
    "license": "GPL-3.0",
-   "stars": 287,
+   "stars": 296,
    "pushed_at": "2026-11-09",
    "archived": false,
    "provides": [
@@ -2290,7 +2338,7 @@
    "description": "Chroma-key mixed reality passthrough for Steam Frame PC streaming: key a solid-colour background to the headset's passthrough camera, with an in-headset control panel.",
    "note": "Chroma-key mixed reality for PC streaming",
    "license": "MIT",
-   "stars": 10,
+   "stars": 11,
    "pushed_at": "2026-10-11",
    "archived": false,
    "provides": [
@@ -2328,7 +2376,7 @@
    "note": "Spatial launcher",
    "license": "AGPL-3.0",
    "stars": 5,
-   "pushed_at": "2026-10-30",
+   "pushed_at": "2026-11-27",
    "archived": false,
    "provides": [
     "desktop"
@@ -2361,7 +2409,7 @@
    "description": "Unofficial SRanipal runtime for the VIVE Facial Tracker & VRCFT on Windows and Steam Frame",
    "note": null,
    "license": null,
-   "stars": 4,
+   "stars": 5,
    "pushed_at": "2026-11-17",
    "archived": false,
    "provides": [
@@ -2427,7 +2475,7 @@
    "description": "Steam Frame keyboard: full-size replacement for the built-in VR keyboard. Ctrl, Alt, F-keys, swipe typing, dictation, and 47 languages.",
    "note": null,
    "license": "MIT",
-   "stars": 114,
+   "stars": 118,
    "pushed_at": "2026-11-21",
    "archived": false,
    "provides": [],
@@ -2497,7 +2545,7 @@
    "description": "Custom environment creator and render for the Steam Frame (SteamOS ARM64)",
    "note": "Custom environments",
    "license": "AGPL-3.0",
-   "stars": 27,
+   "stars": 29,
    "pushed_at": "2026-11-25",
    "archived": false,
    "provides": [
@@ -2549,7 +2597,7 @@
    "description": "Frameloader is a drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.",
    "note": "Sideloads APKs and Linux apps",
    "license": "MIT",
-   "stars": 19,
+   "stars": 21,
    "pushed_at": "2026-11-09",
    "archived": false,
    "provides": [
@@ -2633,7 +2681,7 @@
    "description": "Double knock to toggle Steam Frame passthrough",
    "note": "Double-knock to toggle passthrough",
    "license": "MIT",
-   "stars": 30,
+   "stars": 31,
    "pushed_at": "2026-11-10",
    "archived": false,
    "provides": [
@@ -2651,8 +2699,8 @@
    "description": "Your way to enjoy VR on Linux. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.",
    "note": "Wayland and X11 windows in VR",
    "license": "GPL-3.0",
-   "stars": 1508,
-   "pushed_at": "2026-11-26",
+   "stars": 1511,
+   "pushed_at": "2026-11-29",
    "archived": false,
    "provides": [
     "desktop",
@@ -2670,8 +2718,8 @@
    "description": "The Linux OpenXR streaming application to standalone headsets",
    "note": "OpenXR streaming from a Linux PC",
    "license": "GPL-3.0",
-   "stars": 1882,
-   "pushed_at": "2026-11-25",
+   "stars": 1893,
+   "pushed_at": "2026-11-29",
    "archived": false,
    "provides": [
     "streaming"
