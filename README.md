@@ -358,6 +358,19 @@ bin/fc-catalog build                           # rebuild everything (uses GITHUB
 python3 -m unittest discover tests             # tests, no network
 ```
 
+## Built on
+
+- **[awesome-steam-frame](https://github.com/kosantosbik/awesome-steam-frame)** by kosantosbik (GPL-3.0): its
+  links seeded `data/projects.yml` on 2026-11-01. Only the links were taken. The notes are our own words or the
+  repo's own GitHub description, so none of the list's text is in this catalog.
+- **The [GitHub REST API](https://docs.github.com/en/rest)**: each project's description, licence, stars and
+  last push, and the `steam-frame` topic search.
+- **[SPDX](https://spdx.org/licenses/) licence identifiers**, as GitHub reports them, in the Licence column.
+- Inspired by **[codemeta](https://codemeta.github.io)**: a `steam-frame.yml` key means what codemeta's field
+  for the same thing means. publiccode.yml, AppStream and the `plugin.json` of Decky and Framey were weighed
+  first (the spec's "Why another file").
+- **[PyYAML](https://pyyaml.org)** (MIT), the one dependency.
+
 Part of [frame-commons](https://github.com/frame-commons). Not affiliated with Valve.
 
 **Licences:** the code is MIT ([LICENSE](LICENSE)). The manifest spec, the catalog data (`catalog.json`, the
