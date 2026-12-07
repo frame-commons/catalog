@@ -3,7 +3,7 @@
 Built from the `tested:` records in each project's `steam-frame.yml` ([spec](spec/steam-frame-yml.md)). Newest headset version first.
 Each line is one maintainer's or user's report; add yours to the project's manifest.
 
-Generated 2026-11-30.
+Generated 2026-12-07.
 
 ## SteamOS 0.5.11, build 20261125.6132624 (beta)
 
