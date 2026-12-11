@@ -14,6 +14,8 @@ HEADINGS = {
     "hardware": "Hardware",
 }
 START, END = "<!-- catalog:start -->", "<!-- catalog:end -->"
+ISSUES = "https://github.com/frame-commons/catalog/issues"
+REPORT_FORM = f"{ISSUES}/new?template=compat.yml"
 RESULT_MARK = {"works": "works", "partial": "partial", "broken": "**broken**"}
 
 
@@ -81,19 +83,25 @@ def _version_key(v):
     return [int(p) if p.isdigit() else -1 for p in re.split(r"[.\-]", v or "")]
 
 
-def compat(records, now=None):
+def compat(records, now=None, reports=()):
+    """COMPAT.md: manifest `tested:` records, plus issue reports (reports.py) marked as reported."""
     now = now or datetime.datetime.now(datetime.timezone.utc)
+    urls = {r["repo"].lower(): r["url"] for r in records}
     groups = {}
     for r in records:
         for t in r.get("tested", []):
-            key = (t["steamos"], t.get("build", ""), t.get("channel", ""))
-            groups.setdefault(key, []).append((r, t))
+            groups.setdefault(_group(t), []).append((r["repo"], r["url"], t, "manifest"))
+    for t in reports:
+        url = urls.get(t["repo"].lower(), f"https://github.com/{t['repo']}")
+        groups.setdefault(_group(t), []).append((t["repo"], url, t, _from(t)))
     lines = [
         "# Compatibility: what works on which headset update",
         "",
         "Built from the `tested:` records in each project's `steam-frame.yml`"
-        " ([spec](spec/steam-frame-yml.md)). Newest headset version first.",
-        "Each line is one maintainer's or user's report; add yours to the project's manifest.",
+        " ([spec](spec/steam-frame-yml.md)) and from users' compatibility reports. Newest headset version first.",
+        "Each line is one report. *From* says where it came from: the project's manifest, or an issue"
+        " marked *reported* (checked by a script, not yet by a maintainer).",
+        f"Add yours to the project's manifest, or [file a report]({REPORT_FORM}).",
         "",
         f"Generated {now.strftime('%Y-%m-%d')}.",
         "",
@@ -103,12 +111,22 @@ def compat(records, now=None):
     for key in sorted(groups, key=lambda k: (_version_key(k[0]), k[1]), reverse=True):
         steamos, build, channel = key
         title = f"## SteamOS {steamos}" + (f", build {build}" if build else "") + (f" ({channel})" if channel else "")
-        lines += [title, "", "| Project | SteamVR | Result | Tested | Notes |", "|---|---|---|---|---|"]
-        for r, t in sorted(groups[key], key=lambda rt: (rt[0]["repo"].lower(), rt[1]["date"])):
-            lines.append(f"| [{r['repo']}]({r['url']}) | {t.get('steamvr', '')} | {RESULT_MARK[t['result']]} "
-                         f"| {t['date']} | {_cell(t.get('notes'), 100)} |")
+        lines += [title, "", "| Project | SteamVR | Result | Tested | Notes | From |", "|---|---|---|---|---|---|"]
+        for repo, url, t, src in sorted(groups[key], key=lambda x: (x[0].lower(), x[2]["date"], x[2].get("issue", 0))):
+            notes = _cell(t.get("notes"), 100) + (f" ([log]({t['log']}))" if t.get("log") else "")
+            lines.append(f"| [{repo}]({url}) | {t.get('steamvr', '')} | {RESULT_MARK[t['result']]} "
+                         f"| {t['date']} | {notes.strip()} | {src} |")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
+
+
+def _group(t):
+    return (t["steamos"], t.get("build", ""), t.get("channel", ""))
+
+
+def _from(t):
+    link = f"[#{t['issue']}]({ISSUES}/{t['issue']})"
+    return f"{link} confirmed" if t.get("status") == "confirmed" else f"{link} *reported*"
 
 
 def problems(records):

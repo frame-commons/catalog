@@ -1,0 +1,84 @@
+name: Compatibility report
+description: Tell others whether a catalogued project works on your headset's SteamOS build.
+title: "Compat: "
+labels: ["compat-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One report per project and per headset build. Reports are checked by a script, then listed in
+        [COMPAT.md](https://github.com/frame-commons/catalog/blob/main/COMPAT.md) marked *reported* (a maintainer has not confirmed them).
+        A `broken` report is as useful as a `works` one.
+
+        Everything you type here is public. Don't add your name, serial numbers, IP or MAC addresses.
+  - type: input
+    id: repo
+    attributes:
+      label: Project
+      description: The project's GitHub name as `owner/repo`, as listed in the catalog (README).
+      placeholder: "e.g. AstronautCheetah/frame-tweaks"
+    validations:
+      required: true
+  - type: input
+    id: steamos
+    attributes:
+      label: SteamOS version
+      description: |
+        The **headset's** version (0.x), not a desktop SteamOS 3.x one. In a terminal on the headset (or over ssh):
+        `grep -E '^(VERSION_ID|BUILD_ID)=' /etc/os-release` and copy the `VERSION_ID` value here.
+      placeholder: "e.g. 0.5.8"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: SteamOS build
+      description: The `BUILD_ID` value from the same command.
+      placeholder: "e.g. 20261106.6144341"
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Update channel
+      options:
+        - stable
+        - beta
+        - preview
+        - not sure
+    validations:
+      required: false
+  - type: input
+    id: steamvr
+    attributes:
+      label: SteamVR version (optional)
+      placeholder: "e.g. 2.19.2"
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - works
+        - partly (some of it fails)
+        - broken
+    validations:
+      required: true
+  - type: input
+    id: note
+    attributes:
+      label: One-line note
+      description: Which version of the project, and what worked or failed. 200 characters, no links.
+      placeholder: "e.g. v0.7.0: dictation ok, overlay doesn't show"
+  - type: input
+    id: log
+    attributes:
+      label: Log link (optional)
+      description: A log attached to this issue (drag it into a comment) or a gist. Read it first; remove anything private.
+      placeholder: "https://gist.github.com/…"
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: Tested
+      options:
+        - label: I ran this project myself on a Steam Frame with this build.
+          required: true

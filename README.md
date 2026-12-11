@@ -8,7 +8,8 @@ not everything that exists: see "Getting listed" below.
   other lists to read. Use it freely.
 - **[GUIDE.md](GUIDE.md)** is the field guide: for each part of the headset, the open tools worth
   installing first, the alternatives and their limits.
-- **[COMPAT.md](COMPAT.md)** shows which projects were tested on which headset update.
+- **[COMPAT.md](COMPAT.md)** shows which projects were tested on which headset update. Anyone can add a
+  line with the [compatibility report form](https://github.com/frame-commons/catalog/issues/new?template=compat.yml).
 - **[spec/steam-frame-yml.md](spec/steam-frame-yml.md)** describes `steam-frame.yml`, a small
   optional file a project keeps in its own repo to describe itself.
 
@@ -333,9 +334,16 @@ fetches each repo's `steam-frame.yml`. It then writes `catalog.json`, the tables
 [COMPAT.md](COMPAT.md) and [PROBLEMS.md](PROBLEMS.md) (manifests that failed to parse).
 A weekly GitHub Action runs it. It reads only public data and sends nothing anywhere.
 
+Compatibility reports filed with the issue form are checked by `fc-catalog reports` and kept in
+`data/compat-reports.json`: the project, the headset's SteamOS version and build, the result, a one-line note,
+an optional log link and the issue number, nothing about who filed it. For now a maintainer runs it by hand;
+the plan is in [docs/compat-reports-prior-art.md](docs/compat-reports-prior-art.md).
+
 ```sh
 pip install pyyaml
 bin/fc-catalog check path/to/steam-frame.yml   # check a manifest
+gh issue list -l compat-report --json number,body,createdAt > issues.json
+bin/fc-catalog reports add issues.json         # check reports, keep the good ones (`check` writes nothing)
 bin/fc-catalog build                           # rebuild everything (uses GITHUB_TOKEN or `gh auth token` if present)
 python3 -m unittest discover tests             # tests, no network
 ```
