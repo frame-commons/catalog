@@ -4,7 +4,8 @@ Which open tools to reach for, area by area, for the Valve Steam Frame (SteamOS 
 [catalog](README.md) lists everything we have found. This guide picks from it, says why, and says what
 the evidence is.
 
-**Last reviewed 2026-11-06; headset versions, Tooling and three new tools added 2026-11-15.** Stars, licences and
+**Last reviewed 2026-11-06; headset versions, Tooling and three new tools added 2026-11-15; headset versions
+updated 2026-12-11.** Stars, licences and
 push dates are as of 2026-11-01 for the first edition's entries and 2026-11-06 for those added or
 changed since. Frame software moves weekly, so
 treat anything older than a month as possibly stale.
@@ -61,7 +62,13 @@ personally ([arealjim/frame-stream](https://github.com/arealjim/frame-stream)). 
   Voice). SteamOS 0.5.8 beta followed on 2026-11-06, with SteamVR 2.19.2 beta, which fixes 2.19.1's
   overlay and menu regressions; 0.5.8 also lets Room View show while you stream PC VR
   ([GamingOnLinux's summary of both sets of notes](https://www.gamingonlinux.com/2026/11/steamos-0-5-8-beta-for-steam-frame-and-steamvr-beta-2-19-2-released/)).
-  Everything 0.5.7 added is still there. Few tools have been reported against 0.5.x yet;
+  Everything 0.5.7 added is still there. **SteamOS 0.5 reached the stable channel for everyone on
+  2026-12-02** ([GamingOnLinux](https://www.gamingonlinux.com/2026/12/steamos-0-5-for-steam-frame-now-released-to-everyone/)),
+  so the 0.5.x beta changes in this guide now apply on stable too; Advanced Supersampling is gone and
+  overlay render quality is fixed at Low. The beta channel had moved on to 0.5.11 with SteamVR 2.19.5 on
+  2026-11-25 ([GamingOnLinux](https://www.gamingonlinux.com/2026/11/steamos-3-9-7-beta-and-steamos-0-5-11-beta-for-steam-frame-released/)):
+  steadier tracking when you hold almost still, lower idle power with a game left running, and faster
+  stream decoding with a higher default streaming resolution. Few tools have been reported against 0.5.x yet;
   [Frame Control's notes](https://github.com/saphid/frame-control/blob/main/docs/steamos-2026-10-compat.md)
   cover the connection changes in 0.5.6.
 - **Tools that drive Steam's own UI** (pressing buttons, injecting into the Steam client) usually need
