@@ -4,10 +4,9 @@ Which open tools to reach for, area by area, for the Valve Steam Frame (SteamOS 
 [catalog](README.md) lists everything we have found. This guide picks from it, says why, and says what
 the evidence is.
 
-**Last reviewed 2026-11-06; headset versions, Tooling and three new tools added 2026-11-15; headset versions
-updated 2026-12-11.** Stars, licences and
-push dates are as of 2026-11-01 for the first edition's entries and 2026-11-06 for those added or
-changed since. Frame software moves weekly, so
+**Last reviewed 2026-12-11** (headset versions, project status, new tools). Star counts in this guide were checked on
+2026-12-11. Licences, archive status and push dates were re-checked that day where the text gives them;
+the rest of each entry dates from when it was added (2026-11-01, 2026-11-06 or 2026-11-15). Frame software moves weekly, so
 treat anything older than a month as possibly stale.
 
 **How this was put together.** From each project's README, its GitHub metadata, its issue tracker and
@@ -54,23 +53,21 @@ personally ([arealjim/frame-stream](https://github.com/arealjim/frame-stream)). 
   password when you turn it on: with SSH enabled, anyone on your network who knows it can log in.
 - **Many projects are weeks old and tested on one headset,** so "works for the author" is often the
   whole evidence.
-- **Updates break things.** Where a README names a headset OS version, it is usually 0.3.x or 0.4.x.
-  SteamOS 0.5.7 reached the beta channel on 2026-11-04
-  ([Valve's notes](https://store.steampowered.com/news/app/4165890/view/694276363007298391)): it
-  brings SteamVR 2.19.1, WebXR in Chromium 157, a fix for the mic-audio bug and Valve's own
-  echo-cancellation and noise-suppression switches, both covered by community tools until now (see
-  Voice). SteamOS 0.5.8 beta followed on 2026-11-06, with SteamVR 2.19.2 beta, which fixes 2.19.1's
-  overlay and menu regressions; 0.5.8 also lets Room View show while you stream PC VR
-  ([GamingOnLinux's summary of both sets of notes](https://www.gamingonlinux.com/2026/11/steamos-0-5-8-beta-for-steam-frame-and-steamvr-beta-2-19-2-released/)).
-  Everything 0.5.7 added is still there. **SteamOS 0.5 reached the stable channel for everyone on
-  2026-12-02** ([GamingOnLinux](https://www.gamingonlinux.com/2026/12/steamos-0-5-for-steam-frame-now-released-to-everyone/)),
-  so the 0.5.x beta changes in this guide now apply on stable too; Advanced Supersampling is gone and
-  overlay render quality is fixed at Low. The beta channel had moved on to 0.5.11 with SteamVR 2.19.5 on
-  2026-11-25 ([GamingOnLinux](https://www.gamingonlinux.com/2026/11/steamos-3-9-7-beta-and-steamos-0-5-11-beta-for-steam-frame-released/)):
-  steadier tracking when you hold almost still, lower idle power with a game left running, and faster
-  stream decoding with a higher default streaming resolution. Few tools have been reported against 0.5.x yet;
+- **Updates break things.** Where an older README names a headset OS version, it is usually 0.3.x or 0.4.x.
+  **SteamOS 0.5 reached the stable channel for everyone on 2026-12-01**
+  ([Valve's notes](https://store.steampowered.com/news/app/4165890/view/694278903563291555)), after
+  betas 0.5.6 to 0.5.11 through November. The stable build reports itself as 0.5.11 (build 20261201)
+  and carries SteamVR 2.19. What it changes for the tools below: WebXR in Chromium 157 and later; a
+  fix for the mic-audio bug (see Voice); Valve's own echo-cancellation and noise-suppression switches
+  (with the Steam Client beta); Room View while you stream PC VR, with a chroma key so games can choose
+  where the room shows (it needs SteamVR 2.19 on the PC); a global display-sharpness setting
+  (VR Settings → Display, on by default); per-game haptics strength; prism correction (diplopia) under
+  General → Accessibility; a fix for a lock-up caused by some Discover apps such as VLC; `.apk` files in
+  desktop mode's "Add to Steam" menu; and a fix for a hang at the logo after an OS update. Foveated
+  Sharpening is renamed SGSR Sharpening, and Advanced Supersampling is gone on the Frame. Tools written
+  for 0.4.x may still work, but few READMEs report 0.5 yet; where one does, we say so.
   [Frame Control's notes](https://github.com/saphid/frame-control/blob/main/docs/steamos-2026-10-compat.md)
-  cover the connection changes in 0.5.6.
+  cover the connection changes that started in 0.5.6.
 - **Tools that drive Steam's own UI** (pressing buttons, injecting into the Steam client) usually need
   *CEF Remote Debugging* turned on in Steam's developer settings. That is a debugging interface;
   decide whether you want it left on.
@@ -93,15 +90,16 @@ install on the headset, and it does eye-tracked foveated streaming.
   One user reported on 2026-11-02 that VR streaming from Fedora 44 (KDE, NVIDIA) now works for them,
   while desktop streaming still shows only the mouse pointer
   ([thread](https://www.reddit.com/r/SteamFrame/comments/1xlovid/)).
-- *SteamVR 2.19.1 (beta, 2026-11-02)* raises the default streamed resolution and improves colour
-  detail ([Valve's notes](https://store.steampowered.com/news/app/250820/view/683017363938871519)).
-  Settings you changed by hand are kept; set them back to Auto to get the new defaults.
-  2.19.2 (beta, with SteamOS 0.5.8) fixes its overlay and menu regressions and a crash on a
-  resolution change.
+- *SteamVR 2.19 (stable since 2026-12-01)* raises the default streamed resolution (encoded video
+  1152 → 1280 on the Frame, render scale 1.5), sharpens colour detail and text, adds per-app refresh
+  rate overrides and per-app chroma-key settings, and asks before sharing eye-tracking data with PC
+  apps ([Valve's notes](https://store.steampowered.com/news/app/250820/view/683019904491719692)).
+  Settings you changed by hand are kept; set them back to Auto to get the new defaults. 2.19.6 is in
+  beta.
 - *Limits:* closed source; no macOS host (see below).
 
-**Main open alternative: [WiVRn](https://github.com/WiVRn/WiVRn)** (GPL-3.0, 1831★, pushed
-2026-10-30), for Linux hosts that want an open OpenXR stack (Monado-based).
+**Main open alternative: [WiVRn](https://github.com/WiVRn/WiVRn)** (GPL-3.0, 1916★, pushed
+2026-12-07), for Linux hosts that want an open OpenXR stack (Monado-based).
 
 - *Evidence:* a native Frame client was merged on 2026-09-27
   ([PR #1130](https://github.com/WiVRn/WiVRn/pull/1130)); the PR author reports audio, H.264/H.265
@@ -119,17 +117,18 @@ install on the headset, and it does eye-tracked foveated streaming.
   ([#3411](https://github.com/alvr-org/ALVR/issues/3411)).
 
 **For flat games and the desktop: [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame)**
-(GPL-3.0, 17★, pushed 2026-11-01), a native port of Sean Gilleece's
+(GPL-3.0, 43★, pushed 2026-12-09), a native port of Sean Gilleece's
 [Moonlight XR](https://github.com/Gilleece/moonlight-android-xr), a client for [Sunshine](https://github.com/LizardByte/Sunshine)
 or [Apollo](https://github.com/ClassicOldSong/Apollo) hosts.
 
-- *Evidence:* v1.1.1 stable; per its README, used on one Frame (SteamOS 0.4.5, SteamVR 2.18)
-  against one Windows PC. Hardware H.264/HEVC decode, 72–144 Hz, Wi-Fi, adapter or USB cable.
+- *Evidence:* v1.5.0 (2026-12-09; 3D on the headset's GPU, microphone to Apollo-based hosts). An
+  earlier README reported use on one Frame (SteamOS 0.4.5, SteamVR 2.18) against one Windows PC; the
+  current one names no SteamOS version. Hardware H.264/HEVC decode, 72–144 Hz, Wi-Fi, adapter or USB cable.
 - *Choose it over Valve's flat streaming when:* you want a curved or 3D screen, per-button
   controller remapping, Apollo's virtual display, or a non-Steam host.
 - *Limits:* single-tester evidence. The older
-  [Lepton-based build](https://github.com/simplysanatori/moonlight-xr-lepton) is the fallback if
-  the native one misbehaves.
+  [Lepton-based build](https://github.com/simplysanatori/moonlight-xr-lepton) was archived on its
+  author's word in favour of this native client (now v1.5.0, 2026-12-09); its APKs stay downloadable.
 
 **Helpers for PC streaming**
 
@@ -139,7 +138,7 @@ or [Apollo](https://github.com/ClassicOldSong/Apollo) hosts.
 - [Frame Control](https://github.com/saphid/frame-control) ships a Linux wireless-adapter doctor
   (see Tooling).
 - [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) (MIT,
-  65★, pushed 2026-10-16): a Windows app that sets the stream's bitrate and foveation, graphs what
+  85★, pushed 2026-10-16): a Windows app that sets the stream's bitrate and foveation, graphs what
   the encoder actually produces, and edits Steam Link's hidden settings. *Limits:* Windows 11
   and NVIDIA for the measurements. Its encoder monitor hooks into SteamVR on the PC, and Auto Tune reads the
   driver's memory. The optional 500 Mbps override patches a SteamVR driver file (with a verified
@@ -166,7 +165,7 @@ Windows or Linux PC.
 
 **Open options, both young:**
 
-- **[OXRSys](https://github.com/demonixis/oxrsys)** (MPL-2.0, 114★, pushed 2026-11-01) is an
+- **[OXRSys](https://github.com/demonixis/oxrsys)** (MPL-2.0, 137★, pushed 2026-12-10) is an
   open-source OpenXR runtime for macOS (Metal, MoltenVK, VideoToolbox H.264/H.265). Upstream ships
   clients for Quest, Pico and Vision Pro. Its Steam Frame client is an open draft,
   [PR #30](https://github.com/demonixis/oxrsys/pull/30), not merged.
@@ -176,9 +175,9 @@ Windows or Linux PC.
   and adds a Wine path for some Windows VR games, building on
   [oxrsys-winebridge](https://github.com/anoshmisiosdev/oxrsys-winebridge). *Evidence:* its own README only. It was published on 2026-10-30, has no outside
   reports yet (no stars or issues), and says it was tested on macOS 27 on Apple Silicon only. Its
-  latency and game claims have not been reproduced by anyone else. *Known issue:* its published
-  version does not build the headset client on SteamOS 0.5.8 (build 20261106), which dropped the
-  OpenXR headers it used; a fix is staged but not yet released.
+  latency and game claims have not been reproduced by anyone else. *Known issue, fixed:* the headset client
+  stopped building on SteamOS 0.5.8 (build 20261106), which dropped the OpenXR headers it used; the fix
+  was published on 2026-11-13. It has not yet been tested on the 0.5.11 stable build.
 
 As far as we found, these are the only public Mac-to-Frame VR paths. Neither has independent test
 reports yet. Reports from other Mac users would be the most useful addition to this section.
@@ -192,8 +191,8 @@ from a Mac to a Frame.*
 **Valve's built-in desktop** (Launch a program → Desktop) is a single KDE Plasma screen floating in
 VR. It is there on every headset and is the baseline.
 
-**Pick for a full desktop: [Frametop](https://github.com/Frametop/frametop)** (MIT, 330★, pushed
-2026-10-29). Several KDE screens of any size and shape around you, app windows pulled out into their
+**Pick for a full desktop: [Frametop](https://github.com/Frametop/frametop)** (MIT, 459★, pushed
+2026-12-11). Several KDE screens of any size and shape around you, app windows pulled out into their
 own panels, a mouse pointer that works across all of SteamVR, and experimental gaze pointing.
 
 - *Evidence:* per its README, tested on SteamOS 0.4.5; ships a `scripts/doctor.sh` that checks what
@@ -203,7 +202,7 @@ own panels, a mouse pointer that works across all of SteamVR, and experimental g
   pauses during VR games by default, to hand the game the headset (configurable). Gaze mode reads eye-tracker data that SteamOS 0.4 moved once already,
   so it may need an update after headset updates.
 
-**Alternative: [WayVR](https://github.com/wayvr-org/wayvr)** (GPL-3.0, 1470★, pushed 2026-10-30),
+**Alternative: [WayVR](https://github.com/wayvr-org/wayvr)** (GPL-3.0, 1539★, pushed 2026-12-11),
 the long-standing Linux VR overlay (formerly wlx-overlay-s).
 
 - *Choose it when:* you want individual apps floating around you rather than a full KDE desktop, or
@@ -215,7 +214,7 @@ the long-standing Linux VR overlay (formerly wlx-overlay-s).
 **Also worth knowing**
 
 - [frame-shell](https://github.com/konsti219/frame-shell) (GPL-3.0, created 2026-10-14, pushed
-  2026-11-14): a standalone shell that replaces SteamVR on the headset, running on a Frame build of
+  2026-12-09): a standalone shell that replaces SteamVR on the headset, running on a Frame build of
   Monado ([frame-monado](https://github.com/konsti219/frame-monado)) and built from WayVR and WiVRn.
   Its [announcement](https://www.reddit.com/r/SteamFrame/comments/1xvjp3j/) (11-14) was r/SteamFrame's most
   upvoted tool post of November so far. *Evidence:* its own README and that thread. *Limits:* a month old,
@@ -242,14 +241,23 @@ interface, and its README warns that apps and services you use may not allow it.
 **Experimental projects, for people who want to help:**
 
 - [steam-frame-hand-tracking](https://github.com/spyjacob/steam-frame-hand-tracking) (MIT, pushed
-  2026-10-17): bare hands in PC-streamed games, tracked on the headset and sent to the PC as Frame
+  2026-11-12): bare hands in PC-streamed games, tracked on the headset and sent to the PC as Frame
   controllers. *Limits, per its README:* it runs the headset CPU hot (hottest core in the high 80s °C,
   peaks of 93–95 °C, and the headset rebooted once under heavy load), has a thermal watchdog, is laggy on fast wrist turns, and adds a Vulkan layer
   to the SteamVR compositor.
+- [UmeFrame](https://github.com/Minty245/UmeFrame) (MIT code, 92★, created 2026-11-29, pushed
+  2026-12-09): the most complete so far. Camera hand tracking given to SteamVR as tracked hands with
+  a full finger skeleton, both in the Frame's own SteamVR and in PC games streamed over Steam Link;
+  pinches act as controller buttons in games that only know controllers, and gestures open the
+  dashboard and toggle Room View. *Limits:* calls itself an early release. The default model is Meta's
+  [UmeTrack](https://github.com/facebookresearch/UmeTrack) research model, CC BY-NC 4.0 (not for
+  commercial use), built on your PC by the installer from Meta's download; the PC side listens on
+  UDP 27870. Finger tracking in standalone Frame games only where the game asks SteamVR for hands.
+  *Evidence:* its README ("works well day to day for us and our testers"); no SteamOS version named.
 - Frametop's [hands module](https://github.com/Frametop/frametop/blob/main/hands/README.md) (MIT
-  code): IR-camera hand tracking with MediaPipe models on ncnn, used for hand cut-outs and pinch
-  clicks. *Limits:* held back from the stable channel ("deferred") because of its CPU cost; the
-  experimental channel's installer offers it, on by default. The stock
+  code): IR-camera hand tracking with MediaPipe models on ncnn, used for screen pokes, pinches, grabs
+  and hand cut-outs in Frametop's desktop. Now has an optional NPU offload (`ft-npud`) that cuts its
+  CPU use, per its README. *Limits:* still marked experimental; only inside Frametop. The stock
   MediaPipe models are Apache-2.0; its fine-tuned models on Hugging Face are
   [CC BY-NC 4.0](https://huggingface.co/DeeJanuz/frametop-hands-models), so not for commercial use.
 - [frame-hands](https://github.com/eyfeldb/frame-hands) (MIT): headset tracker plus SteamVR driver
@@ -265,7 +273,7 @@ headsets. We found no Frame port.
 install on the headset: a SteamVR setting plus a VRCFaceTracking module.
 
 **Pick when you want more: [frameeyeosc](https://github.com/sasaken1102r/frameeyeosc)** (sasaken1102r's
-fork; MIT, 115★, pushed 2026-11-01). It adds smoothing, per-user eyelid calibration and, with the eye
+fork; MIT, 162★, pushed 2026-11-30). It adds smoothing, per-user eyelid calibration and, with the eye
 cameras, widened eyes, squints and pupil size. It outputs OSC, LiveLink or its own VRCFaceTracking
 module.
 
@@ -278,12 +286,12 @@ module.
   worse ([its post](https://www.reddit.com/r/SteamFrame/comments/1xtrtr4/)). *Evidence:* its own
   README only.
 - The [original frameeyeosc](https://github.com/konsti219/frameeyeosc) (MIT) is the proof of concept
-  it forked from; its own README points users to Babble instead.
+  it forked from; its README points users to Babble instead, and it was archived by 2026-12-11.
   [frameeye-helper](https://github.com/miyu0-bit/frameeye-helper) (MIT) is a one-button installer
   for frameeyeosc.
 
 **Pick for expressions and mouth: [Babble Frame Runtime](https://github.com/Project-Babble/Babble-Frame-Runtime)**
-(GPL-3.0, 41★, pushed 2026-10-31). Eye openness, widen and pupil dilation from the eye cameras, plus
+(GPL-3.0, 88★, pushed 2026-12-06). Eye openness, widen and pupil dilation from the eye cameras, plus
 43 mouth blendshapes from a wired Babble face tracker, sent to VRCFaceTracking. Installs as a SteamVR
 driver with a settings page and pauses the cameras when the headset is off your head.
 
@@ -292,7 +300,7 @@ driver with a settings page and pauses the cameras when the headset is off your 
   README.
 - *Forks:* [Vamprigamer005's](https://github.com/Vamprigamer005/Babble-Frame-Runtime) (pushed
   2026-11-04) adds the HTC Vive Facial Tracker as the mouth camera;
-  [finaea's](https://github.com/finaea/Babble-Frame-Runtime) (pushed 2026-10-28) adds squint, gaze
+  [finaea's](https://github.com/finaea/Babble-Frame-Runtime) (pushed 2026-12-07) adds squint, gaze
   smoothing and blink hold from frameeyeosc, and any USB webcam as the mouth camera. Both GPL-3.0.
 
 **Alternatives:** [vrcft-steam-frame](https://github.com/hakumaguro/vrcft-steam-frame) (MIT), a
@@ -303,11 +311,13 @@ feeds to EyeTrackVR, for people who run their own models.
 ## Passthrough
 
 **Valve's Room View** is built in: double-press the headset's side button or the Steam button on
-either controller. Since SteamOS 0.5.8 beta it also works while you stream PC VR: the stream stays
-visible, and games with OpenXR mixed-reality support blend with the room.
+either controller. Since SteamOS 0.5 (stable 2026-12-01) it also works while you stream PC VR: the stream stays
+visible, and games with OpenXR mixed-reality support blend with the room. With SteamVR 2.19 on the PC,
+a chroma key lets a game (or the dashboard) choose where the room shows, with per-app settings on the
+PC; keying forces the cameras on, which costs battery.
 
-**Pick for hands-free toggling: [KnockThru](https://github.com/VioletTides/KnockThru)** (MIT, 12★,
-pushed 2026-10-28). Knock twice on the headset to see the room; three times to switch between
+**Pick for hands-free toggling: [KnockThru](https://github.com/VioletTides/KnockThru)** (MIT, 37★,
+pushed 2026-11-10). Knock twice on the headset to see the room; three times to switch between
 blended and room-only. SquintThru (below) is also hands-free but has no licence file.
 
 - *Evidence:* CI, and its detector is tested against motion recorded on a Frame (the recordings and
@@ -318,13 +328,13 @@ blended and room-only. SquintThru (below) is also hands-free but has no licence 
 
 - [frame-passthrough-shortcuts](https://github.com/KominoVR/frame-passthrough-shortcuts) (MIT):
   thumbstick gestures for blended/opaque passthrough and, with the Arcturus colour module, colour vs
-  infrared. No push since 2026-09-25.
+  infrared. Last pushed 2026-11-04.
 - [frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) (MIT) puts passthrough,
   among other actions, on the aux button (uses a private SteamVR interface).
 - [SquintThru](https://github.com/huntergcook/SquintThru): squint one eye to see the room. Runs on
   the headset, reads eye data through a private interface, and turns on Steam's local debug port
   (127.0.0.1:8080) itself to press Room View. Pushed 2026-10-30. *Still no licence file* as of
-  2026-11-06.
+  2026-12-11.
 - [frame-autopass](https://github.com/bod09/frame-autopass) (MIT): for the Arcturus colour module,
   switches to infrared passthrough in the dark and back. Tested on SteamOS 0.3.0 / SteamVR 2.17.10
   per its README, so check it on newer versions.
@@ -350,25 +360,29 @@ how you want to work:
 
 Frametop, Frame Tweaks and Cuff (see Overlays) also bundle dictation as an option.
 
-**Microphone: [Frame Mic Tuner](https://github.com/sasaken1102r/frame-mic-tuner)** (MIT, 43★,
-pushed 2026-10-31). A SteamVR panel that switches echo cancellation and noise suppression per audio
+**Microphone: [Frame Mic Tuner](https://github.com/sasaken1102r/frame-mic-tuner)** (MIT, 68★,
+pushed 2026-12-01). A SteamVR panel that switches echo cancellation and noise suppression per audio
 output (speakers, USB-C, Bluetooth) and shows the live signal path. No telemetry, per its README. With
 update checks on, it contacts GitHub daily and the author's site for an app list; both can be turned
-off. SteamOS 0.5.7 beta adds Valve's own switches for echo cancellation and noise suppression (with
+off. SteamOS 0.5 adds Valve's own switches for echo cancellation and noise suppression (with
 the Steam Client beta); the Tuner still adds the per-output choice and the signal view.
 
-**Known bug workaround: [steam-frame-audio-fix](https://github.com/Rangermike96/steam-frame-audio-fix)**
-(MIT). Brings back external-headphone audio that goes silent when an app opens the mic, a bug
-tracked at Valve as [SteamOS #2896](https://github.com/ValveSoftware/SteamOS/issues/2896)
-(still open as of 2026-11-06). Tested on one
-headset; it warns when your PipeWire version differs from the one it was tested on. Valve's SteamOS
-0.5.7 beta notes list a fix for this bug, so on that build you may no longer need it.
+**Known bug, now fixed by Valve:** external-headphone audio that goes silent when an app opens the
+mic ([SteamOS #2896](https://github.com/ValveSoftware/SteamOS/issues/2896), still open as of
+2026-12-11). SteamOS 0.5 lists a fix, so update first. The community workaround,
+[steam-frame-audio-fix](https://github.com/Rangermike96/steam-frame-audio-fix) (MIT), was archived on
+2026-12-05: its author says the bug no longer happens on the latest stable SteamOS. It stays
+downloadable, unmaintained, if you still see the bug after updating.
 
 ## Input and remapping
 
 **Lighthouse trackers and controllers: [QuestLHSync](https://github.com/CreoleVR/QuestLHSync)** (MIT,
-215★, pushed 2026-10-18). Keeps a Lighthouse play space aligned with the Frame's own tracking by
+318★, pushed 2026-11-01). Keeps a Lighthouse play space aligned with the Frame's own tracking by
 watching base-station flashes with the headset cameras, with nothing mounted on the headset.
+Base Station 2.0 power: [lhctl](https://github.com/PhoenixSheppy/lhctl) (MIT, created 2026-11-25)
+turns base stations on, to standby or to sleep over Bluetooth from a Base Stations tab in the SteamVR
+dashboard, and can follow the headset's own sleep and wake. *Evidence:* its README, verified on its
+author's hardware; no SteamOS version named.
 
 - *Evidence:* Frame support by @NotZoeyDev; installs without root on the Frame per its README.
 
@@ -387,14 +401,15 @@ actions for one to five presses, a long press and taps on the headset.
 - [Frame Input](https://github.com/uxandy/frame-input) (MIT): shares a keyboard and mouse plugged into
   the headset with a streamed Windows PC. *Depends on VirtualHere, which is proprietary.*
 
-**Research and niche:** [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) (GPL-3.0,
-research notes on PICO body trackers), [nso-frame-bridge](https://github.com/MichaelScottsman/nso-frame-bridge)
+**Research and niche:** [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) (research
+notes and source for PICO body trackers; *no licence file* as of 2026-12-11, though it was GPL-3.0 when
+first listed), [nso-frame-bridge](https://github.com/MichaelScottsman/nso-frame-bridge)
 (Apache-2.0, Switch Online GameCube controller).
 
 ## Overlays and HUDs
 
-**Pick: [frame-perf-overlay](https://github.com/sasaken1102r/frame-perf-overlay)** (MIT, 44★, pushed
-2026-10-31). Frame rate, CPU and GPU load, temperatures, power, battery and the Steam Link link,
+**Pick: [frame-perf-overlay](https://github.com/sasaken1102r/frame-perf-overlay)** (MIT, 62★, pushed
+2026-12-10). Frame rate, CPU and GPU load, temperatures, power, battery and the Steam Link link,
 following your head or worn on a controller like a watch.
 
 - *Evidence:* detailed README that is explicit about what each number does and doesn't measure; no
@@ -404,17 +419,17 @@ following your head or worn on a controller like a watch.
 
 - [FrameColor](https://github.com/beko-kerbecotton/framecolor) (MIT): display colour, gamma and
   presets from the dashboard, via a Vulkan layer in the compositor. No push since 2026-09-29.
-- [Frame Dock](https://github.com/guix8/framedock) (MIT, created 2026-11-03, pushed 2026-11-14): a
+- [Frame Dock](https://github.com/guix8/framedock) (MIT, created 2026-11-03, pushed 2026-11-26): a
   SteamVR overlay with a performance HUD, colour correction, a browser panel and device controls on
   your wrist, plus gaze-following sharpening. *Evidence:* its own README only.
 - [Frame Studio / Frame Home](https://github.com/Toastconcern/FrameStudio) (AGPL-3.0, pushed
-  2026-11-01): custom environments behind the Steam menu and loading screens, with an editor on
+  2026-11-25): custom environments behind the Steam menu and loading screens, with an editor on
   PC/Mac/Linux.
 - Fan control: [Fan Control for Framey](https://github.com/chaosfox26/frame-fan) (GPL-2.0) and
   [steam-frame-fan-panel](https://github.com/dhies23/steam-frame-fan-panel) (GPL-3.0). Both need
   root to install, and Fan Control says its cooling components run as root. Changing cooling
   behaviour on a headset you wear is your call; neither has independent reports yet.
-- [Cuff](https://github.com/Brobert-in-aus/cuff) (MIT, 13★, created 2026-10-25, pushed 2026-11-05):
+- [Cuff](https://github.com/Brobert-in-aus/cuff) (MIT, 20★, created 2026-10-25, pushed 2026-11-05):
   a panel on the back of your wrist with the time, headset, controller and headphone batteries, an
   alert when the headset stops charging (a flat battery pack), quick actions (dictation, mic mute,
   passthrough, recentre, clip recording, screenshot) and plugin tabs. An optional Windows app types
@@ -427,7 +442,7 @@ following your head or worn on a controller like a watch.
 ## Media
 
 **Pick for local and network video: [FramePlayerX](https://github.com/remotesojourner/frameplayerx)**
-(Apache-2.0, 73★, pushed 2026-11-06), a native player for flat, 180°, 360° and fisheye video in 2D or
+(Apache-2.0, 170★, pushed 2026-12-10), a native player for flat, 180°, 360° and fisheye video in 2D or
 3D, from the headset, microSD, USB or a media server (Jellyfin, Emby, Plex, SMB, WebDAV, DLNA,
 DeoVR and HereSphere feeds). A fork of yellkell's
 [FramePlayer](https://github.com/yellkell/frameplayer).
@@ -440,7 +455,7 @@ DeoVR and HereSphere feeds). A fork of yellkell's
   what is in them. The phone remote serves a page on your network, protected by a code; linking Plex
   signs in through Plex's servers.
 
-**Alternative: [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR)** (GPL-3.0, 16★, created
+**Alternative: [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR)** (GPL-3.0, 49★, created
 2026-11-03), a native player built for decoding performance: per its README, 8K 60 fps HEVC with
 hardware decode going straight to the GPU, and eye-tracked foveated rendering at 3780 × 3780 per eye,
 120 Hz. Stereo focus follows your gaze in 3D video. Plays from the headset, SMB or a Stash media server; also
@@ -451,8 +466,8 @@ runs on Linux PCs with SteamVR. A fork of [tuxVRdome](https://github.com/tzyvkq9
 
 - **PC-hosted video and games in 3D:** Moonlight XR (see PC streaming) shows side-by-side and
   top-bottom 3D from the PC, and can turn 2D into 3D with a depth model.
-- **Web 360° and VR180 video:** WebXR now works in the stock Chromium 157 Flatpak from Flathub on the
-  SteamOS 0.5.7 beta (see Getting games and apps to run).
+- **Web 360° and VR180 video:** WebXR now works in the stock Chromium Flatpak (157 and later) from
+  Flathub on SteamOS 0.5 (see Getting games and apps to run).
   [video2webxr](https://github.com/phit/video2webxr) (ISC), a Chromium extension, adds a VR button to
   360° and VR180 videos; its author reports it works with that Chromium on the Frame. No DRM video.
 - **Any Chrome video in 3D:** [FrameDepth](https://github.com/guix8/framedepth) (GPL-3.0; ZipDepth
@@ -470,6 +485,17 @@ runs on Linux PCs with SteamVR. A fork of [tuxVRdome](https://github.com/tzyvkq9
 - **Recording clips:** Steam's built-in game recording (its own tab in Settings, per users). Cuff (see
   Overlays) adds a button on the wrist that saves a clip of the last few seconds.
 - **Phone mirroring:** [scrcpy4Frame](https://github.com/xhuytox/scrcpy4Frame) (MIT), a scrcpy wrapper.
+- **Consoles and other HDMI sources:** [FrameGrab](https://github.com/RxVreality/FrameGrab) (MIT, created
+  2026-11-29) shows a USB HDMI capture card's picture on a big screen in the headset, with sound, at up
+  to 1080p50 or 768p60 over the Frame's USB 2 port. SteamOS has no driver for USB video devices
+  ([SteamOS #2859](https://github.com/ValveSoftware/SteamOS/issues/2859)), so it carries its own.
+  *Evidence:* one capture card (MacroSilicon MS2130) and a Switch 2, on its author's headset; its README
+  says it was largely AI-written and not yet reviewed by an experienced programmer.
+- **Streaming sites as apps:** [frame-webapps](https://github.com/breferrari/frame-webapps) (MIT,
+  created 2026-11-21) puts a website in the Steam library as its own app, in Flathub Chromium with
+  Widevine DRM and controller navigation, each with its own browser profile. *Evidence:* tested on
+  SteamOS 0.5.10, SteamVR 2.19.4 and Chromium 158, per its README; Crunchyroll, Twitch, Kick and Xbox
+  Cloud Gaming tried in the headset.
 
 ## Getting games and apps to run
 
@@ -478,7 +504,7 @@ ratings cover Steam games in standalone mode. Android apps run in Lepton, Valve'
 Valve's Devkit Client can install your own builds.
 
 **Pick for Quest games and sideloading: [FramePort](https://github.com/spoopyghosty0/frameport)**
-(GPL-3.0, 228★, pushed 2026-10-26). Converts and patches Quest games for the Frame (through
+(GPL-3.0, 314★, pushed 2026-11-09). Converts and patches Quest games for the Frame (through
 [OVRPort](https://github.com/Android-XR-Bridge/OVRPort) and Lepton), installs Android, Linux and
 Windows apps, and adds them to your Steam library. Runs on Windows, macOS and Linux.
 
@@ -496,11 +522,6 @@ Windows apps, and adds them to your Steam library. Runs on Windows, macOS and Li
   Windows apps and Linux ARM64 builds through Valve's devkit protocol. No telemetry, per its README.
 - [FrameLoad](https://github.com/Crypto90/frameload) (GPL-3.0): installs and ports Android VR games
   from inside the headset, no PC; uses FramePort for porting.
-- [ReFrame](https://github.com/Gabiga71/ReFrame) (MIT per its README, created 2026-11-03): a fork of
-  [Revive](https://github.com/LibreVR/Revive) for Oculus PC VR games streamed from a Windows PC
-  through SteamVR. Per its README, First Contact and Lone Echo run with picture, sound and
-  controllers; check Revive's compatibility list before buying anything for it. Needs Meta's Horizon
-  PC app installed on the PC.
 - [steam-frame-android](https://github.com/tpmullan/steam-frame-android) (GPL-3.0): everyday Android
   apps with Google Play (stock Waydroid images in rootless podman, no system changes), launched from
   the Steam library. Ships no Google software itself. Developed in a separate repository; last
@@ -513,15 +534,16 @@ Windows apps, and adds them to your Steam library. Runs on Windows, macOS and Li
 
 **Specific fixes**
 
-- **WebXR in the browser:** SteamOS 0.5.7 beta enables WebXR in Chromium 157 and later, and the
-  Flathub Chromium Flatpak was on 157 by 2026-11-06. One user reports the WebXR samples pass in VR and
-  AR ([thread](https://www.reddit.com/r/SteamFrame/comments/1xp9qwd/)); others still see "VR not
-  found". It also needs SteamVR 2.18.4 or later. For now, install it from Discover with the system
+- **WebXR in the browser:** SteamOS 0.5 (stable since 2026-12-01) enables WebXR in Chromium 157 and
+  later, which the Flathub Chromium Flatpak has been since early November. In November, one beta user
+  reported the WebXR samples passing in VR and AR
+  ([thread](https://www.reddit.com/r/SteamFrame/comments/1xp9qwd/)) while others still saw "VR not
+  found"; we have not seen a report from the stable build yet. Install it from Discover with the system
   "Flathub" source, not "Flathub (User)"
-  ([comment](https://www.reddit.com/r/SteamFrame/comments/1xpe201/comment/19s8gkbm9m8zl/)). On the
-  stable channel,
+  ([comment](https://www.reddit.com/r/SteamFrame/comments/1xpe201/comment/19s8gkbm9m8zl/)). On an older
+  OS,
   [Chromium with WebXR](https://github.com/saphid/chromium-webxr-steam-frame) (BSD-3-Clause), a
-  Chromium build whose WebXR "Enter VR" works on the Frame, is still the way (tested on SteamOS 0.3.0
+  Chromium build whose WebXR "Enter VR" works on the Frame, is the way (tested on SteamOS 0.3.0
   per its README).
 - [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) (MIT): patched Proton and Turnip
   for the native ARM64 World of Warcraft client.
@@ -535,8 +557,8 @@ Windows apps, and adds them to your Steam library. Runs on Windows, macOS and Li
 
 ## Tooling
 
-**Headset manager: [Frame Control](https://github.com/saphid/frame-control)** (MIT, 127★, pushed
-2026-11-01). Manage the headset from macOS, Windows, Linux or a build-it-yourself iPhone app, over SSH: live view, installs,
+**Headset manager: [Frame Control](https://github.com/saphid/frame-control)** (MIT, 197★, pushed
+2026-12-11). Manage the headset from macOS, Windows, Linux or a build-it-yourself iPhone app, over SSH: live view, installs,
 files, text, battery and status.
 
 - *Evidence:* publishes a
@@ -544,7 +566,7 @@ files, text, battery and status.
   that separates features tested on a real Frame from those checked only in a VM or by automated
   tests; already documents the SteamOS 0.5.6 beta's connection changes.
 - *Alternatives:* [Frame Connect](https://github.com/DevctioN/FrameConnect) (MIT, Windows only);
-  [FrameMate](https://github.com/nailuj05/framemate) (GPL-3.0, 121★) for a phone companion with
+  [FrameMate](https://github.com/nailuj05/framemate) (GPL-3.0, 174★) for a phone companion with
   mirroring and notifications.
 
 **Tweaks and configuration**
@@ -602,7 +624,7 @@ progress.
 
 - [steam-frame-pd100-mount](https://github.com/DeeJanuz/steam-frame-pd100-mount) (MIT): 3D-printable
   mounts for a BoboVR PD100 battery dock on the rear pod.
-- [Frame Workshop](https://github.com/Nieko27/Frame-Workshop) (CERN-OHL-S-2.0, 89★): open designs
+- [Frame Workshop](https://github.com/Nieko27/Frame-Workshop) (CERN-OHL-S-2.0, 110★): open designs
   in progress, such as a face tracker and a general-purpose radio dongle. Its README marks them R&D
   or work in progress.
 - [3dscan-ArcturusCamera](https://github.com/ravngr/3dscan-ArcturusCamera) (CC-BY-SA-4.0): a 3D scan
