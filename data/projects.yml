@@ -6,13 +6,14 @@
 
 # Camera access
 - {repo: Frametop/frametop, provides: [desktop, input, eyes, hands, camera], runs_on: headset,
-   note: "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental channel; held back from stable for its CPU cost)"}
+   note: "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental, with optional NPU offload)"}
 - {repo: Curtis-VL/FrameEyeCameraFeed, provides: [camera, eyes], runs_on: headset, note: "Eye-camera feeds for EyeTrackVR"}
 - {repo: danthedaniel/roommate-radar, provides: [camera, passthrough], note: "Highlights people nearby using the tracking cameras and object detection"}
 - {repo: Sippbox/frame-passthrough-pip, provides: [camera, passthrough], note: "Passthrough camera as a picture-in-picture panel"}
 - {repo: MrDarkMoon/phone-screen, provides: [camera], note: "Tracks a real phone with the tracking cameras and shows it in VR"}
 
 # Hands
+- {repo: Minty245/UmeFrame, provides: [hands], note: "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC"}
 - {repo: spyjacob/steam-frame-hand-tracking, provides: [hands], note: "Optical hand tracking for PC streaming"}
 - {repo: eyfeldb/frame-hands, provides: [hands, input], runs_on: headset, note: "Experimental hand tracking with SteamVR input"}
 - {repo: wassan0330/frame-finger-correction, provides: [input], runs_on: headset, note: "Per-finger dead zones for controller finger curl (Japanese README, English UI)"}
@@ -139,6 +140,7 @@
 - {repo: dividebysandwich/stealth-mission-89, provides: [game]}
 - {repo: ElHombreAlex/FTL-Faster-Than-Light-VR, provides: [game]}
 - {repo: SpeedBreakerProject/speedbreaker-carbon, provides: [game]}
+- {repo: breferrari/frame-webapps, provides: [media], runs_on: headset, note: "Websites as Steam library apps, in Chromium with DRM and controller support"}
 - {repo: Cuteminded/JellyXR, provides: [media], note: "Jellyfin movies and shows in VR"}
 - {repo: remotesojourner/frameplayerx, provides: [media], runs_on: headset, note: "Native video player: local files and media servers, hardware decode"}
 - {repo: yellkell/frameplayer, provides: [media], runs_on: headset, note: "The video player FramePlayerX forked from"}
@@ -162,6 +164,5 @@
 - {repo: ravngr/3dscan-ArcturusCamera, provides: [hardware], note: "3D scan of the colour camera module"}
 - {repo: sirrenderstudios/Lainframe, provides: [overlay], note: "A character companion in the Steam menu"}
 - {repo: Crypto90/frameload, provides: [compat-fix, tooling], note: "Installs and ports Android VR games to the Frame"}
-- {repo: Gabiga71/ReFrame, provides: [compat-fix], runs_on: pc, note: "Revive fork for Oculus PC VR games streamed to the Frame"}
 - {repo: tpmullan/steam-frame-android, provides: [compat-fix, tooling], runs_on: headset, note: "Android apps with Google Play through rootless Waydroid"}
 - {repo: curiousjtuber/curiousj-framekit, provides: [tooling], runs_on: headset, note: "Setup scripts: Tailscale, distrobox from Desktop Mode, mouse cursor"}
