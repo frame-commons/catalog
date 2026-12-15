@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:17:49Z",
+ "generated": "2026-12-15T01:54:33Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -2324,7 +2324,7 @@
    "note": "Chromium build with immersive WebXR",
    "license": "BSD-3-Clause",
    "stars": 42,
-   "pushed_at": "2026-12-07",
+   "pushed_at": "2026-12-15",
    "archived": false,
    "provides": [
     "tooling",
@@ -3040,7 +3040,7 @@
    "description": "The Linux OpenXR streaming application to standalone headsets",
    "note": "OpenXR streaming from a Linux PC",
    "license": "GPL-3.0",
-   "stars": 1924,
+   "stars": 1925,
    "pushed_at": "2026-12-14",
    "archived": false,
    "provides": [

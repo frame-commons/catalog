@@ -100,7 +100,7 @@ so its code is public but not open source until its author adds one.
 
 | Project | What it does | Runs on | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|
-| [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | OpenXR streaming from a Linux PC | both | GPL-3.0 | 1924 | 2026-12-14 |  |
+| [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | OpenXR streaming from a Linux PC | both | GPL-3.0 | 1925 | 2026-12-14 |  |
 | [demonixis/oxrsys](https://github.com/demonixis/oxrsys) | OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30) | pc | MPL-2.0 | 139 | 2026-12-14 |  |
 | [simplysanatori/moonlight-xr-steam-frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) | Native Moonlight game-streaming client | headset | GPL-3.0 | 44 | 2026-12-09 |  |
 | [xhuytox/scrcpy4Frame](https://github.com/xhuytox/scrcpy4Frame) | Android phone mirroring in VR |  | MIT | 28 | 2026-11-08 |  |
@@ -188,7 +188,7 @@ so its code is public but not open source until its author adds one.
 | [spoopyghosty0/frameport](https://github.com/spoopyghosty0/frameport) | Installs and patches games to run on the headset |  | GPL-3.0 | 320 | 2026-12-13 |  |
 | [saphid/frame-control](https://github.com/saphid/frame-control) | Cross-platform headset manager over SSH: view, install, files | pc | MIT | 203 | 2026-12-15 |  |
 | [nailuj05/framemate](https://github.com/nailuj05/framemate) | Phone companion app |  | GPL-3.0 | 181 | 2026-12-03 |  |
-| [saphid/chromium-webxr-steam-frame](https://github.com/saphid/chromium-webxr-steam-frame) | Chromium build with immersive WebXR |  | BSD-3-Clause | 42 | 2026-12-07 |  |
+| [saphid/chromium-webxr-steam-frame](https://github.com/saphid/chromium-webxr-steam-frame) | Chromium build with immersive WebXR |  | BSD-3-Clause | 42 | 2026-12-15 |  |
 | [bigbossafman/VR-Mod-Vibecoding-Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) | Claude skill that turns a flat PC game into a VR mod |  | MIT | 37 | 2026-09-06 |  |
 | [Cogential/frametanium](https://github.com/Cogential/frametanium) | App installer and updater that discovers Frame projects |  | none found | 33 | 2026-10-22 |  |
 | [lhns/steam-frame-nix](https://github.com/lhns/steam-frame-nix) | Nix Home Manager modules for the headset | headset | Apache-2.0 | 27 | 2026-10-17 |  |
@@ -219,7 +219,7 @@ so its code is public but not open source until its author adds one.
 | Project | What it does | Runs on | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|
 | [spoopyghosty0/frameport](https://github.com/spoopyghosty0/frameport) | Installs and patches games to run on the headset |  | GPL-3.0 | 320 | 2026-12-13 |  |
-| [saphid/chromium-webxr-steam-frame](https://github.com/saphid/chromium-webxr-steam-frame) | Chromium build with immersive WebXR |  | BSD-3-Clause | 42 | 2026-12-07 |  |
+| [saphid/chromium-webxr-steam-frame](https://github.com/saphid/chromium-webxr-steam-frame) | Chromium build with immersive WebXR |  | BSD-3-Clause | 42 | 2026-12-15 |  |
 | [Rangermike96/steam-frame-audio-fix](https://github.com/Rangermike96/steam-frame-audio-fix) (archived) | USB and Bluetooth audio fix |  | MIT | 9 | 2026-12-05 |  |
 | [AstronautCheetah/frame-tweaks](https://github.com/AstronautCheetah/frame-tweaks) | Tweak installer | headset | MIT | 6 | 2026-12-11 | yes |
 | [daniel-lynch/ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) | OVRPlugin ABI on top of OpenXR |  | MIT | 6 | 2026-09-23 |  |
