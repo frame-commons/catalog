@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:54:33Z",
+ "generated": "2026-12-15T02:22:09Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -606,6 +606,24 @@
    "source": "curated"
   },
   {
+   "repo": "breferrari/frame-webapps",
+   "url": "https://github.com/breferrari/frame-webapps",
+   "description": "Websites as Steam Frame apps with controller support",
+   "note": "Websites as Steam library apps, in Chromium with DRM and controller support",
+   "license": "MIT",
+   "stars": 30,
+   "pushed_at": "2026-11-26",
+   "archived": false,
+   "provides": [
+    "media"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "breferrari/vr-pixel-refresher",
    "url": "https://github.com/breferrari/vr-pixel-refresher",
    "description": "Pixel refresher and image-retention test for VR headsets (OpenXR + Vulkan). Fills both eyes edge to edge with white, colour, noise and bars.",
@@ -620,6 +638,26 @@
    "install": null,
    "tested": [],
    "source": "topic"
+  },
+  {
+   "repo": "Brobert-in-aus/cuff",
+   "url": "https://github.com/Brobert-in-aus/cuff",
+   "description": "A wrist panel for the Steam Frame: time, batteries, quick actions and plugin tabs, as a SteamVR overlay",
+   "note": "Wrist panel: time, batteries, charging alert, quick actions, plugin tabs; optional Windows companion",
+   "license": "MIT",
+   "stars": 20,
+   "pushed_at": "2026-11-05",
+   "archived": false,
+   "provides": [
+    "overlay",
+    "voice",
+    "input"
+   ],
+   "implements": [],
+   "runs_on": "both",
+   "install": null,
+   "tested": [],
+   "source": "curated"
   },
   {
    "repo": "C0ldbloodthe0ry/frame-usb-link",
@@ -907,6 +945,25 @@
    "source": "curated"
   },
   {
+   "repo": "davidciglesias/before-your-frames",
+   "url": "https://github.com/davidciglesias/before-your-frames",
+   "description": "Before your Eyes VR mod with eye-tracking for Steam Frame",
+   "note": "Before Your Eyes VR mod using the Frame's eye tracking",
+   "license": "MIT",
+   "stars": 13,
+   "pushed_at": "2026-11-03",
+   "archived": false,
+   "provides": [
+    "game",
+    "eyes"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "DeeJanuz/steam-frame-pd100-mount",
    "url": "https://github.com/DeeJanuz/steam-frame-pd100-mount",
    "description": "3D-printable mounts that carry a BoboVR PD100 battery above or below the Valve Steam Frame's rear battery pod",
@@ -1064,6 +1121,25 @@
    "source": "curated"
   },
   {
+   "repo": "elliotttate/SteamFrame-Advanced-Options",
+   "url": "https://github.com/elliotttate/SteamFrame-Advanced-Options",
+   "description": "Steam Frame streaming controls, live encoder/link diagnostics and a reversible bitrate-ceiling patcher for SteamVR on Windows",
+   "note": "Windows app: streaming bitrate and foveation controls, encoder diagnostics, driver bitrate patch",
+   "license": "MIT",
+   "stars": 85,
+   "pushed_at": "2026-10-16",
+   "archived": false,
+   "provides": [
+    "streaming",
+    "tooling"
+   ],
+   "implements": [],
+   "runs_on": "pc",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "Elter71/magic-keyboard-linux-pair",
    "url": "https://github.com/Elter71/magic-keyboard-linux-pair",
    "description": "Pair an Apple Magic Keyboard over the USB cable on Linux / Steam Frame, like macOS does",
@@ -1147,24 +1223,45 @@
    "repo": "FauxxYT/StreamXR",
    "url": "https://github.com/FauxxYT/StreamXR",
    "description": "Watch YouTube in VR on the Steam Frame and SteamVR headsets!",
-   "note": null,
+   "note": "Browser extension: YouTube in SteamVR from a Windows PC",
    "license": "other",
    "stars": 38,
    "pushed_at": "2026-12-01",
    "archived": false,
-   "provides": [],
+   "provides": [
+    "media"
+   ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "pc",
    "install": null,
    "tested": [],
-   "source": "topic"
+   "source": "curated"
+  },
+  {
+   "repo": "finaea/Babble-Frame-Runtime",
+   "url": "https://github.com/finaea/Babble-Frame-Runtime",
+   "description": "Adds squint, gaze smoothing, blink hold, manual calibration and mjpeg stream or Baballonia mouth input to Babble Frame Runtime.",
+   "note": "Babble Frame Runtime fork: adds squint, gaze smoothing and blink hold",
+   "license": "GPL-3.0",
+   "stars": 7,
+   "pushed_at": "2026-12-07",
+   "archived": false,
+   "provides": [
+    "eyes",
+    "face"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
   },
   {
    "repo": "frame-commons/catalog",
    "url": "https://github.com/frame-commons/catalog",
    "description": "Catalog of Steam Frame community software, the steam-frame.yml manifest spec, and a compatibility table",
    "note": null,
-   "license": "other",
+   "license": "MIT",
    "stars": 6,
    "pushed_at": "2026-12-15",
    "archived": false,
@@ -1181,7 +1278,7 @@
    "repo": "frame-commons/charge-watch",
    "url": "https://github.com/frame-commons/charge-watch",
    "description": "Loud warnings (and optional phone push and auto-shutdown) when a Steam Frame is plugged in but not charging",
-   "note": null,
+   "note": "Warns out loud when the headset is plugged in but not charging, and says why (stuck QPH2 charger, no input, weak charger, 5 V only)",
    "license": "MIT",
    "stars": 12,
    "pushed_at": "2026-11-29",
@@ -1217,7 +1314,7 @@
    "repo": "frame-commons/xr-tweak",
    "url": "https://github.com/frame-commons/xr-tweak",
    "description": "Per-app render resolution, sharpening and foveation level for OpenXR apps on the Steam Frame (an implicit OpenXR layer)",
-   "note": null,
+   "note": "OpenXR layer: per-app render resolution, sharpening and foveation level",
    "license": "other",
    "stars": 0,
    "pushed_at": "2026-11-18",
@@ -1235,7 +1332,7 @@
    "repo": "Frametop/frametop",
    "url": "https://github.com/Frametop/frametop",
    "description": "Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR)",
-   "note": "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental channel; held back from stable for its CPU cost)",
+   "note": "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental, with optional NPU offload)",
    "license": "MIT",
    "stars": 460,
    "pushed_at": "2026-12-14",
@@ -1374,17 +1471,37 @@
    "repo": "guix8/framedepth",
    "url": "https://github.com/guix8/framedepth",
    "description": "Real-time 2D-to-3D for video and images in Chrome on the Steam Frame (unofficial)",
-   "note": null,
+   "note": "Live 2D-to-3D for video and pictures in Chrome, on the headset",
    "license": "GPL-3.0",
    "stars": 23,
    "pushed_at": "2026-11-14",
    "archived": false,
-   "provides": [],
+   "provides": [
+    "media"
+   ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "headset",
    "install": null,
    "tested": [],
-   "source": "topic"
+   "source": "curated"
+  },
+  {
+   "repo": "guix8/framedock",
+   "url": "https://github.com/guix8/framedock",
+   "description": "Performance HUD, colour correction, in-game dock, browser panel and device controls for the Steam Frame (SteamVR overlay)",
+   "note": "Wrist dock: performance HUD, colour correction, browser panel, device controls, gaze-following sharpening",
+   "license": "MIT",
+   "stars": 16,
+   "pushed_at": "2026-11-26",
+   "archived": false,
+   "provides": [
+    "overlay"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
   },
   {
    "repo": "hakumaguro/vrcft-steam-frame",
@@ -1720,6 +1837,24 @@
    "source": "curated"
   },
   {
+   "repo": "konsti219/frame-shell",
+   "url": "https://github.com/konsti219/frame-shell",
+   "description": "A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from WayVR and WiVRn.",
+   "note": "Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn",
+   "license": "GPL-3.0",
+   "stars": 62,
+   "pushed_at": "2026-12-12",
+   "archived": false,
+   "provides": [
+    "desktop"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "konsti219/frameeyeosc",
    "url": "https://github.com/konsti219/frameeyeosc",
    "description": "Transmitting Steam Frame Eye Trackign Data via OSC",
@@ -1786,6 +1921,25 @@
    "install": null,
    "tested": [],
    "source": "topic"
+  },
+  {
+   "repo": "Lropss/SteamFrame-Advanced-Options",
+   "url": "https://github.com/Lropss/SteamFrame-Advanced-Options",
+   "description": "Steam Frame streaming controls, live encoder/link diagnostics and a reversible bitrate-ceiling patcher for SteamVR on Windows",
+   "note": "SteamFrame Advanced Options fork: Auto Tune on SteamVR 2.18.4",
+   "license": "MIT",
+   "stars": 5,
+   "pushed_at": "2026-11-02",
+   "archived": false,
+   "provides": [
+    "streaming",
+    "tooling"
+   ],
+   "implements": [],
+   "runs_on": "pc",
+   "install": null,
+   "tested": [],
+   "source": "curated"
   },
   {
    "repo": "Malorn44/steam-frame-polykey",
@@ -1865,6 +2019,24 @@
    "archived": false,
    "provides": [
     "input"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "Minty245/UmeFrame",
+   "url": "https://github.com/Minty245/UmeFrame",
+   "description": "Hand Tracking for Steam Frame using UmeTrack & MediaPipe",
+   "note": "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC",
+   "license": "MIT",
+   "stars": 101,
+   "pushed_at": "2026-12-11",
+   "archived": false,
+   "provides": [
+    "hands"
    ],
    "implements": [],
    "runs_on": null,
@@ -1954,6 +2126,24 @@
    "archived": false,
    "provides": [
     "tooling"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "neitey/OpenXWA-Quest",
+   "url": "https://github.com/neitey/OpenXWA-Quest",
+   "description": "X-Wing Alliance - OpenXWA with OpenXR VR support. Standalone Meta Quest, Steam Frame port & PCVR mod. The goal of this project is to archive near-official release quality",
+   "note": "X-Wing Alliance VR (OpenXWA), with a Steam Frame port",
+   "license": "GPL-3.0",
+   "stars": 41,
+   "pushed_at": "2026-11-02",
+   "archived": false,
+   "provides": [
+    "game"
    ],
    "implements": [],
    "runs_on": null,
@@ -2065,6 +2255,25 @@
    "install": null,
    "tested": [],
    "source": "topic"
+  },
+  {
+   "repo": "Oliver-S3/frameassist",
+   "url": "https://github.com/Oliver-S3/frameassist",
+   "description": "FrameAssist - dictation and controller gestures for the Steam Frame, with streamed-PC delivery",
+   "note": "Voice typing on the headset, or into a streamed Windows PC through a paired helper",
+   "license": "MIT",
+   "stars": 3,
+   "pushed_at": "2026-11-12",
+   "archived": false,
+   "provides": [
+    "voice",
+    "input"
+   ],
+   "implements": [],
+   "runs_on": "both",
+   "install": null,
+   "tested": [],
+   "source": "curated"
   },
   {
    "repo": "oofz/framedesktop",
@@ -2215,6 +2424,24 @@
    ],
    "implements": [],
    "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "remotesojourner/frameplayerx",
+   "url": "https://github.com/remotesojourner/frameplayerx",
+   "description": "A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.",
+   "note": "Native video player: local files and media servers, hardware decode",
+   "license": "Apache-2.0",
+   "stars": 175,
+   "pushed_at": "2026-12-14",
+   "archived": false,
+   "provides": [
+    "media"
+   ],
+   "implements": [],
+   "runs_on": "headset",
    "install": null,
    "tested": [],
    "source": "curated"
@@ -2450,17 +2677,19 @@
    "repo": "seaweeduk/VideoFrameVR",
    "url": "https://github.com/seaweeduk/VideoFrameVR",
    "description": "VR video player for the Steam Frame and Linux SteamVR: smooth 8K HEVC playback, eye-tracked foveated rendering at 120 Hz, passthrough videos, stereo focus for 3D video, and Stash integration.",
-   "note": null,
+   "note": "Native video player with hardware decode and eye-tracked foveated rendering",
    "license": "GPL-3.0",
    "stars": 50,
    "pushed_at": "2026-12-13",
    "archived": false,
-   "provides": [],
+   "provides": [
+    "media"
+   ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "both",
    "install": null,
    "tested": [],
-   "source": "topic"
+   "source": "curated"
   },
   {
    "repo": "sframelab/frame-hands",
@@ -2477,6 +2706,25 @@
    "install": null,
    "tested": [],
    "source": "topic"
+  },
+  {
+   "repo": "Shark1nat0r/frame-eyecal",
+   "url": "https://github.com/Shark1nat0r/frame-eyecal",
+   "description": "Eye tracking calibration and accuracy test for the Steam Frame",
+   "note": "Eye-tracking calibration by hand, and an accuracy test",
+   "license": "MIT",
+   "stars": 31,
+   "pushed_at": "2026-12-09",
+   "archived": false,
+   "provides": [
+    "eyes",
+    "tooling"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
   },
   {
    "repo": "ShigemoriYuuya/roy-controller-finger-smoother",
@@ -2713,7 +2961,7 @@
    "repo": "SteffanDonal/SRanipatch",
    "url": "https://github.com/SteffanDonal/SRanipatch",
    "description": "Unofficial SRanipal runtime for the VIVE Facial Tracker & VRCFT on Windows and Steam Frame",
-   "note": null,
+   "note": "VIVE Facial Tracker on the headset, into VRCFaceTracking, without the SRanipal SDK",
    "license": null,
    "stars": 6,
    "pushed_at": "2026-11-17",
@@ -2750,6 +2998,24 @@
    "archived": false,
    "provides": [
     "tooling"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "SULSTERMINATOR/BotW-BetterVR",
+   "url": "https://github.com/SULSTERMINATOR/BotW-BetterVR",
+   "description": "A project aimed at providing a better PC VR mode for BotW using the Cemu emulator on Steam Frame",
+   "note": "BotW VR mod for Cemu; this fork adds an unofficial Linux port (not tested on the Frame)",
+   "license": "MIT",
+   "stars": 10,
+   "pushed_at": "2026-11-03",
+   "archived": false,
+   "provides": [
+    "game"
    ],
    "implements": [],
    "runs_on": null,
@@ -2898,6 +3164,25 @@
    "source": "curated"
   },
   {
+   "repo": "tpmullan/steam-frame-android",
+   "url": "https://github.com/tpmullan/steam-frame-android",
+   "description": "Android with Google Play on the Steam Frame: rootless Waydroid runtime, controller support and Steam integration. Ships no Google apps.",
+   "note": "Android apps with Google Play through rootless Waydroid",
+   "license": "GPL-3.0",
+   "stars": 12,
+   "pushed_at": "2026-11-18",
+   "archived": false,
+   "provides": [
+    "compat-fix",
+    "tooling"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "travelerdev/frameloader",
    "url": "https://github.com/travelerdev/frameloader",
    "description": "Frameloader is a drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.",
@@ -2982,6 +3267,25 @@
    "source": "topic"
   },
   {
+   "repo": "Vamprigamer005/Babble-Frame-Runtime",
+   "url": "https://github.com/Vamprigamer005/Babble-Frame-Runtime",
+   "description": "Steam Frame Babble Runtime",
+   "note": "Babble Frame Runtime fork: the HTC Vive Facial Tracker as the mouth camera",
+   "license": "GPL-3.0",
+   "stars": 1,
+   "pushed_at": "2026-11-04",
+   "archived": false,
+   "provides": [
+    "eyes",
+    "face"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "VioletTides/KnockThru",
    "url": "https://github.com/VioletTides/KnockThru",
    "description": "Double knock to toggle Steam Frame passthrough",
@@ -3000,13 +3304,31 @@
    "source": "curated"
   },
   {
+   "repo": "wassan0330/frame-finger-correction",
+   "url": "https://github.com/wassan0330/frame-finger-correction",
+   "description": "",
+   "note": "Per-finger dead zones for controller finger curl (Japanese README, English UI)",
+   "license": "MIT",
+   "stars": 13,
+   "pushed_at": "2026-11-09",
+   "archived": false,
+   "provides": [
+    "input"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
    "repo": "wayvr-org/wayvr",
    "url": "https://github.com/wayvr-org/wayvr",
    "description": "Your way to enjoy VR on Linux, incl. Frame. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.",
    "note": "Wayland and X11 windows in VR",
    "license": "GPL-3.0",
    "stars": 1549,
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-15",
    "archived": false,
    "provides": [
     "desktop",
@@ -3014,6 +3336,25 @@
    ],
    "implements": [],
    "runs_on": "headset",
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "wazooda/cockpit-portal",
+   "url": "https://github.com/wazooda/cockpit-portal",
+   "description": "See your real hands and controls in PC VR flight and racing sims on Steam Frame",
+   "note": "Passthrough window inside PC-streamed flight and racing sims",
+   "license": "MIT",
+   "stars": 4,
+   "pushed_at": "2026-11-05",
+   "archived": false,
+   "provides": [
+    "passthrough",
+    "streaming"
+   ],
+   "implements": [],
+   "runs_on": "both",
    "install": null,
    "tested": [],
    "source": "curated"
@@ -3082,6 +3423,24 @@
    ],
    "implements": [],
    "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "yellkell/frameplayer",
+   "url": "https://github.com/yellkell/frameplayer",
+   "description": "",
+   "note": "The video player FramePlayerX forked from",
+   "license": "Apache-2.0",
+   "stars": 16,
+   "pushed_at": "2026-12-02",
+   "archived": false,
+   "provides": [
+    "media"
+   ],
+   "implements": [],
+   "runs_on": "headset",
    "install": null,
    "tested": [],
    "source": "curated"
