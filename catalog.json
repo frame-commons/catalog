@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:33:59Z",
+ "generated": "2026-12-17T21:35:44Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -1527,7 +1527,7 @@
    "note": null,
    "license": "MIT",
    "stars": 8,
-   "pushed_at": "2026-12-15",
+   "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
     "tooling"
@@ -3004,7 +3004,7 @@
    "description": "A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.",
    "note": "Native video player: local files and media servers, hardware decode",
    "license": "Apache-2.0",
-   "stars": 180,
+   "stars": 181,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
@@ -3242,7 +3242,7 @@
    "description": "Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands for 1-5 presses and a long press (unofficial) / Steam Frame の aux ボタンのショートカット（非公式）",
    "note": "Shortcuts on the auxiliary buttons",
    "license": "MIT",
-   "stars": 13,
+   "stars": 14,
    "pushed_at": "2026-12-06",
    "archived": false,
    "provides": [
@@ -3395,7 +3395,7 @@
    "description": "Eye tracking calibration and accuracy test for the Steam Frame",
    "note": "Eye-tracking calibration by hand, and an accuracy test",
    "license": "MIT",
-   "stars": 33,
+   "stars": 34,
    "pushed_at": "2026-12-16",
    "archived": false,
    "provides": [

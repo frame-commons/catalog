@@ -83,7 +83,7 @@ Also here: [Frametop/frametop](#desktop-and-windows-6)
 | [sasaken1102r/frameeyeosc](https://github.com/sasaken1102r/frameeyeosc) | frameeyeosc fork: gaze, eyelids, pupils over OSC, LiveLink and a VRCFT module | [face](#face-6) |  | autostart, internet, cameras | MIT | 166 | 2026-11-30 |  |
 | [Project-Babble/Babble-Frame-Runtime](https://github.com/Project-Babble/Babble-Frame-Runtime) | Eye and mouth expressions on the headset, into VRCFaceTracking | [face](#face-6) | headset | autostart, injects, cameras | GPL-3.0 | 94 | 2026-12-12 |  |
 | [konsti219/frameeyeosc](https://github.com/konsti219/frameeyeosc) (archived) | Eye-tracking data over OSC |  |  |  | MIT | 76 | 2026-11-13 |  |
-| [Shark1nat0r/frame-eyecal](https://github.com/Shark1nat0r/frame-eyecal) | Eye-tracking calibration by hand, and an accuracy test | [tooling](#tooling-35) | headset | autostart, injects, patches, cameras | MIT | 33 | 2026-12-16 |  |
+| [Shark1nat0r/frame-eyecal](https://github.com/Shark1nat0r/frame-eyecal) | Eye-tracking calibration by hand, and an accuracy test | [tooling](#tooling-35) | headset | autostart, injects, patches, cameras | MIT | 34 | 2026-12-16 |  |
 | [hakumaguro/vrcft-steam-frame](https://github.com/hakumaguro/vrcft-steam-frame) | VRCFaceTracking module with a tuning tool | [face](#face-6) |  |  | MIT | 17 | 2026-12-03 |  |
 | [huntergcook/SquintThru](https://github.com/huntergcook/SquintThru) | Squint to toggle passthrough | [passthrough](#passthrough-10) |  |  | none found | 10 | 2026-10-30 |  |
 | [finaea/Babble-Frame-Runtime](https://github.com/finaea/Babble-Frame-Runtime) | Babble Frame Runtime fork: adds squint, gaze smoothing and blink hold | [face](#face-6) | headset |  | GPL-3.0 | 7 | 2026-12-07 |  |
@@ -138,8 +138,8 @@ Also here: [spyjacob/steam-frame-chroma-key](#passthrough-10), [AstronautCheetah
 | [TaiKeid/steam-frame-full-keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) | Full-size replacement for the built-in VR keyboard, with on-device dictation | [voice](#voice-11) | headset | internet, mic | MIT | 147 | 2026-12-16 |  |
 | [kallupx/controller-utils](https://github.com/kallupx/controller-utils) | Tracks the Steam Controller on the headset: laser-pointer navigation and touchpad typing in VR |  |  | root, system-files, autostart, injects, internet, cameras | other (see repo) | 39 | 2026-12-17 |  |
 | [Rulez777/FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) | Research on using PICO body trackers with the Frame |  |  | root, system-files, autostart, injects, cameras | none found | 24 | 2026-11-11 |  |
+| [sasaken1102r/frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) | Shortcuts on the auxiliary buttons |  |  |  | MIT | 14 | 2026-12-06 |  |
 | [wassan0330/frame-finger-correction](https://github.com/wassan0330/frame-finger-correction) | Per-finger dead zones for controller finger curl (Japanese README, English UI) |  | headset |  | MIT | 14 | 2026-11-09 |  |
-| [sasaken1102r/frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) | Shortcuts on the auxiliary buttons |  |  |  | MIT | 13 | 2026-12-06 |  |
 | [Andalu30/frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) | A mouse drives the laser pointer |  |  |  | MIT | 7 | 2026-11-21 |  |
 | [sasaken1102r/frame-jp-keyboard](https://github.com/sasaken1102r/frame-jp-keyboard) | Japanese flick keyboard |  |  |  | MIT | 7 | 2026-12-17 |  |
 | [PhoenixSheppy/lhctl](https://github.com/PhoenixSheppy/lhctl) | Control your SteamVR Base Stations 2.0 directly from your Steam Frame over Bluetooth | [overlay](#overlays-and-huds-15) | headset |  | MIT | 1 | 2026-12-09 | yes |
@@ -196,7 +196,7 @@ Also here: [wayvr-org/wayvr](#desktop-and-windows-6), [AstronautCheetah/frame-tw
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [remotesojourner/frameplayerx](https://github.com/remotesojourner/frameplayerx) | Native video player: local files and media servers, hardware decode |  | headset | listens, internet | Apache-2.0 | 180 | 2026-12-17 |  |
+| [remotesojourner/frameplayerx](https://github.com/remotesojourner/frameplayerx) | Native video player: local files and media servers, hardware decode |  | headset | listens, internet | Apache-2.0 | 181 | 2026-12-17 |  |
 | [seaweeduk/VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) | Native video player with hardware decode and eye-tracked foveated rendering |  | both | listens, internet | GPL-3.0 | 56 | 2026-12-13 |  |
 | [FauxxYT/StreamXR](https://github.com/FauxxYT/StreamXR) | Browser extension: YouTube in SteamVR from a Windows PC |  | pc |  | other (see repo) | 39 | 2026-12-01 |  |
 | [breferrari/frame-webapps](https://github.com/breferrari/frame-webapps) | Websites as Steam library apps, in Chromium with DRM and controller support |  | headset | autostart, internet | MIT | 33 | 2026-11-26 |  |
@@ -226,7 +226,7 @@ Also here: [bangfireball/Phonecast_VR](#streaming-14), [MichaelScottsman/LiquidA
 | [chaosfox26/framey](https://github.com/chaosfox26/framey) | Plugin loader |  | headset |  | GPL-2.0 | 13 | 2026-11-25 |  |
 | [frame-commons/charge-watch](https://github.com/frame-commons/charge-watch) | Warns out loud when the headset is plugged in but not charging, and says why (stuck QPH2 charger, no input, weak charge… |  | headset |  | MIT | 12 | 2026-12-15 | yes |
 | [chaosfox26/framey-app](https://github.com/chaosfox26/framey-app) | Installer for Framey |  |  |  | GPL-2.0 | 8 | 2026-10-26 |  |
-| [frame-commons/catalog](https://github.com/frame-commons/catalog) | Catalog of Steam Frame community software, the steam-frame.yml manifest spec, and a compatibility table |  | pc |  | MIT | 8 | 2026-12-15 | yes |
+| [frame-commons/catalog](https://github.com/frame-commons/catalog) | Catalog of Steam Frame community software, the steam-frame.yml manifest spec, and a compatibility table |  | pc |  | MIT | 8 | 2026-12-17 | yes |
 | [AstronautCheetah/frame-tweaks](https://github.com/AstronautCheetah/frame-tweaks) | Tweak installer | [input](#input-21), [voice](#voice-11), [desktop](#desktop-and-windows-6), [overlay](#overlays-and-huds-15), [compat-fix](#compatibility-fixes-13), [streaming](#streaming-14), [passthrough](#passthrough-10) | headset |  | MIT | 6 | 2026-12-15 | yes |
 | [curiousjtuber/curiousj-framekit](https://github.com/curiousjtuber/curiousj-framekit) | Setup scripts: Tailscale, distrobox from Desktop Mode, mouse cursor |  | headset |  | other (see repo) | 6 | 2026-12-14 |  |
 | [joshmanpro79-create/SteamFrame-Tools](https://github.com/joshmanpro79-create/SteamFrame-Tools) | A collection of small tools for the Steam Frame |  |  |  | MIT | 6 | 2026-11-10 |  |
