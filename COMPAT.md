@@ -4,7 +4,7 @@ Built from the `tested:` records in each project's `steam-frame.yml` ([spec](spe
 Each line is one report. *From* says where it came from: the project's manifest, or an issue marked *reported* (checked by a script, not yet by a maintainer).
 Add yours to the project's manifest, or [file a report](https://github.com/frame-commons/catalog/issues/new?template=compat.yml).
 
-Generated 2026-12-15.
+Generated 2026-12-17.
 
 ## SteamOS 0.5.11, build 20261125.6132624 (beta)
 
