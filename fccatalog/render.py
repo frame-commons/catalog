@@ -4,7 +4,7 @@ import datetime
 import json
 import re
 
-from .manifest import VOCABULARY
+from .manifest import TOUCHES, VOCABULARY
 
 HEADINGS = {
     "camera": "Camera access", "hands": "Hands", "eyes": "Eyes", "face": "Face",
@@ -22,12 +22,13 @@ RESULT_MARK = {"works": "works", "partial": "partial", "broken": "**broken**"}
 def catalog_json(records, now=None):
     now = now or datetime.datetime.now(datetime.timezone.utc)
     keep = ("repo", "url", "description", "note", "license", "stars", "pushed_at", "archived",
-            "provides", "implements", "runs_on", "install", "tested", "source")
+            "provides", "implements", "runs_on", "install", "tested", "touches", "touches_from", "source")
     return json.dumps({
         "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "manifest_spec": 0,
         "license": "CC0-1.0",
         "vocabulary": list(VOCABULARY),
+        "touches_vocabulary": list(TOUCHES),
         "projects": [{k: r.get(k) for k in keep} for r in records],
     }, indent=1, ensure_ascii=False) + "\n"
 
@@ -38,36 +39,68 @@ def _cell(text, limit=140):
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
-def _row(r):
+def _row(r, primary=None, counts=None):
     name = f"[{r['repo']}]({r['url']})" + (" (archived)" if r.get("archived") else "")
-    what = _cell(r.get("note") or r.get("description"))
+    what = _cell(r.get("note") or r.get("description"), 120)
+    counts = counts or {}
+    also = ", ".join(f"[{t}](#{_anchor(t, counts[t])})" if t in counts else t
+                     for t in r.get("provides", []) if t != primary)
     mark = "yes" if r.get("source") == "manifest" else ""
-    return (f"| {name} | {what} | {r.get('runs_on') or ''} | {_licence(r.get('license'))} "
-            f"| {r.get('stars', 0)} | {r.get('pushed_at') or ''} | {mark} |")
+    return (f"| {name} | {what} | {also} | {r.get('runs_on') or ''} | {_touches(r.get('touches'))} "
+            f"| {_licence(r.get('license'))} | {r.get('stars', 0)} | {r.get('pushed_at') or ''} | {mark} |")
+
+
+def _touches(touches):
+    if touches is None:
+        return ""
+    return ", ".join(touches) if touches else "home only"
+
+
+def _anchor(term, n):
+    """The GitHub anchor of a section heading: '### Camera access (5)' -> camera-access-5."""
+    return re.sub(r"[^a-z0-9 -]", "", f"{HEADINGS[term]} ({n})".lower()).replace(" ", "-")
 
 
 def _licence(lic):
     return {None: "none found", "other": "other (see repo)"}.get(lic, lic)
 
 
-TABLE_HEAD = ("| Project | What it does | Runs on | Licence | Stars | Last push | Manifest |\n"
-              "|---|---|---|---|---|---|---|")
+TABLE_HEAD = ("| Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |\n"
+              "|---|---|---|---|---|---|---|---|---|")
+
+
+def _primary(r):
+    """Each project is listed once, under the first term it provides; its other terms go in 'Also in'."""
+    return (r.get("provides") or [None])[0]
 
 
 def tables(records):
     by_stars = sorted(records, key=lambda r: (-r.get("stars", 0), r["repo"].lower()))
-    out = []
-    for term in VOCABULARY:
-        rows = [r for r in by_stars if term in r.get("provides", [])]
-        if rows:
-            out += [f"### {HEADINGS[term]} ({len(rows)})", "", TABLE_HEAD] + [_row(r) for r in rows] + [""]
+    fits = {t: [r for r in by_stars if t in r.get("provides", [])] for t in VOCABULARY}
+    counts = {t: len(rows) for t, rows in fits.items() if rows}  # the heading counts every project that fits
     unsorted = [r for r in by_stars if not r.get("provides")]
+    links = [f"[{HEADINGS[t]}](#{_anchor(t, n)}) ({n})" for t, n in counts.items()]
+    if unsorted:
+        links.append(f"[Not sorted yet](#not-sorted-yet-{len(unsorted)}) ({len(unsorted)})")
+    out = ["Each project has one row, in the section of the first thing it provides. *Also in* names the other"
+           " sections it fits, and each section ends with the projects listed elsewhere that also fit it.",
+           "", " · ".join(links), ""]
+    for term in counts:
+        rows = [r for r in fits[term] if _primary(r) == term]
+        elsewhere = [r for r in fits[term] if _primary(r) != term]
+        out += [f"### {HEADINGS[term]} ({counts[term]})", ""]
+        if rows:
+            out += [TABLE_HEAD] + [_row(r, term, counts) for r in rows] + [""]
+        if elsewhere:
+            names = ", ".join(f"[{r['repo']}](#{_anchor(_primary(r), counts[_primary(r)])})" for r in elsewhere)
+            out += [f"Also here: {names}", ""]
     if unsorted:
         out += [f"### Not sorted yet ({len(unsorted)})", "",
                 "Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.", "",
-                TABLE_HEAD] + [_row(r) for r in unsorted] + [""]
+                TABLE_HEAD] + [_row(r, None, counts) for r in unsorted] + [""]
     n_manifest = sum(r.get("source") == "manifest" for r in records)
-    out.append(f"{len(records)} projects, {n_manifest} with a `steam-frame.yml`.")
+    n_touch = sum(r.get("touches") is not None for r in records)
+    out.append(f"{len(records)} projects, {n_manifest} with a `steam-frame.yml`, {n_touch} with a *Touches* entry.")
     return "\n".join(out)
 
 

@@ -9,6 +9,10 @@ VOCABULARY = (
     "camera", "hands", "eyes", "face", "passthrough", "streaming", "input",
     "voice", "desktop", "overlay", "media", "tooling", "compat-fix", "game", "hardware",
 )
+TOUCHES = (
+    "root", "readonly-off", "system-files", "autostart", "injects", "patches",
+    "listens", "internet", "cameras", "mic",
+)
 RUNS_ON = ("headset", "pc", "both")
 CHANNELS = ("stable", "beta", "preview")
 RESULTS = ("works", "partial", "broken")
@@ -107,6 +111,9 @@ def _parse(text):
         install = None
     out["install"] = install
 
+    out["touches"], touch_problems = check_touches(raw.get("touches"))
+    problems += touch_problems
+
     tested = raw.get("tested", [])
     if not isinstance(tested, list):
         problems.append("tested: must be a list of test records")
@@ -124,6 +131,22 @@ def _parse(text):
     if problems:
         raise ManifestError(problems)
     return out
+
+
+def check_touches(touches):
+    """`touches`: (clean value, problems). None = not said; [] = only its own files in the home folder."""
+    if touches is None:
+        return None, []
+    if isinstance(touches, str):
+        touches = [touches]
+    if not isinstance(touches, list):
+        return None, ["touches: must be a list of terms, or [] for nothing beyond its own home-folder files"]
+    problems = []
+    bad = [_short(t) for t in touches[: len(TOUCHES) + 5] if t not in TOUCHES]
+    if bad:
+        problems.append(f"touches: unknown term(s) {', '.join(bad[:5])}; known: {', '.join(TOUCHES)}")
+    clean = [t for t in TOUCHES if t in touches]  # vocabulary order, no duplicates
+    return clean, problems
 
 
 def check_test_record(rec):

@@ -17,7 +17,9 @@ the manifest repeats none of that. What GitHub cannot know is:
 - which pieces of the headset the project provides (hands, camera access, a desktop...),
 - which interfaces it implements, so other projects can build on it,
 - where it runs (on the headset, on a PC, or both),
-- how to install it, and
+- how to install it,
+- **what it changes on the headset** (root, the read-only system, background services,
+  layers loaded into other apps, open ports, cameras, microphone), and
 - **which SteamOS and SteamVR versions it has been tested on.** Headset updates break
   community software often, and today the only record is prose in each README.
 
@@ -37,6 +39,7 @@ implements:
   - shm:fh_hands@1
 runs_on: headset
 install: https://example.org/install.md
+touches: [autostart, injects, cameras]
 tested:
   - { steamos: "0.4.5", build: "20261007", steamvr: "2.18.2", channel: beta, date: 2026-10-20, result: works }
 ```
@@ -57,6 +60,7 @@ provides: [voice, input]
 | `implements` | no | list of strings | Interfaces others can build on, as `kind:name`, optionally `@version`. See below. |
 | `runs_on` | no | `headset` \| `pc` \| `both` | Where the project's own code runs. |
 | `install` | no | string | One shell command, or a URL to install instructions. |
+| `touches` | no | list of terms | What installing and running it changes on the headset, from the list below. `[]` means nothing beyond its own files in the home folder. |
 | `tested` | no | list of test records | One record per test. Add a line; don't edit old ones. |
 
 ### `provides` vocabulary
@@ -81,6 +85,31 @@ provides: [voice, input]
 
 New terms are added by pull request to this file. Unknown terms are rejected by the
 checker so the catalog's sections stay meaningful.
+
+### `touches` vocabulary
+
+What a user is agreeing to when they install the project on the headset. List every term that
+applies to the project as its own instructions install it by default; parts a user has to opt
+into (an optional root helper, an autostart switch) don't count, but say so in your README. Leave the key out if you
+haven't worked it out; `[]` is a claim that none of these apply.
+
+| Term | When the project... |
+|---|---|
+| `root` | needs root (sudo or a root password) to install or run |
+| `readonly-off` | turns off SteamOS's read-only system (`steamos-readonly disable`) |
+| `system-files` | writes outside the home folder: `/etc`, `/usr`, `/opt`, a system extension, udev rules, system units. A headset update may remove or reset these. |
+| `autostart` | starts by itself at login or boot (a systemd unit, an autostart entry, a SteamVR auto-launch manifest) |
+| `injects` | loads its code into other programs: an OpenXR or Vulkan implicit layer, a SteamVR driver, `LD_PRELOAD` |
+| `patches` | changes files that belong to Steam, SteamVR or the OS, instead of only adding its own |
+| `listens` | opens a network port that accepts connections |
+| `internet` | contacts an online service while it runs (downloading the project itself doesn't count) |
+| `cameras` | reads the headset's cameras (tracking, eye or colour) |
+| `mic` | records from the microphone |
+
+These are facts, not warnings: plenty of good software needs root or a layer. The point is
+that a user can see it before installing, and that the catalog can say it the same way for
+every project. For projects without a manifest, the catalog fills this in from its own
+reading of the README and install steps, dated in `catalog.json` (`touches_from`).
 
 ### `implements`
 

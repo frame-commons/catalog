@@ -146,14 +146,16 @@ def scan(curated, excluded, gh=None, log=print):
 def _record(gh, r, cur):
     """One catalog record: GitHub metadata, then the manifest, then the curated entry, then the bare topic hit."""
     rec = _meta(r)
-    rec.update(provides=[], implements=[], runs_on=None, install=None, tested=[],
-               note=(cur or {}).get("note"), manifest_error=None)
+    rec.update(provides=[], implements=[], runs_on=None, install=None, tested=[], touches=None,
+               touches_from=None, note=(cur or {}).get("note"), manifest_error=None)
     text = gh.raw(rec["repo"], rec["default_branch"], MANIFEST_NAME)
     if text is not None:
         try:
             m = mf.parse(text)
-            rec.update({k: m[k] for k in ("provides", "implements", "runs_on", "install", "tested")})
+            rec.update({k: m[k] for k in ("provides", "implements", "runs_on", "install", "tested", "touches")})
             rec["source"] = "manifest"
+            if m["touches"] is not None:
+                rec["touches_from"] = "manifest"
         except mf.ManifestError as e:
             rec["manifest_error"] = e.problems
     if "source" not in rec:
@@ -163,4 +165,10 @@ def _record(gh, r, cur):
             rec["source"] = "curated"
         else:
             rec["source"] = "topic"
+    if rec["touches"] is None and cur and cur.get("touches") is not None:
+        # the catalog's own reading of the project's README and install steps, dated
+        clean, problems = mf.check_touches(cur["touches"])
+        if not problems:
+            rec["touches"] = clean
+            rec["touches_from"] = f"catalog {cur.get('touches_read') or ''}".strip()
     return rec

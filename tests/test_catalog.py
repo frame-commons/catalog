@@ -33,7 +33,18 @@ class ManifestTests(unittest.TestCase):
     def test_minimal(self):
         m = mf.parse("provides: voice\n")
         self.assertEqual(m, {"manifest": 0, "provides": ["voice"], "implements": [], "runs_on": None,
-                             "install": None, "tested": []})
+                             "install": None, "tested": [], "touches": None})
+
+    def test_touches(self):
+        self.assertEqual(mf.parse("provides: voice\ntouches: [mic, autostart, mic]\n")["touches"],
+                         ["autostart", "mic"])                       # vocabulary order, no duplicates
+        self.assertEqual(mf.parse("provides: voice\ntouches: []\n")["touches"], [])  # home folder only
+        self.assertEqual(mf.parse("provides: voice\ntouches: root\n")["touches"], ["root"])
+        with self.assertRaises(mf.ManifestError) as cm:
+            mf.parse("provides: voice\ntouches: [root, everything]\n")
+        self.assertIn("everything", cm.exception.problems[0])
+        with self.assertRaises(mf.ManifestError):
+            mf.parse("provides: voice\ntouches: {root: yes}\n")
 
     def test_every_problem_is_reported(self):
         with self.assertRaises(mf.ManifestError) as cm:
@@ -107,7 +118,10 @@ class ScanTests(unittest.TestCase):
             extra={"e/curated": repo("e/curated", 9)},
             manifests={"a/hands": FULL, "d/badman": "provides: [nope]\n"},
         )
-        curated = {"e/curated": {"repo": "e/curated", "provides": ["voice"], "note": "N"},
+        curated = {"e/curated": {"repo": "e/curated", "provides": ["voice"], "note": "N",
+                                 "touches": ["mic", "bogus"]},
+                   "c/unsorted": {"repo": "c/unsorted", "provides": ["hands", "eyes"],
+                                  "touches": [], "touches_read": "2026-12-17"},
                    "d/badman": {"repo": "d/badman", "provides": ["input"]},
                    "gone/repo": {"repo": "gone/repo", "provides": ["game"]}}
         return {r["repo"]: r for r in scan.scan(curated, set(), gh=gh, log=lambda m: None)}
@@ -119,21 +133,29 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(recs["a/hands"]["source"], "manifest")
         self.assertEqual(recs["e/curated"]["source"], "curated")
         self.assertEqual(recs["e/curated"]["note"], "N")
-        self.assertEqual(recs["c/unsorted"]["source"], "topic")
+        self.assertEqual(recs["c/unsorted"]["source"], "curated")
+        self.assertEqual(recs["c/unsorted"]["touches"], [])
+        self.assertEqual(recs["c/unsorted"]["touches_from"], "catalog 2026-12-17")
+        self.assertIsNone(recs["e/curated"]["touches"])           # a bad curated term drops the entry
+        self.assertIsNone(recs["a/hands"]["touches"])
         self.assertEqual(recs["d/badman"]["source"], "curated")  # a broken manifest falls back
         self.assertTrue(recs["d/badman"]["manifest_error"])
 
     def test_render(self):
         records = sorted(self.run_scan().values(), key=lambda r: r["repo"])
         tables = render.tables(records)
-        self.assertIn("### Hands (1)", tables)
-        self.assertIn("### Not sorted yet (1)", tables)
+        self.assertIn("### Hands (2)", tables)                     # a/hands and c/unsorted both fit
+        self.assertEqual(tables.count("[c/unsorted]("), 2)          # one row, plus its name under Eyes
+        self.assertIn("Also here: [c/unsorted](#hands-2)", tables)
+        self.assertIn("home only", tables)
+        self.assertNotIn("### Not sorted yet", tables)
         compat = render.compat(records)
         self.assertLess(compat.index("SteamOS 0.4.6"), compat.index("SteamOS 0.4.5"))  # newest first
         self.assertIn("**broken**", compat)
         self.assertIn("d/badman", render.problems(records))
         data = json.loads(render.catalog_json(records))
         self.assertEqual(len(data["projects"]), 4)
+        self.assertIn("touches", data["projects"][0])
         self.assertNotIn("manifest_error", data["projects"][0])
 
     def test_outside_text_cannot_break_the_readme(self):
