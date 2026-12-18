@@ -35,6 +35,9 @@ anything of you.
 To be left out, open an issue or a pull request adding your repo to
 [data/excluded.yml](data/excluded.yml).
 
+If you wrote a Frame tool and can no longer look after it, frame-commons can keep it working for you,
+with your name and licence unchanged and only with your written yes: [docs/adoption-policy.md](docs/adoption-policy.md).
+
 ## The catalog
 
 Descriptions are our one-line summaries or the repository's own GitHub description; if one is
