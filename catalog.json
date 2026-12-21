@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:28:55Z",
+ "generated": "2026-12-21T15:31:07Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -94,7 +94,7 @@
    "description": "A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR)",
    "note": "Frametop fork for full hand presence and hand interaction",
    "license": "MIT",
-   "stars": 98,
+   "stars": 99,
    "pushed_at": "2026-12-16",
    "archived": false,
    "provides": [
@@ -1320,7 +1320,7 @@
    "note": null,
    "license": "GPL-3.0",
    "stars": 19,
-   "pushed_at": "2026-12-20",
+   "pushed_at": "2026-12-21",
    "archived": false,
    "provides": [
     "game"
@@ -2611,7 +2611,7 @@
    "description": "Hand Tracking for Steam Frame using UmeTrack & MediaPipe",
    "note": "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC",
    "license": "MIT",
-   "stars": 113,
+   "stars": 114,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -3211,7 +3211,7 @@
    "description": "Community research handoff for PICO Swift tracking on Steam Frame using onboard Roy. Source, research history and firmware diffs. Full body tracking is not complete.",
    "note": "Research on using PICO body trackers with the Frame",
    "license": "MIT",
-   "stars": 27,
+   "stars": 29,
    "pushed_at": "2026-12-18",
    "archived": false,
    "provides": [
@@ -3712,7 +3712,7 @@
    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 779,
+   "stars": 780,
    "pushed_at": "2026-12-04",
    "archived": false,
    "provides": [
@@ -4302,7 +4302,7 @@
    "note": "Double-knock to toggle passthrough",
    "license": "MIT",
    "stars": 41,
-   "pushed_at": "2026-12-18",
+   "pushed_at": "2026-12-21",
    "archived": false,
    "provides": [
     "passthrough"

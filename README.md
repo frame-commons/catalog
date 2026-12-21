@@ -73,8 +73,8 @@ Also here: [Frametop/frametop](#desktop-and-windows-6)
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [Minty245/UmeFrame](https://github.com/Minty245/UmeFrame) | Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC |  |  | autostart, injects, cameras | MIT | 113 | 2026-12-20 |  |
-| [AlistairBishop06/frametop-hands-only](https://github.com/AlistairBishop06/frametop-hands-only) | Frametop fork for full hand presence and hand interaction |  |  | autostart, injects, internet, cameras | MIT | 98 | 2026-12-16 |  |
+| [Minty245/UmeFrame](https://github.com/Minty245/UmeFrame) | Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC |  |  | autostart, injects, cameras | MIT | 114 | 2026-12-20 |  |
+| [AlistairBishop06/frametop-hands-only](https://github.com/AlistairBishop06/frametop-hands-only) | Frametop fork for full hand presence and hand interaction |  |  | autostart, injects, internet, cameras | MIT | 99 | 2026-12-16 |  |
 | [spyjacob/steam-frame-hand-tracking](https://github.com/spyjacob/steam-frame-hand-tracking) | Optical hand tracking for PC streaming |  |  | autostart, injects, cameras | MIT | 20 | 2026-11-12 |  |
 
 Also here: [Frametop/frametop](#desktop-and-windows-6)
@@ -107,7 +107,7 @@ Also here: [sasaken1102r/frameeyeosc](#eyes-12), [Project-Babble/Babble-Frame-Ru
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [VioletTides/KnockThru](https://github.com/VioletTides/KnockThru) | Double-knock to toggle passthrough |  |  | autostart, patches, listens, internet | MIT | 41 | 2026-12-18 |  |
+| [VioletTides/KnockThru](https://github.com/VioletTides/KnockThru) | Double-knock to toggle passthrough |  |  | autostart, patches, listens, internet | MIT | 41 | 2026-12-21 |  |
 | [bod09/frame-autopass](https://github.com/bod09/frame-autopass) | Switches between colour and IR passthrough automatically |  |  | autostart | MIT | 32 | 2026-10-06 |  |
 | [KominoVR/frame-passthrough-shortcuts](https://github.com/KominoVR/frame-passthrough-shortcuts) | Controller shortcuts for passthrough, including the colour camera module | [input](#input-21) |  | autostart, patches | MIT | 31 | 2026-11-04 |  |
 | [thunderheronight/splat-workshop](https://github.com/thunderheronight/splat-workshop) | Turns colour-camera recordings into Gaussian splats | [tooling](#tooling-35) |  |  | GPL-3.0 | 14 | 2026-10-28 |  |
@@ -140,7 +140,7 @@ Also here: [spyjacob/steam-frame-chroma-key](#passthrough-10), [AstronautCheetah
 | [CreoleVR/QuestLHSync](https://github.com/CreoleVR/QuestLHSync) | Aligns Lighthouse trackers and controllers to the Frame's tracking |  |  | autostart, injects, listens, cameras | MIT | 329 | 2026-11-01 |  |
 | [TaiKeid/steam-frame-full-keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) | Full-size replacement for the built-in VR keyboard, with on-device dictation | [voice](#voice-11) | headset | internet, mic | MIT | 153 | 2026-12-20 |  |
 | [kallupx/controller-utils](https://github.com/kallupx/controller-utils) | Tracks the Steam Controller on the headset: laser-pointer navigation and touchpad typing in VR |  |  | root, system-files, autostart, injects, internet, cameras | other (see repo) | 42 | 2026-12-17 |  |
-| [Rulez777/FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) | Research on using PICO body trackers with the Frame |  |  | root, system-files, autostart, injects, cameras | MIT | 27 | 2026-12-18 |  |
+| [Rulez777/FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) | Research on using PICO body trackers with the Frame |  |  | root, system-files, autostart, injects, cameras | MIT | 29 | 2026-12-18 |  |
 | [sasaken1102r/frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) | Shortcuts on the auxiliary buttons |  |  |  | MIT | 14 | 2026-12-18 |  |
 | [wassan0330/frame-finger-correction](https://github.com/wassan0330/frame-finger-correction) | Per-finger dead zones for controller finger curl (Japanese README, English UI) |  | headset | autostart, injects | MIT | 14 | 2026-11-09 |  |
 | [Andalu30/frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) | A mouse drives the laser pointer |  |  |  | MIT | 7 | 2026-11-21 |  |
@@ -268,7 +268,7 @@ Also here: [saphid/chromium-webxr-steam-frame](#tooling-35), [konsti219/frame-mo
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [SpeedBreakerProject/speedbreaker](https://github.com/SpeedBreakerProject/speedbreaker) | Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam… |  |  | internet | GPL-3.0 | 779 | 2026-12-04 |  |
+| [SpeedBreakerProject/speedbreaker](https://github.com/SpeedBreakerProject/speedbreaker) | Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam… |  |  | internet | GPL-3.0 | 780 | 2026-12-04 |  |
 | [SpeedBreakerProject/speedbreaker-carbon](https://github.com/SpeedBreakerProject/speedbreaker-carbon) | Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck,… |  |  | home only | GPL-3.0 | 94 | 2026-12-05 |  |
 | [neitey/OpenXWA-Quest](https://github.com/neitey/OpenXWA-Quest) | X-Wing Alliance VR (OpenXWA), with a Steam Frame port |  |  | listens, mic | GPL-3.0 | 42 | 2026-11-02 |  |
 | [bigbossafman/VR-Mod-Vibecoding-Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) | Claude skill that turns a flat PC game into a VR mod | [tooling](#tooling-35) |  |  | MIT | 40 | 2026-09-06 |  |
@@ -276,7 +276,7 @@ Also here: [saphid/chromium-webxr-steam-frame](#tooling-35), [konsti219/frame-mo
 | [SPD13/CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) | CitraVR, the 3DS emulator with VR modes, ported to the Steam Frame |  |  |  | GPL-3.0 | 29 | 2026-10-13 |  |
 | [Cesarus85/mjolnir-vr](https://github.com/Cesarus85/mjolnir-vr) | Ringfall: Mjolnir VR – an unofficial VR mod for Halo: Combat Evolved on Meta Quest 3/3S and Steam Frame. Bring your own… |  |  | internet, mic | AGPL-3.0 | 28 | 2026-12-19 |  |
 | [simplysanatori/AzaharVR](https://github.com/simplysanatori/AzaharVR) | Azahar 3DS emulator with CitraVR's VR modes, native ARM64 on the headset |  | headset | patches, internet | GPL-3.0 | 24 | 2026-12-17 |  |
-| [dividebysandwich/stealth-mission-89](https://github.com/dividebysandwich/stealth-mission-89) | A spiritual successor to old DOS stealth fighter simulations, with dynamic realtime campaign, multiplayer and VR support |  |  |  | GPL-3.0 | 19 | 2026-12-20 |  |
+| [dividebysandwich/stealth-mission-89](https://github.com/dividebysandwich/stealth-mission-89) | A spiritual successor to old DOS stealth fighter simulations, with dynamic realtime campaign, multiplayer and VR support |  |  |  | GPL-3.0 | 19 | 2026-12-21 |  |
 | [davidciglesias/before-your-frames](https://github.com/davidciglesias/before-your-frames) | Before Your Eyes VR mod using the Frame's eye tracking | [eyes](#eyes-12) |  |  | MIT | 13 | 2026-11-03 |  |
 | [ClassicWasTaken/HaloSteamFrameMod](https://github.com/ClassicWasTaken/HaloSteamFrameMod) | Community Halo CE VR mod installer for Steam Frame. No retail game executable, ISO, maps, keys, or soundtrack included.… |  |  |  | other (see repo) | 10 | 2026-10-07 |  |
 | [SULSTERMINATOR/BotW-BetterVR](https://github.com/SULSTERMINATOR/BotW-BetterVR) | BotW VR mod for Cemu; this fork adds an unofficial Linux port (not tested on the Frame) |  |  |  | MIT | 10 | 2026-11-03 |  |
