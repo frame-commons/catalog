@@ -16,7 +16,7 @@
 - {repo: Minty245/UmeFrame, provides: [hands], note: "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC", touches: [autostart, injects, cameras], touches_read: 2026-12-17}
 - {repo: spyjacob/steam-frame-hand-tracking, provides: [hands], note: "Optical hand tracking for PC streaming", touches: [injects, autostart, cameras], touches_read: 2026-12-17}
 - {repo: eyfeldb/frame-hands, provides: [hands, input], runs_on: headset, note: "Experimental hand tracking with SteamVR input"}
-- {repo: wassan0330/frame-finger-correction, provides: [input], runs_on: headset, note: "Per-finger dead zones for controller finger curl (Japanese README, English UI)"}
+- {repo: wassan0330/frame-finger-correction, provides: [input], runs_on: headset, note: "Per-finger dead zones for controller finger curl (Japanese README, English UI)", touches: [injects, autostart], touches_read: 2026-12-21}
 - {repo: CreoleVR/QuestLHSync, provides: [input], note: "Aligns Lighthouse trackers and controllers to the Frame's tracking", touches: [autostart, injects, cameras, listens], touches_read: 2026-12-17}
 - {repo: Rulez777/FramePicoTracker, provides: [input], note: "Research on using PICO body trackers with the Frame", touches: [root, system-files, autostart, injects, cameras], touches_read: 2026-12-17}
 - {repo: AlistairBishop06/frametop-hands-only, provides: [hands], note: "Frametop fork for full hand presence and hand interaction", touches: [autostart, injects, cameras, internet], touches_read: 2026-12-17}
@@ -29,7 +29,7 @@
 - {repo: miyu0-bit/frameeye-helper, provides: [eyes, tooling], note: "Installer for frameeyeosc"}
 - {repo: Project-Babble/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Eye and mouth expressions on the headset, into VRCFaceTracking", touches: [injects, autostart, cameras], touches_read: 2026-12-17}
 - {repo: Vamprigamer005/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Babble Frame Runtime fork: the HTC Vive Facial Tracker as the mouth camera"}
-- {repo: finaea/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Babble Frame Runtime fork: adds squint, gaze smoothing and blink hold"}
+- {repo: finaea/Babble-Frame-Runtime, provides: [eyes, face], runs_on: headset, note: "Babble Frame Runtime fork: adds squint, gaze smoothing and blink hold", touches: [injects, autostart, cameras, internet], touches_read: 2026-12-21}
 - {repo: huntergcook/SquintThru, provides: [eyes, passthrough], note: "Squint to toggle passthrough"}
 - {repo: SteffanDonal/SRanipatch, provides: [face], runs_on: both, note: "VIVE Facial Tracker on the headset, into VRCFaceTracking, without the SRanipal SDK"}
 
@@ -47,7 +47,7 @@
 - {repo: WiVRn/WiVRn, provides: [streaming], runs_on: both, note: "OpenXR streaming from a Linux PC"}
 - {repo: xhuytox/scrcpy4Frame, provides: [streaming], note: "Android phone mirroring in VR", touches: [], touches_read: 2026-12-17}
 - {repo: demonixis/oxrsys, provides: [streaming], runs_on: pc, note: "OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30)"}
-- {repo: nickgkg/FrameCast, provides: [streaming, media], runs_on: headset, note: "Casts the headset view to a Chromecast, with sound"}
+- {repo: nickgkg/FrameCast, provides: [streaming, media], runs_on: headset, note: "Casts the headset view to a Chromecast, with sound", touches: [autostart], touches_read: 2026-12-21}
 - {repo: arealjim/frame-stream, provides: [streaming], runs_on: both, note: "Streams macOS OpenXR apps to the Frame"}
 - {repo: elliotttate/SteamFrame-Advanced-Options, provides: [streaming, tooling], runs_on: pc, note: "Windows app: streaming bitrate and foveation controls, encoder diagnostics, driver bitrate patch"}
 - {repo: Lropss/SteamFrame-Advanced-Options, provides: [streaming, tooling], runs_on: pc, note: "SteamFrame Advanced Options fork: Auto Tune on SteamVR 2.18.4"}
@@ -78,7 +78,7 @@
 - {repo: goodpuppies/petplay, provides: [overlay], note: "Modular overlay and augmented-reality system"}
 
 # Overlays
-- {repo: guix8/framedock, provides: [overlay], runs_on: headset, note: "Wrist dock: performance HUD, colour correction, browser panel, device controls, gaze-following sharpening"}
+- {repo: guix8/framedock, provides: [overlay], runs_on: headset, note: "Wrist dock: performance HUD, colour correction, browser panel, device controls, gaze-following sharpening", touches: [autostart, internet], touches_read: 2026-12-21}
 - {repo: sasaken1102r/frame-perf-overlay, provides: [overlay], runs_on: headset, note: "Frame rate, CPU and GPU load, temperatures, power and link overlay", touches: [autostart, internet], touches_read: 2026-12-17}
 - {repo: sasaken1102r/frame-mic-tuner, provides: [overlay, voice], note: "Microphone echo and noise settings panel", touches: [mic, internet], touches_read: 2026-12-17}
 - {repo: beko-kerbecotton/framecolor, provides: [overlay], note: "Display colour adjustment", touches: [injects, autostart, patches], touches_read: 2026-12-17}
@@ -93,7 +93,7 @@
 # Tooling
 - {repo: saphid/frame-control, provides: [tooling], runs_on: pc, note: "Cross-platform headset manager over SSH: view, install, files"}
 - {repo: nailuj05/framemate, provides: [tooling], note: "Phone companion app", touches: [autostart, listens, injects], touches_read: 2026-12-17}
-- {repo: chaosfox26/framey, provides: [tooling], runs_on: headset, note: "Plugin loader"}
+- {repo: chaosfox26/framey, provides: [tooling], runs_on: headset, note: "Plugin loader", touches: [autostart, injects], touches_read: 2026-12-21}
 - {repo: chaosfox26/framey-app, provides: [tooling], note: "Installer for Framey"}
 - {repo: chaosfox26/frame-fan, provides: [tooling], note: "Fan control"}
 - {repo: Cogential/frametanium, provides: [tooling], note: "App installer and updater that discovers Frame projects", touches: [autostart, listens, internet], touches_read: 2026-12-17}
@@ -104,7 +104,7 @@
 - {repo: saphid/chromium-webxr-steam-frame, provides: [tooling, compat-fix], note: "Chromium build with immersive WebXR", touches: [internet], touches_read: 2026-12-17}
 - {repo: frame-commons/xr-tweak, provides: [tooling], runs_on: headset, note: "OpenXR layer: per-app render resolution, sharpening and foveation level"}
 - {repo: frame-commons/charge-watch, provides: [tooling], runs_on: headset, note: "Warns out loud when the headset is plugged in but not charging, and says why (stuck QPH2 charger, no input, weak charger, 5 V only)"}
-- {repo: konsti219/frame-monado, provides: [tooling, compat-fix], runs_on: headset, note: "Monado, the open-source OpenXR runtime, running on the headset in place of SteamVR"}
+- {repo: konsti219/frame-monado, provides: [tooling, compat-fix], runs_on: headset, note: "Monado, the open-source OpenXR runtime, running on the headset in place of SteamVR", touches: [root, system-files, injects, cameras], touches_read: 2026-12-21}
 - {repo: joshmanpro79-create/SteamFrame-Tools, provides: [tooling], note: "A collection of small tools for the Steam Frame"}
 - {repo: vesper8/Quest2Frame, provides: [tooling], note: "Moves Quest games you own onto the Steam Frame (a fork; the original repository was taken down)"}
 
@@ -130,7 +130,7 @@
 - {repo: SULSTERMINATOR/BotW-BetterVR, provides: [game], note: "BotW VR mod for Cemu; this fork adds an unofficial Linux port (not tested on the Frame)"}
 - {repo: thejerf/baijiSteamVR, provides: [game], note: "Frame-only fork of DolphinXR (GameCube and Wii) with 3D and Frame controller support"}
 - {repo: SPD13/CitraVR-steam-frame, provides: [game], note: "CitraVR, the 3DS emulator with VR modes, ported to the Steam Frame"}
-- {repo: simplysanatori/AzaharVR, provides: [game], runs_on: headset, note: "Azahar 3DS emulator with CitraVR's VR modes, native ARM64 on the headset"}
+- {repo: simplysanatori/AzaharVR, provides: [game], runs_on: headset, note: "Azahar 3DS emulator with CitraVR's VR modes, native ARM64 on the headset", touches: [patches, internet], touches_read: 2026-12-21}
 - {repo: mitch030504/Wiicompiled_VR_Frame, provides: [game], note: "Wiicompiled with OpenXR, built for the Steam Frame"}
 
 # Sorted from the steam-frame topic, 2026-11-01
@@ -159,7 +159,7 @@
 - {repo: breferrari/frame-webapps, provides: [media], runs_on: headset, note: "Websites as Steam library apps, in Chromium with DRM and controller support", touches: [autostart, internet], touches_read: 2026-12-17}
 - {repo: Cuteminded/JellyXR, provides: [media], note: "Jellyfin movies and shows in VR"}
 - {repo: remotesojourner/frameplayerx, provides: [media], runs_on: headset, note: "Native video player: local files and media servers, hardware decode", touches: [internet, listens], touches_read: 2026-12-17}
-- {repo: yellkell/frameplayer, provides: [media], runs_on: headset, note: "The video player FramePlayerX forked from"}
+- {repo: yellkell/frameplayer, provides: [media], runs_on: headset, note: "The video player FramePlayerX forked from", touches: [patches, internet], touches_read: 2026-12-21}
 - {repo: seaweeduk/VideoFrameVR, provides: [media], runs_on: both, note: "Native video player with hardware decode and eye-tracked foveated rendering", touches: [internet, listens], touches_read: 2026-12-17}
 - {repo: guix8/framedepth, provides: [media], runs_on: headset, note: "Live 2D-to-3D for video and pictures in Chrome, on the headset", touches: [autostart, listens], touches_read: 2026-12-17}
 - {repo: FauxxYT/StreamXR, provides: [media], runs_on: pc, note: "Browser extension: YouTube in SteamVR from a Windows PC"}
@@ -180,5 +180,5 @@
 - {repo: ravngr/3dscan-ArcturusCamera, provides: [hardware], note: "3D scan of the colour camera module"}
 - {repo: sirrenderstudios/Lainframe, provides: [overlay], note: "A character companion in the Steam menu"}
 - {repo: Crypto90/frameload, provides: [compat-fix, tooling], note: "Installs and ports Android VR games to the Frame"}
-- {repo: tpmullan/steam-frame-android, provides: [compat-fix, tooling], runs_on: headset, note: "Android apps with Google Play through rootless Waydroid"}
-- {repo: curiousjtuber/curiousj-framekit, provides: [tooling], runs_on: headset, note: "Setup scripts: Tailscale, distrobox from Desktop Mode, mouse cursor"}
+- {repo: tpmullan/steam-frame-android, provides: [compat-fix, tooling], runs_on: headset, note: "Android apps with Google Play through rootless Waydroid", touches: [injects, patches, internet], touches_read: 2026-12-21}
+- {repo: curiousjtuber/curiousj-framekit, provides: [tooling], runs_on: headset, note: "Setup scripts: Tailscale, distrobox from Desktop Mode, mouse cursor", touches: [autostart], touches_read: 2026-12-21}
