@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:31:07Z",
+ "generated": "2026-12-28T12:27:30Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -89,12 +89,48 @@
    "source": "curated"
   },
   {
+   "repo": "alferiko/FrameCommander",
+   "url": "https://github.com/alferiko/FrameCommander",
+   "description": "Free Steam Frame manager for Windows and Linux. Install 90 of 150 community modules in two clicks, launch games, transfer files over SFTP, stream VR with audio and monitor your headset.",
+   "note": null,
+   "license": "MIT",
+   "stars": 17,
+   "pushed_at": "2026-12-28",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "alferiko/FrameORec",
+   "url": "https://github.com/alferiko/FrameORec",
+   "description": "SteamVR screen recorder for Steam Frame. Record VR gameplay from your wrist with H.264 or HEVC, system audio and mic controls. Запись VR-игр на Steam Frame с управлением с запястья. RU / EN / DE.",
+   "note": null,
+   "license": null,
+   "stars": 0,
+   "pushed_at": "2026-12-27",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "AlistairBishop06/frametop-hands-only",
    "url": "https://github.com/AlistairBishop06/frametop-hands-only",
    "description": "A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR)",
    "note": "Frametop fork for full hand presence and hand interaction",
    "license": "MIT",
-   "stars": 99,
+   "stars": 109,
    "pushed_at": "2026-12-16",
    "archived": false,
    "provides": [
@@ -177,8 +213,8 @@
    "description": "Mac OpenXR apps (Godot, Unity, Unreal, PC VR under Wine) streamed to the Steam Frame",
    "note": "Streams macOS OpenXR apps to the Frame",
    "license": "MIT",
-   "stars": 14,
-   "pushed_at": "2026-11-27",
+   "stars": 15,
+   "pushed_at": "2026-12-24",
    "archived": false,
    "provides": [
     "streaming"
@@ -190,6 +226,36 @@
    "touches": null,
    "touches_from": null,
    "source": "curated"
+  },
+  {
+   "repo": "arealjim/heatlayer",
+   "url": "https://github.com/arealjim/heatlayer",
+   "description": "Thermal vision on the Steam Frame: an InfiRay P2 Pro heat picture over passthrough, lined up with the room, with a SteamVR dashboard page. Unofficial; userspace, no root.",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-23",
+   "archived": false,
+   "provides": [
+    "overlay",
+    "hardware"
+   ],
+   "implements": [],
+   "runs_on": "headset",
+   "install": "git clone https://github.com/arealjim/heatlayer && cd heatlayer && ./install.sh",
+   "tested": [
+    {
+     "steamos": "0.5.11",
+     "steamvr": "2.19.5",
+     "date": "2026-12-17",
+     "result": "works"
+    }
+   ],
+   "touches": [
+    "autostart"
+   ],
+   "touches_from": "manifest",
+   "source": "manifest"
   },
   {
    "repo": "astromaddie/banjo-vr",
@@ -277,7 +343,7 @@
    "description": "Native ARM64 Linux OpenXR port kit for Gen1Recomp on Steam Frame; player-supplied game data and separately fetched voxel mod.",
    "note": null,
    "license": "MIT",
-   "stars": 3,
+   "stars": 4,
    "pushed_at": "2026-10-12",
    "archived": false,
    "provides": [
@@ -357,7 +423,7 @@
    "description": "Native Half-Life, Blue Shift and Opposing Force in VR on Steam Frame. Based on Team Beef’s Lambda1VR.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 6,
+   "stars": 8,
    "pushed_at": "2026-12-14",
    "archived": false,
    "provides": [
@@ -538,7 +604,7 @@
    "note": "Tweak installer",
    "license": "MIT",
    "stars": 6,
-   "pushed_at": "2026-12-15",
+   "pushed_at": "2026-12-21",
    "archived": false,
    "provides": [
     "tooling",
@@ -612,6 +678,15 @@
      "date": "2026-11-26",
      "result": "works",
      "notes": "0.8.0: every tweak's status, signed updates from 0.7.2-0.7.4, Android Mirror, Arrow Pad, Moonlight XR, Full Keyboard, Recline"
+    },
+    {
+     "steamos": "0.5.11",
+     "build": "20261201.6121205",
+     "steamvr": "2.19.5",
+     "channel": "beta",
+     "date": "2026-12-21",
+     "result": "works",
+     "notes": "main after 0.8.0 (064f8ba): every tweak's status, offline tweak tests, signed updates from 0.7.2-0.8.0, Moonlight XR 1.5.0, Dictation, Arrow Pad"
     }
    ],
    "touches": null,
@@ -644,7 +719,7 @@
    "description": "On-device voice typing for Steam Frame: hold a button, speak, review, type. Local speech recognition, no cloud.",
    "note": "Voice typing on the headset",
    "license": "MIT",
-   "stars": 34,
+   "stars": 35,
    "pushed_at": "2026-11-03",
    "archived": false,
    "provides": [
@@ -667,7 +742,7 @@
    "description": "",
    "note": "Mirrors a phone into VR: notifications, video with phone audio, controller input",
    "license": "MIT",
-   "stars": 51,
+   "stars": 53,
    "pushed_at": "2026-10-08",
    "archived": false,
    "provides": [
@@ -690,7 +765,7 @@
    "description": "",
    "note": "Display colour adjustment",
    "license": "MIT",
-   "stars": 22,
+   "stars": 23,
    "pushed_at": "2026-09-29",
    "archived": false,
    "provides": [
@@ -735,7 +810,7 @@
    "description": "Automatic colour/IR passthrough switching for the Steam Frame with the Arcturus Vision colour module",
    "note": "Switches between colour and IR passthrough automatically",
    "license": "MIT",
-   "stars": 32,
+   "stars": 33,
    "pushed_at": "2026-10-06",
    "archived": false,
    "provides": [
@@ -824,7 +899,7 @@
    "note": null,
    "license": "other",
    "stars": 0,
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -860,7 +935,7 @@
    "note": null,
    "license": "AGPL-3.0",
    "stars": 28,
-   "pushed_at": "2026-12-19",
+   "pushed_at": "2026-12-22",
    "archived": false,
    "provides": [
     "game"
@@ -965,7 +1040,7 @@
    "description": "Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium",
    "note": "App installer and updater that discovers Frame projects",
    "license": null,
-   "stars": 39,
+   "stars": 41,
    "pushed_at": "2026-10-22",
    "archived": false,
    "provides": [
@@ -989,9 +1064,9 @@
    "description": "Lighthouse trackers and controllers aligned to a rooted Quest's or Steam Frame's own tracking, from its cameras seeing SteamVR base stations",
    "note": "Aligns Lighthouse trackers and controllers to the Frame's tracking",
    "license": "MIT",
-   "stars": 329,
-   "pushed_at": "2026-11-01",
-   "archived": false,
+   "stars": 332,
+   "pushed_at": "2026-12-23",
+   "archived": true,
    "provides": [
     "input"
    ],
@@ -1009,13 +1084,13 @@
    "source": "curated"
   },
   {
-   "repo": "Crypto90/frameload",
-   "url": "https://github.com/Crypto90/frameload",
+   "repo": "Crypto90/FrameLoad",
+   "url": "https://github.com/Crypto90/FrameLoad",
    "description": "",
    "note": "Installs and ports Android VR games to the Frame",
    "license": "GPL-3.0",
    "stars": 1,
-   "pushed_at": "2026-10-29",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "compat-fix",
@@ -1103,17 +1178,17 @@
    "note": "Jellyfin movies and shows in VR",
    "license": "Apache-2.0",
    "stars": 16,
-   "pushed_at": "2026-12-20",
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "media"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "both",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
+   "touches": [],
+   "touches_from": "catalog 2026-12-28",
    "source": "curated"
   },
   {
@@ -1163,7 +1238,7 @@
    "description": "Before your Eyes VR mod with eye-tracking for Steam Frame",
    "note": "Before Your Eyes VR mod using the Frame's eye tracking",
    "license": "MIT",
-   "stars": 13,
+   "stars": 15,
    "pushed_at": "2026-11-03",
    "archived": false,
    "provides": [
@@ -1204,7 +1279,7 @@
    "description": "OXRSys is an OpenXR runtime for MacOS, unlocking native PCVR on MacOS with various VR headsets, including Meta Quest and Apple Vision Pro",
    "note": "OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30)",
    "license": "MPL-2.0",
-   "stars": 146,
+   "stars": 148,
    "pushed_at": "2026-12-15",
    "archived": false,
    "provides": [
@@ -1284,7 +1359,7 @@
    "note": null,
    "license": "AGPL-3.0",
    "stars": 0,
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-24",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1319,8 +1394,8 @@
    "description": "A spiritual successor to old DOS stealth fighter simulations, with dynamic realtime campaign, multiplayer and VR support",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 19,
-   "pushed_at": "2026-12-21",
+   "stars": 20,
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "game"
@@ -1339,7 +1414,7 @@
    "description": "Virtual Reality port of Black (Criterion Games, 2006) for Meta Quest, Steam Frame & PCVR",
    "note": null,
    "license": "MIT",
-   "stars": 4,
+   "stars": 5,
    "pushed_at": "2026-12-19",
    "archived": false,
    "provides": [],
@@ -1395,7 +1470,7 @@
    "description": "Steam Frame streaming controls, live encoder/link diagnostics and a reversible bitrate-ceiling patcher for SteamVR on Windows",
    "note": "Windows app: streaming bitrate and foveation controls, encoder diagnostics, driver bitrate patch",
    "license": "MIT",
-   "stars": 88,
+   "stars": 89,
    "pushed_at": "2026-10-16",
    "archived": false,
    "provides": [
@@ -1434,7 +1509,7 @@
    "description": "Foveated rendering for SteamVR and OpenXR games: less GPU work per frame on any PC VR headset.",
    "note": "Foveated rendering for SteamVR and OpenXR games on a PC, using the Frame's eye tracking",
    "license": "GPL-3.0",
-   "stars": 43,
+   "stars": 47,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
@@ -1454,8 +1529,8 @@
    "description": "VR fitness tracker for every SteamVR game: calories, active minutes and heart rate. Your data stays on your PC.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 3,
-   "pushed_at": "2026-12-14",
+   "stars": 4,
+   "pushed_at": "2026-12-25",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1473,7 +1548,7 @@
    "note": null,
    "license": "GPL-3.0",
    "stars": 5,
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1544,7 +1619,7 @@
    "description": "Watch YouTube in VR on the Steam Frame and SteamVR headsets!",
    "note": "Browser extension: YouTube in SteamVR from a Windows PC",
    "license": "other",
-   "stars": 40,
+   "stars": 41,
    "pushed_at": "2026-12-01",
    "archived": false,
    "provides": [
@@ -1564,7 +1639,7 @@
    "description": "Adds squint, gaze smoothing, blink hold, manual calibration and mjpeg stream or Baballonia mouth input to Babble Frame Runtime.",
    "note": "Babble Frame Runtime fork: adds squint, gaze smoothing and blink hold",
    "license": "GPL-3.0",
-   "stars": 7,
+   "stars": 9,
    "pushed_at": "2026-12-07",
    "archived": false,
    "provides": [
@@ -1590,8 +1665,8 @@
    "description": "Catalog of Steam Frame community software, the steam-frame.yml manifest spec, and a compatibility table",
    "note": null,
    "license": "MIT",
-   "stars": 15,
-   "pushed_at": "2026-12-21",
+   "stars": 19,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "tooling"
@@ -1610,8 +1685,8 @@
    "description": "Loud warnings (and optional phone push and auto-shutdown) when a Steam Frame is plugged in but not charging",
    "note": "Warns out loud when the headset is plugged in but not charging, and says why (stuck QPH2 charger, no input, weak charger, 5 V only)",
    "license": "MIT",
-   "stars": 13,
-   "pushed_at": "2026-12-15",
+   "stars": 15,
+   "pushed_at": "2026-12-21",
    "archived": false,
    "provides": [
     "tooling"
@@ -1670,8 +1745,8 @@
    "description": "Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR)",
    "note": "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental, with optional NPU offload)",
    "license": "MIT",
-   "stars": 473,
-   "pushed_at": "2026-12-18",
+   "stars": 481,
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "desktop",
@@ -1702,7 +1777,7 @@
    "note": null,
    "license": null,
    "stars": 0,
-   "pushed_at": "2026-12-21",
+   "pushed_at": "2026-12-25",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1774,7 +1849,7 @@
    "note": "Modular overlay and augmented-reality system",
    "license": "MIT",
    "stars": 25,
-   "pushed_at": "2026-12-18",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "overlay"
@@ -1832,7 +1907,7 @@
    "description": "Real-time 2D-to-3D for video and images in Chrome on the Steam Frame (unofficial)",
    "note": "Live 2D-to-3D for video and pictures in Chrome, on the headset",
    "license": "GPL-3.0",
-   "stars": 23,
+   "stars": 24,
    "pushed_at": "2026-11-14",
    "archived": false,
    "provides": [
@@ -1855,7 +1930,7 @@
    "description": "Performance HUD, colour correction, in-game dock, browser panel and device controls for the Steam Frame (SteamVR overlay)",
    "note": "Wrist dock: performance HUD, colour correction, browser panel, device controls, gaze-following sharpening",
    "license": "MIT",
-   "stars": 17,
+   "stars": 18,
    "pushed_at": "2026-11-26",
    "archived": false,
    "provides": [
@@ -1953,7 +2028,7 @@
    "description": "Sharpness, colour and levels for the whole Steam Frame image: Vulkan layer, presets, start with the headset, JSON API.",
    "note": null,
    "license": "MIT",
-   "stars": 0,
+   "stars": 1,
    "pushed_at": "2026-12-18",
    "archived": false,
    "provides": [],
@@ -2010,7 +2085,7 @@
    "description": "Running PC Version VRchat On Steam Frame",
    "note": null,
    "license": "Apache-2.0",
-   "stars": 9,
+   "stars": 10,
    "pushed_at": "2026-12-02",
    "archived": false,
    "provides": [],
@@ -2165,7 +2240,7 @@
    "note": "Drives the headset with nobody wearing it, for testing",
    "license": "MIT",
    "stars": 0,
-   "pushed_at": "2026-11-18",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "tooling"
@@ -2245,8 +2320,8 @@
    "description": "Steam Controller tracking and utilities for the Steam Frame",
    "note": "Tracks the Steam Controller on the headset: laser-pointer navigation and touchpad typing in VR",
    "license": "other",
-   "stars": 42,
-   "pushed_at": "2026-12-17",
+   "stars": 56,
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
     "input"
@@ -2267,13 +2342,49 @@
    "source": "curated"
   },
   {
-   "repo": "kekkodance/frame-rechargeables",
-   "url": "https://github.com/kekkodance/frame-rechargeables",
-   "description": "Adds accurate Ni-MH rechargeable AA battery percentage reporting for Steam Frame controllers",
+   "repo": "kayces/valve-steam-frame-45w-pd-6ghz-matrix",
+   "url": "https://github.com/kayces/valve-steam-frame-45w-pd-6ghz-matrix",
+   "description": "Open compatibility matrix auditing 45W (15V/3A PDO) USB-C power banks, GaN chargers, UHS-I A2 microSD cards & 6GHz Wi-Fi 6E/7 PCVR routers for Valve Steam Frame.",
    "note": null,
-   "license": null,
-   "stars": 25,
-   "pushed_at": "2026-12-17",
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-25",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "kekkodance/frame-fixDACsleep",
+   "url": "https://github.com/kekkodance/frame-fixDACsleep",
+   "description": "Fixes Steam Frame USB-C DAC battery-sleep kernel crash, wake re-enumeration, and auto-mute fade-in",
+   "note": null,
+   "license": "other",
+   "stars": 1,
+   "pushed_at": "2026-12-22",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "kekkodance/frame-SLO",
+   "url": "https://github.com/kekkodance/frame-SLO",
+   "description": "Enforces Single Link Operation on Steam Frame's shared Wi-Fi radio and fixes ath12k reorder drops for VR Link",
+   "note": null,
+   "license": "other",
+   "stars": 3,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -2338,7 +2449,7 @@
    "description": "A port of Monado to the Steam Frame",
    "note": "Monado, the open-source OpenXR runtime, running on the headset in place of SteamVR",
    "license": "BSL-1.0",
-   "stars": 24,
+   "stars": 25,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -2364,7 +2475,7 @@
    "description": "A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from WayVR and WiVRn.",
    "note": "Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn",
    "license": "GPL-3.0",
-   "stars": 63,
+   "stars": 69,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -2511,8 +2622,8 @@
    "description": "Mix Steam Frame audio of the microphone for the PC wireless stream and standalone applications..",
    "note": "Mixes the microphone for PC streaming and standalone apps",
    "license": "MIT",
-   "stars": 5,
-   "pushed_at": "2026-11-14",
+   "stars": 6,
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "voice",
@@ -2568,7 +2679,7 @@
    "description": "LiquidAss: Liquid Glass for the Steam Frame's VR interface",
    "note": "Liquid-glass theme for the headset's VR interface, with a music player",
    "license": null,
-   "stars": 41,
+   "stars": 42,
    "pushed_at": "2026-10-10",
    "archived": false,
    "provides": [
@@ -2611,8 +2722,8 @@
    "description": "Hand Tracking for Steam Frame using UmeTrack & MediaPipe",
    "note": "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC",
    "license": "MIT",
-   "stars": 114,
-   "pushed_at": "2026-12-20",
+   "stars": 137,
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
     "hands"
@@ -2636,7 +2747,7 @@
    "note": "Wiicompiled with OpenXR, built for the Steam Frame",
    "license": "GPL-3.0",
    "stars": 9,
-   "pushed_at": "2026-10-08",
+   "pushed_at": "2026-12-23",
    "archived": false,
    "provides": [
     "game"
@@ -2709,6 +2820,24 @@
    "source": "curated"
   },
   {
+   "repo": "Molier/PengVR",
+   "url": "https://github.com/Molier/PengVR",
+   "description": "First-person VR for PengVIn on Linux, built for the Steam Frame (OpenXR, SteamVR). Work in progress.",
+   "note": null,
+   "license": "GPL-3.0",
+   "stars": 0,
+   "pushed_at": "2026-12-24",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "MrDarkMoon/phone-screen",
    "url": "https://github.com/MrDarkMoon/phone-screen",
    "description": "Your real Android phone inside VR on the Steam Frame: tracked by the headset cameras, its motion sensors and selfie camera, with its screen, touches and sound in VR. Self-learning.",
@@ -2734,7 +2863,7 @@
    "description": "Steam Frame Companion App",
    "note": "Phone companion app",
    "license": "GPL-3.0",
-   "stars": 189,
+   "stars": 198,
    "pushed_at": "2026-12-03",
    "archived": false,
    "provides": [
@@ -2751,6 +2880,42 @@
    ],
    "touches_from": "catalog 2026-12-17",
    "source": "curated"
+  },
+  {
+   "repo": "NathanKneT/CloudpunkVRevival",
+   "url": "https://github.com/NathanKneT/CloudpunkVRevival",
+   "description": "Free VR mod for Cloudpunk on PC, with motion controls (SteamVR). Fan-made.",
+   "note": null,
+   "license": "MIT",
+   "stars": 31,
+   "pushed_at": "2026-12-24",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "NathanKneT/VRTRAKILL",
+   "url": "https://github.com/NathanKneT/VRTRAKILL",
+   "description": "VR mod for ULTRAKILL on the current Steam version, no downgrade. Motion controls, through SteamVR. Continues whateverusername0's VRTRAKILL.",
+   "note": null,
+   "license": "AGPL-3.0",
+   "stars": 6,
+   "pushed_at": "2026-12-23",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
   },
   {
    "repo": "neitey/OpenXWA-Quest",
@@ -2781,7 +2946,7 @@
    "description": "Cast the Steam Frame headset view straight to a Chromecast (low delay, with sound) - no phone or PC needed",
    "note": "Casts the headset view to a Chromecast, with sound",
    "license": "MIT",
-   "stars": 2,
+   "stars": 3,
    "pushed_at": "2026-11-09",
    "archived": false,
    "provides": [
@@ -2799,12 +2964,30 @@
    "source": "curated"
   },
   {
+   "repo": "nicolas-riera/Quest1-SteamOS",
+   "url": "https://github.com/nicolas-riera/Quest1-SteamOS",
+   "description": "Native SteamOS on the Oculus Quest 1",
+   "note": null,
+   "license": "other",
+   "stars": 108,
+   "pushed_at": "2026-12-28",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "Nieko27/Frame-Workshop",
    "url": "https://github.com/Nieko27/Frame-Workshop",
    "description": "A repo for all things steam frame hardware.",
    "note": "Open hardware designs",
    "license": "CERN-OHL-S-2.0",
-   "stars": 112,
+   "stars": 113,
    "pushed_at": "2026-11-20",
    "archived": false,
    "provides": [
@@ -2859,31 +3042,13 @@
    "source": "curated"
   },
   {
-   "repo": "Nyabsi/openvr-metrics",
-   "url": "https://github.com/Nyabsi/openvr-metrics",
-   "description": "OpenVR Metrics is a real-time VR performance monitoring tool for developers and users, providing frame timing analysis, device metrics, and performance insight.",
-   "note": null,
-   "license": "other",
-   "stars": 21,
-   "pushed_at": "2026-12-05",
-   "archived": false,
-   "provides": [],
-   "implements": [],
-   "runs_on": null,
-   "install": null,
-   "tested": [],
-   "touches": null,
-   "touches_from": null,
-   "source": "topic"
-  },
-  {
    "repo": "ObeseCatLord/Gurumin-Enhanced-Rendering",
    "url": "https://github.com/ObeseCatLord/Gurumin-Enhanced-Rendering",
    "description": "High-resolution ultrawide rendering, smooth frame interpolation, free camera and 6DoF VR for Gurumin on Steam — Windows, Linux and standalone Steam Frame",
    "note": null,
    "license": "other",
    "stars": 11,
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-23",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -2916,6 +3081,24 @@
    "source": "curated"
   },
   {
+   "repo": "ondorela/steamframe-disc-stream",
+   "url": "https://github.com/ondorela/steamframe-disc-stream",
+   "description": "Watch DVDs (and unprotected Blu-rays) from your Windows PC's drive on a big screen in Steam Frame / PCのDVDと、コピー保護の無いBlu-rayをSteam Frameの大画面で見るアプリ",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-27",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "oofz/framedesktop",
    "url": "https://github.com/oofz/framedesktop",
    "description": "Frame Desktop is a lightweight, purpose-built Windows PC desktop streamer + SteamVR desktop scene with a custom low-latency NVENC/HEVC + FEC/NACK + SPAKE2 encrypted transport, custom sky environments, and 1-click standalone-to-SteamVR handoff.",
@@ -2934,12 +3117,66 @@
    "source": "topic"
   },
   {
+   "repo": "owca6666/frame-shuttle",
+   "url": "https://github.com/owca6666/frame-shuttle",
+   "description": "Drag files between a Windows PC and a Steam Frame",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-26",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "owca6666/wifi-congestion-vr",
+   "url": "https://github.com/owca6666/wifi-congestion-vr",
+   "description": "See, map and fix your Wi-Fi in VR on Steam Frame, and find out why PC streaming stutters",
+   "note": null,
+   "license": "MIT",
+   "stars": 3,
+   "pushed_at": "2026-12-27",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "PhantomRunner127/Reframed",
+   "url": "https://github.com/PhantomRunner127/Reframed",
+   "description": "A simple easy to use Mod Manger for Steam Frame",
+   "note": null,
+   "license": "MIT",
+   "stars": 14,
+   "pushed_at": "2026-12-25",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "phit/video2webxr",
    "url": "https://github.com/phit/video2webxr",
    "description": "Watch YouTube 360°/VR180 videos and videos on other sites in your PC VR headset via WebXR (Chromium extension)",
    "note": "360° and VR180 web video through WebXR (Chromium extension)",
    "license": "ISC",
-   "stars": 22,
+   "stars": 24,
    "pushed_at": "2026-11-16",
    "archived": false,
    "provides": [
@@ -2989,8 +3226,8 @@
    "description": "",
    "note": "Native video player: flat, 180 and 360 degree, mono and stereo",
    "license": "MIT",
-   "stars": 12,
-   "pushed_at": "2026-12-20",
+   "stars": 14,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "media"
@@ -3029,8 +3266,8 @@
    "description": "Steam Frame Babble Runtime",
    "note": "Eye and mouth expressions on the headset, into VRCFaceTracking",
    "license": "GPL-3.0",
-   "stars": 95,
-   "pushed_at": "2026-12-12",
+   "stars": 103,
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
     "eyes",
@@ -3114,8 +3351,8 @@
    "description": "A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.",
    "note": "Native video player: local files and media servers, hardware decode",
    "license": "Apache-2.0",
-   "stars": 187,
-   "pushed_at": "2026-12-21",
+   "stars": 198,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "media"
@@ -3138,25 +3375,7 @@
    "note": null,
    "license": "Apache-2.0",
    "stars": 0,
-   "pushed_at": "2026-12-16",
-   "archived": false,
-   "provides": [],
-   "implements": [],
-   "runs_on": null,
-   "install": null,
-   "tested": [],
-   "touches": null,
-   "touches_from": null,
-   "source": "topic"
-  },
-  {
-   "repo": "RionRage/hotd-scarlet-dawn-vr",
-   "url": "https://github.com/RionRage/hotd-scarlet-dawn-vr",
-   "description": "Light-gun VR for House of the Dead: Scarlet Dawn (arcade PC) via UEVR - drag-and-drop installer, no game files included",
-   "note": null,
-   "license": "other",
-   "stars": 1,
-   "pushed_at": "2026-12-20",
+   "pushed_at": "2026-12-22",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3173,18 +3392,20 @@
    "description": "",
    "note": "Double-tap the power button to hear the battery level in the Half-Life HEV suit voice",
    "license": "GPL-3.0",
-   "stars": 26,
+   "stars": 27,
    "pushed_at": "2026-10-06",
    "archived": false,
    "provides": [
     "overlay"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "headset",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
+   "touches": [
+    "autostart"
+   ],
+   "touches_from": "catalog 2026-12-28",
    "source": "curated"
   },
   {
@@ -3211,7 +3432,7 @@
    "description": "Community research handoff for PICO Swift tracking on Steam Frame using onboard Roy. Source, research history and firmware diffs. Full body tracking is not complete.",
    "note": "Research on using PICO body trackers with the Frame",
    "license": "MIT",
-   "stars": 29,
+   "stars": 30,
    "pushed_at": "2026-12-18",
    "archived": false,
    "provides": [
@@ -3255,8 +3476,8 @@
    "description": "Shape the Steam Frame's theater screen to a flat game's real aspect ratio: 16:10, 21:9 or 32:9, picked per game in a dashboard tab.",
    "note": null,
    "license": "MIT",
-   "stars": 7,
-   "pushed_at": "2026-12-20",
+   "stars": 10,
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3307,19 +3528,25 @@
    "repo": "RxVreality/UTMTFTM",
    "url": "https://github.com/RxVreality/UTMTFTM",
    "description": "Easy offset for SteamVR hands: grab your in-game hand and put it where it belongs, live.",
-   "note": null,
+   "note": "Controller hand offsets, button bindings, combos and macros per game, set from the SteamVR dashboard",
    "license": "MIT",
    "stars": 18,
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-27",
    "archived": false,
-   "provides": [],
+   "provides": [
+    "input"
+   ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "both",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
-   "source": "topic"
+   "touches": [
+    "autostart",
+    "injects",
+    "internet"
+   ],
+   "touches_from": "catalog 2026-12-28",
+   "source": "curated"
   },
   {
    "repo": "saphid/chromium-webxr-steam-frame",
@@ -3328,7 +3555,7 @@
    "note": "Chromium build with immersive WebXR",
    "license": "BSD-3-Clause",
    "stars": 44,
-   "pushed_at": "2026-12-15",
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "tooling",
@@ -3350,8 +3577,8 @@
    "description": "Frame Control: a free, open-source app for Valve Steam Frame on macOS, Windows, Linux and iPhone. View the headset, install games and apps, transfer files, and manage your Frame.",
    "note": "Cross-platform headset manager over SSH: view, install, files",
    "license": "MIT",
-   "stars": 209,
-   "pushed_at": "2026-12-21",
+   "stars": 220,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "tooling"
@@ -3370,18 +3597,21 @@
    "description": "Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands for 1-5 presses and a long press (unofficial) / Steam Frame の aux ボタンのショートカット（非公式）",
    "note": "Shortcuts on the auxiliary buttons",
    "license": "MIT",
-   "stars": 14,
+   "stars": 15,
    "pushed_at": "2026-12-18",
    "archived": false,
    "provides": [
     "input"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "headset",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
+   "touches": [
+    "autostart",
+    "internet"
+   ],
+   "touches_from": "catalog 2026-12-28",
    "source": "curated"
   },
   {
@@ -3410,7 +3640,7 @@
    "description": "SteamVR dashboard panel to switch the Steam Frame mic's echo cancellation and noise suppression (unofficial)",
    "note": "Microphone echo and noise settings panel",
    "license": "MIT",
-   "stars": 70,
+   "stars": 71,
    "pushed_at": "2026-12-01",
    "archived": false,
    "provides": [
@@ -3434,7 +3664,7 @@
    "description": "Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame 用のパフォーマンス表示オーバーレイ（非公式）",
    "note": "Frame rate, CPU and GPU load, temperatures, power and link overlay",
    "license": "MIT",
-   "stars": 66,
+   "stars": 67,
    "pushed_at": "2026-12-13",
    "archived": false,
    "provides": [
@@ -3457,8 +3687,8 @@
    "description": "Steam Frame eye tracking for VRChat: gaze, eyelids with widen and squint, pupils from the eye cameras, and optional brows. Sends over OSC, LiveLink or its own VRCFaceTracking module. Fork of konsti219/frameeyeosc.",
    "note": "frameeyeosc fork: gaze, eyelids, pupils over OSC, LiveLink and a VRCFT module",
    "license": "MIT",
-   "stars": 169,
-   "pushed_at": "2026-11-30",
+   "stars": 171,
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "eyes",
@@ -3479,11 +3709,11 @@
   {
    "repo": "seaweeduk/VideoFrameVR",
    "url": "https://github.com/seaweeduk/VideoFrameVR",
-   "description": "VR video player for the Steam Frame and Linux SteamVR: smooth 8K HEVC playback, eye-tracked foveated rendering at 120 Hz, passthrough videos, stereo focus for 3D video, and Stash integration.",
+   "description": "VR video player for Linux and the Steam Frame: smooth 8K HEVC playback, eye-tracked foveated rendering at 120 Hz, passthrough videos, stereo focus for 3D video, and media server integration.",
    "note": "Native video player with hardware decode and eye-tracked foveated rendering",
    "license": "GPL-3.0",
-   "stars": 65,
-   "pushed_at": "2026-12-13",
+   "stars": 79,
+   "pushed_at": "2026-12-23",
    "archived": false,
    "provides": [
     "media"
@@ -3503,19 +3733,22 @@
    "repo": "sframelab/frame-hands",
    "url": "https://github.com/sframelab/frame-hands",
    "description": "Experimental hand tracking for Steam Frame, with SteamVR input and a dashboard toggle.",
-   "note": null,
+   "note": "Experimental hand tracking with SteamVR input",
    "license": "MIT",
    "stars": 3,
    "pushed_at": "2026-10-15",
    "archived": false,
-   "provides": [],
+   "provides": [
+    "hands",
+    "input"
+   ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "headset",
    "install": null,
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "curated"
   },
   {
    "repo": "Shark1nat0r/frame-eyecal",
@@ -3523,8 +3756,8 @@
    "description": "Eye tracking calibration and accuracy test for the Steam Frame",
    "note": "Eye-tracking calibration by hand, and an accuracy test",
    "license": "MIT",
-   "stars": 36,
-   "pushed_at": "2026-12-19",
+   "stars": 41,
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
     "eyes",
@@ -3549,7 +3782,7 @@
    "description": "Unofficial SteamVR driver + settings app that smooths finger-tracking jitter on Steam Frame (Roy) controllers. AI-generated; use at your own risk.",
    "note": null,
    "license": "MIT",
-   "stars": 9,
+   "stars": 10,
    "pushed_at": "2026-12-16",
    "archived": false,
    "provides": [],
@@ -3585,8 +3818,8 @@
    "description": "Azahar 3DS (DS, GBA, and GB/GBC) emulator with improved CitraVR's 6DoF VR modes, running natively on the Steam Frame (with PCVR and Quest support)",
    "note": "Azahar 3DS emulator with CitraVR's VR modes, native ARM64 on the headset",
    "license": "GPL-3.0",
-   "stars": 24,
-   "pushed_at": "2026-12-17",
+   "stars": 25,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "game"
@@ -3628,7 +3861,7 @@
    "description": "Moonlight XR for Frame: native game streaming client for the Steam Frame (OpenXR, Vulkan, hardware decode, 3D, rooms)",
    "note": "Native Moonlight game-streaming client",
    "license": "GPL-3.0",
-   "stars": 52,
+   "stars": 55,
    "pushed_at": "2026-12-09",
    "archived": false,
    "provides": [
@@ -3643,27 +3876,6 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
-  },
-  {
-   "repo": "Sippbox/frame-passthrough-pip",
-   "url": "https://github.com/Sippbox/frame-passthrough-pip",
-   "description": "A Steam Frame app for showing your passthrough camera in a picture-in-picture view on your headset HUD.",
-   "note": "Passthrough camera as a picture-in-picture panel",
-   "license": "MIT",
-   "stars": 2,
-   "pushed_at": "2026-10-22",
-   "archived": false,
-   "provides": [
-    "camera",
-    "passthrough"
-   ],
-   "implements": [],
-   "runs_on": null,
-   "install": null,
-   "tested": [],
-   "touches": null,
-   "touches_from": null,
    "source": "curated"
   },
   {
@@ -3687,12 +3899,30 @@
    "source": "curated"
   },
   {
+   "repo": "SolacianAllie/SplinterFrame",
+   "url": "https://github.com/SolacianAllie/SplinterFrame",
+   "description": "Turn a Valve Steam Frame into cheap night-vision gear: keeps its built-in IR Room View Night Vision consistently ON (the headset often kicks out or refuses to enter), plus a dashboard app and curved side-camera mirrors. Named after Splinter Cell.",
+   "note": null,
+   "license": "GPL-3.0",
+   "stars": 1,
+   "pushed_at": "2026-12-28",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "SPD13/CitraVR-steam-frame",
    "url": "https://github.com/SPD13/CitraVR-steam-frame",
    "description": "Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.",
    "note": "CitraVR, the 3DS emulator with VR modes, ported to the Steam Frame",
    "license": "GPL-3.0",
-   "stars": 29,
+   "stars": 30,
    "pushed_at": "2026-10-13",
    "archived": false,
    "provides": [
@@ -3702,18 +3932,18 @@
    "runs_on": null,
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
+   "touches": [],
+   "touches_from": "catalog 2026-12-28",
    "source": "curated"
   },
   {
    "repo": "SpeedBreakerProject/speedbreaker",
    "url": "https://github.com/SpeedBreakerProject/speedbreaker",
-   "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
+   "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus Windows and Android betas (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 780,
-   "pushed_at": "2026-12-04",
+   "stars": 788,
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
     "game"
@@ -3772,7 +4002,7 @@
    "description": "Port games to work with the Steam Frame",
    "note": "Installs and patches games to run on the headset",
    "license": "GPL-3.0",
-   "stars": 328,
+   "stars": 334,
    "pushed_at": "2026-12-13",
    "archived": false,
    "provides": [
@@ -3845,7 +4075,7 @@
    "note": "Spatial launcher",
    "license": "AGPL-3.0",
    "stars": 5,
-   "pushed_at": "2026-11-27",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "desktop"
@@ -3973,9 +4203,9 @@
    "url": "https://github.com/TaiKeid/steam-frame-full-keyboard",
    "description": "Steam Frame keyboard: full-size replacement for the built-in VR keyboard. Ctrl, Alt, F-keys, swipe typing, dictation, and 47 languages.",
    "note": "Full-size replacement for the built-in VR keyboard, with on-device dictation",
-   "license": "MIT",
-   "stars": 153,
-   "pushed_at": "2026-12-20",
+   "license": "other",
+   "stars": 157,
+   "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
     "input",
@@ -4024,11 +4254,16 @@
     "input"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "headset",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
+   "touches": [
+    "root",
+    "system-files",
+    "autostart",
+    "mic"
+   ],
+   "touches_from": "catalog 2026-12-28",
    "source": "curated"
   },
   {
@@ -4037,18 +4272,18 @@
    "description": "BaijiSteamVR is a Steam Frame-only fork of DolphinXR, which is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR.",
    "note": "Frame-only fork of DolphinXR (GameCube and Wii) with 3D and Frame controller support",
    "license": "other",
-   "stars": 30,
+   "stars": 31,
    "pushed_at": "2026-10-19",
    "archived": false,
    "provides": [
     "game"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "headset",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
+   "touches": [],
+   "touches_from": "catalog 2026-12-28",
    "source": "curated"
   },
   {
@@ -4078,7 +4313,7 @@
    "description": "Custom environment creator and render for the Steam Frame (SteamOS ARM64)",
    "note": "Custom environments",
    "license": "AGPL-3.0",
-   "stars": 36,
+   "stars": 37,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
@@ -4141,7 +4376,7 @@
    "description": "Android with Google Play on the Steam Frame: rootless Waydroid runtime, controller support and Steam integration. Ships no Google apps.",
    "note": "Android apps with Google Play through rootless Waydroid",
    "license": "GPL-3.0",
-   "stars": 15,
+   "stars": 16,
    "pushed_at": "2026-11-18",
    "archived": false,
    "provides": [
@@ -4166,14 +4401,14 @@
    "description": "Frameloader is a drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.",
    "note": "Sideloads APKs and Linux apps",
    "license": "MIT",
-   "stars": 28,
+   "stars": 29,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
     "tooling"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "pc",
    "install": null,
    "tested": [],
    "touches": null,
@@ -4205,7 +4440,25 @@
    "note": null,
    "license": "GPL-3.0",
    "stars": 0,
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-27",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "Ultraman287/3t",
+   "url": "https://github.com/Ultraman287/3t",
+   "description": "3T (sounds like 3D): an unofficial, eye-tracked T3 Code client for the Steam Frame, written in Blood.",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -4235,6 +4488,24 @@
    "touches": null,
    "touches_from": null,
    "source": "curated"
+  },
+  {
+   "repo": "vaclavik-xyz/frame-iphone",
+   "url": "https://github.com/vaclavik-xyz/frame-iphone",
+   "description": "Your real iPhone inside SteamVR on the Steam Frame: tracked by the headset cameras (+ phone IMU), screen mirrored over AirPlay. Paused experiment.",
+   "note": null,
+   "license": null,
+   "stars": 0,
+   "pushed_at": "2026-12-23",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
   },
   {
    "repo": "vaclavik-xyz/stream-frame",
@@ -4276,6 +4547,24 @@
    "source": "curated"
   },
   {
+   "repo": "verified-real/audioshield-steam-frame-fix",
+   "url": "https://github.com/verified-real/audioshield-steam-frame-fix",
+   "description": "Unofficial fix to run Audioshield standalone on the Steam Frame",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-25",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "vesper8/Quest2Frame",
    "url": "https://github.com/vesper8/Quest2Frame",
    "description": "Transfer Quest games to Steam Frame",
@@ -4288,7 +4577,7 @@
     "tooling"
    ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "pc",
    "install": null,
    "tested": [],
    "touches": null,
@@ -4301,8 +4590,8 @@
    "description": "Double knock to toggle Steam Frame passthrough",
    "note": "Double-knock to toggle passthrough",
    "license": "MIT",
-   "stars": 41,
-   "pushed_at": "2026-12-21",
+   "stars": 44,
+   "pushed_at": "2026-12-23",
    "archived": false,
    "provides": [
     "passthrough"
@@ -4349,8 +4638,8 @@
    "description": "Your way to enjoy VR on Linux, incl. Frame. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.",
    "note": "Wayland and X11 windows in VR",
    "license": "GPL-3.0",
-   "stars": 1562,
-   "pushed_at": "2026-12-20",
+   "stars": 1575,
+   "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
     "desktop",
@@ -4409,7 +4698,7 @@
    "description": "The Linux OpenXR streaming application to standalone headsets",
    "note": "OpenXR streaming from a Linux PC",
    "license": "GPL-3.0",
-   "stars": 1943,
+   "stars": 1965,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -4447,7 +4736,7 @@
    "description": "scrcpy wrapper for Steam Frame",
    "note": "Android phone mirroring in VR",
    "license": "MIT",
-   "stars": 28,
+   "stars": 29,
    "pushed_at": "2026-11-08",
    "archived": false,
    "provides": [
@@ -4468,7 +4757,7 @@
    "note": "The video player FramePlayerX forked from",
    "license": "Apache-2.0",
    "stars": 16,
-   "pushed_at": "2026-12-02",
+   "pushed_at": "2026-12-22",
    "archived": false,
    "provides": [
     "media"
@@ -4506,19 +4795,26 @@
    "repo": "ZoliSoft/FrameWork",
    "url": "https://github.com/ZoliSoft/FrameWork",
    "description": "Steam Frame customization platform: a Panel launcher, Command Bar, wrist Bracers, a Visor HUD and your PC monitors in VR, with a Windows and Linux PC App.",
-   "note": null,
+   "note": "Dashboard panel, wrist controls, PC monitors in VR, keyboard and themes; optional root cooling controller and PC app",
    "license": "GPL-3.0",
-   "stars": 14,
-   "pushed_at": "2026-12-19",
+   "stars": 15,
+   "pushed_at": "2026-12-26",
    "archived": false,
-   "provides": [],
+   "provides": [
+    "desktop",
+    "overlay",
+    "input"
+   ],
    "implements": [],
-   "runs_on": null,
+   "runs_on": "both",
    "install": null,
    "tested": [],
-   "touches": null,
-   "touches_from": null,
-   "source": "topic"
+   "touches": [
+    "autostart",
+    "injects"
+   ],
+   "touches_from": "catalog 2026-12-28",
+   "source": "curated"
   },
   {
    "repo": "zymooll/steam-frame-uu",
