@@ -294,7 +294,7 @@ interface, and its README warns that apps and services you use may not allow it.
   as above), with Mercury and a legacy tracker as fallbacks; it registers with SteamVR and loads a
   camera hook there.
   *Evidence:* its README and videos; no SteamOS version named.
-- [frame-hands](https://github.com/eyfeldb/frame-hands) (MIT): headset tracker plus SteamVR driver
+- [frame-hands](https://github.com/sframelab/frame-hands) (MIT): headset tracker plus SteamVR driver
   and Windows bridge. *Limits:* trained models and runtime assets are not included, so it can't run
   from the repository alone.
 
@@ -374,8 +374,6 @@ blended and room-only. SquintThru (below) is also hands-free but has no licence 
 - [frame-autopass](https://github.com/bod09/frame-autopass) (MIT): for the Arcturus colour module,
   switches to infrared passthrough in the dark and back. Tested on SteamOS 0.3.0 / SteamVR 2.17.10
   per its README, so check it on newer versions.
-- [frame-passthrough-pip](https://github.com/Sippbox/frame-passthrough-pip) (MIT): the passthrough
-  view as a small panel over any game.
 - [roommate-radar](https://github.com/danthedaniel/roommate-radar) (AGPL-3.0): highlights people
   nearby with on-headset object detection. Created 2026-10-25.
 

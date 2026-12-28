@@ -14,3 +14,5 @@
 - {repo: Project-Babble/ProjectBabble, why: "a general face tracker; its Frame runtimes are listed"}
 - {repo: iChris4/dolphinXR, why: "the Quest and PC VR build; the Frame fork baijiSteamVR is listed"}
 - {repo: Villagers654/Venture, why: "a PC-side Quest emulator for any OpenXR headset, not Frame-specific"}
+- {repo: Nyabsi/openvr-metrics, why: "source-available under the Source First License, not open source"}
+- {repo: kekkodance/frame-rechargeables, why: "all rights reserved; the source is public for viewing only, not open source"}
