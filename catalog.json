@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:27:30Z",
+ "generated": "2026-12-28T16:47:36Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -324,7 +324,7 @@
    "note": null,
    "license": "other",
    "stars": 2,
-   "pushed_at": "2026-10-11",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "game"
@@ -1395,7 +1395,7 @@
    "note": null,
    "license": "GPL-3.0",
    "stars": 20,
-   "pushed_at": "2026-12-27",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "game"
@@ -2360,13 +2360,49 @@
    "source": "topic"
   },
   {
+   "repo": "kekkodance/cornice",
+   "url": "https://github.com/kekkodance/cornice",
+   "description": "Mod manager and SteamOS Settings panel for Steam Frame.",
+   "note": null,
+   "license": "other",
+   "stars": 0,
+   "pushed_at": "2026-12-28",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
    "repo": "kekkodance/frame-fixDACsleep",
    "url": "https://github.com/kekkodance/frame-fixDACsleep",
    "description": "Fixes Steam Frame USB-C DAC battery-sleep kernel crash, wake re-enumeration, and auto-mute fade-in",
    "note": null,
    "license": "other",
    "stars": 1,
-   "pushed_at": "2026-12-22",
+   "pushed_at": "2026-12-28",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic"
+  },
+  {
+   "repo": "kekkodance/frame-passtrue",
+   "url": "https://github.com/kekkodance/frame-passtrue",
+   "description": "Fixes washed-out greens on your Steam Frame when viewing your PC desktop in passthrough over Steam Link VR.",
+   "note": null,
+   "license": "other",
+   "stars": 0,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -2475,7 +2511,7 @@
    "description": "A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from WayVR and WiVRn.",
    "note": "Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn",
    "license": "GPL-3.0",
-   "stars": 69,
+   "stars": 72,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -2722,7 +2758,7 @@
    "description": "Hand Tracking for Steam Frame using UmeTrack & MediaPipe",
    "note": "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC",
    "license": "MIT",
-   "stars": 137,
+   "stars": 138,
    "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
@@ -2969,7 +3005,7 @@
    "description": "Native SteamOS on the Oculus Quest 1",
    "note": null,
    "license": "other",
-   "stars": 108,
+   "stars": 110,
    "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [],
@@ -3123,7 +3159,7 @@
    "note": null,
    "license": "MIT",
    "stars": 0,
-   "pushed_at": "2026-12-26",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3577,7 +3613,7 @@
    "description": "Frame Control: a free, open-source app for Valve Steam Frame on macOS, Windows, Linux and iPhone. View the headset, install games and apps, transfer files, and manage your Frame.",
    "note": "Cross-platform headset manager over SSH: view, install, files",
    "license": "MIT",
-   "stars": 220,
+   "stars": 221,
    "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
@@ -3713,7 +3749,7 @@
    "note": "Native video player with hardware decode and eye-tracked foveated rendering",
    "license": "GPL-3.0",
    "stars": 79,
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "media"
@@ -3904,7 +3940,7 @@
    "description": "Turn a Valve Steam Frame into cheap night-vision gear: keeps its built-in IR Room View Night Vision consistently ON (the headset often kicks out or refuses to enter), plus a dashboard app and curved side-camera mirrors. Named after Splinter Cell.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 1,
+   "stars": 2,
    "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [],
@@ -4638,7 +4674,7 @@
    "description": "Your way to enjoy VR on Linux, incl. Frame. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.",
    "note": "Wayland and X11 windows in VR",
    "license": "GPL-3.0",
-   "stars": 1575,
+   "stars": 1576,
    "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
@@ -4698,7 +4734,7 @@
    "description": "The Linux OpenXR streaming application to standalone headsets",
    "note": "OpenXR streaming from a Linux PC",
    "license": "GPL-3.0",
-   "stars": 1965,
+   "stars": 1966,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [

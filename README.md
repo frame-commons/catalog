@@ -56,7 +56,7 @@ audit of the code. Blank means nobody has looked yet. Authors: a `touches:` line
 <!-- catalog:start -->
 Each project has one row, in the section of the first thing it provides. *Also in* names the other sections it fits, and each section ends with the projects listed elsewhere that also fit it.
 
-[Camera access](#camera-access-4) (4) · [Hands](#hands-5) (5) · [Eyes](#eyes-12) (12) · [Face](#face-6) (6) · [Passthrough](#passthrough-9) (9) · [Streaming](#streaming-14) (14) · [Input](#input-24) (24) · [Voice](#voice-11) (11) · [Desktop and windows](#desktop-and-windows-7) (7) · [Overlays and HUDs](#overlays-and-huds-17) (17) · [Media](#media-15) (15) · [Tooling](#tooling-35) (35) · [Compatibility fixes](#compatibility-fixes-13) (13) · [Games and ports](#games-and-ports-34) (34) · [Hardware](#hardware-4) (4) · [Not sorted yet](#not-sorted-yet-75) (75)
+[Camera access](#camera-access-4) (4) · [Hands](#hands-5) (5) · [Eyes](#eyes-12) (12) · [Face](#face-6) (6) · [Passthrough](#passthrough-9) (9) · [Streaming](#streaming-14) (14) · [Input](#input-24) (24) · [Voice](#voice-11) (11) · [Desktop and windows](#desktop-and-windows-7) (7) · [Overlays and HUDs](#overlays-and-huds-17) (17) · [Media](#media-15) (15) · [Tooling](#tooling-35) (35) · [Compatibility fixes](#compatibility-fixes-13) (13) · [Games and ports](#games-and-ports-34) (34) · [Hardware](#hardware-4) (4) · [Not sorted yet](#not-sorted-yet-77) (77)
 
 ### Camera access (4)
 
@@ -72,7 +72,7 @@ Also here: [Frametop/frametop](#desktop-and-windows-7)
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [Minty245/UmeFrame](https://github.com/Minty245/UmeFrame) | Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC |  |  | autostart, injects, cameras | MIT | 137 | 2026-12-26 |  |
+| [Minty245/UmeFrame](https://github.com/Minty245/UmeFrame) | Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC |  |  | autostart, injects, cameras | MIT | 138 | 2026-12-26 |  |
 | [AlistairBishop06/frametop-hands-only](https://github.com/AlistairBishop06/frametop-hands-only) | Frametop fork for full hand presence and hand interaction |  |  | autostart, injects, internet, cameras | MIT | 109 | 2026-12-16 |  |
 | [spyjacob/steam-frame-hand-tracking](https://github.com/spyjacob/steam-frame-hand-tracking) | Optical hand tracking for PC streaming |  |  | autostart, injects, cameras | MIT | 20 | 2026-11-12 |  |
 | [sframelab/frame-hands](https://github.com/sframelab/frame-hands) | Experimental hand tracking with SteamVR input | [input](#input-24) | headset |  | MIT | 3 | 2026-10-15 |  |
@@ -120,7 +120,7 @@ Also here: [huntergcook/SquintThru](#eyes-12), [AstronautCheetah/frame-tweaks](#
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | OpenXR streaming from a Linux PC |  | both |  | GPL-3.0 | 1965 | 2026-12-20 |  |
+| [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | OpenXR streaming from a Linux PC |  | both |  | GPL-3.0 | 1966 | 2026-12-20 |  |
 | [demonixis/oxrsys](https://github.com/demonixis/oxrsys) | OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30) |  | pc |  | MPL-2.0 | 148 | 2026-12-15 |  |
 | [elliotttate/SteamFrame-Advanced-Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) | Windows app: streaming bitrate and foveation controls, encoder diagnostics, driver bitrate patch | [tooling](#tooling-35) | pc |  | MIT | 89 | 2026-10-16 |  |
 | [simplysanatori/moonlight-xr-steam-frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) | Native Moonlight game-streaming client |  | headset | patches, internet | GPL-3.0 | 55 | 2026-12-09 |  |
@@ -170,9 +170,9 @@ Also here: [TaiKeid/steam-frame-full-keyboard](#input-24), [sasaken1102r/frame-m
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [wayvr-org/wayvr](https://github.com/wayvr-org/wayvr) | Wayland and X11 windows in VR | [overlay](#overlays-and-huds-17) | headset | home only | GPL-3.0 | 1575 | 2026-12-27 |  |
+| [wayvr-org/wayvr](https://github.com/wayvr-org/wayvr) | Wayland and X11 windows in VR | [overlay](#overlays-and-huds-17) | headset | home only | GPL-3.0 | 1576 | 2026-12-27 |  |
 | [Frametop/frametop](https://github.com/Frametop/frametop) | Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ri… | [input](#input-24), [eyes](#eyes-12), [hands](#hands-5), [camera](#camera-access-4) | headset | root, system-files, autostart, injects, internet, cameras | MIT | 481 | 2026-12-27 |  |
-| [konsti219/frame-shell](https://github.com/konsti219/frame-shell) | Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn |  | headset | root, system-files, autostart, patches, cameras | GPL-3.0 | 69 | 2026-12-20 |  |
+| [konsti219/frame-shell](https://github.com/konsti219/frame-shell) | Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn |  | headset | root, system-files, autostart, patches, cameras | GPL-3.0 | 72 | 2026-12-20 |  |
 | [ZoliSoft/FrameWork](https://github.com/ZoliSoft/FrameWork) | Dashboard panel, wrist controls, PC monitors in VR, keyboard and themes; optional root cooling controller and PC app | [overlay](#overlays-and-huds-17), [input](#input-24) | both | autostart, injects | GPL-3.0 | 15 | 2026-12-26 |  |
 | [tovakai/frametop](https://github.com/tovakai/frametop) | Frametop fork with a plugin framework |  |  |  | MIT | 7 | 2026-11-01 |  |
 | [SteamFramelyHomebrew/framely](https://github.com/SteamFramelyHomebrew/framely) | Spatial launcher |  |  |  | AGPL-3.0 | 5 | 2026-12-28 |  |
@@ -203,7 +203,7 @@ Also here: [wayvr-org/wayvr](#desktop-and-windows-7), [ZoliSoft/FrameWork](#desk
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
 | [remotesojourner/frameplayerx](https://github.com/remotesojourner/frameplayerx) | Native video player: local files and media servers, hardware decode |  | headset | listens, internet | Apache-2.0 | 198 | 2026-12-28 |  |
-| [seaweeduk/VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) | Native video player with hardware decode and eye-tracked foveated rendering |  | both | listens, internet | GPL-3.0 | 79 | 2026-12-23 |  |
+| [seaweeduk/VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) | Native video player with hardware decode and eye-tracked foveated rendering |  | both | listens, internet | GPL-3.0 | 79 | 2026-12-28 |  |
 | [FauxxYT/StreamXR](https://github.com/FauxxYT/StreamXR) | Browser extension: YouTube in SteamVR from a Windows PC |  | pc |  | other (see repo) | 41 | 2026-12-01 |  |
 | [breferrari/frame-webapps](https://github.com/breferrari/frame-webapps) | Websites as Steam library apps, in Chromium with DRM and controller support |  | headset | autostart, internet | MIT | 34 | 2026-11-26 |  |
 | [guix8/framedepth](https://github.com/guix8/framedepth) | Live 2D-to-3D for video and pictures in Chrome, on the headset |  | headset | autostart, listens | GPL-3.0 | 24 | 2026-11-14 |  |
@@ -221,7 +221,7 @@ Also here: [bangfireball/Phonecast_VR](#streaming-14), [MichaelScottsman/LiquidA
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [saphid/frame-control](https://github.com/saphid/frame-control) | Cross-platform headset manager over SSH: view, install, files |  | pc |  | MIT | 220 | 2026-12-28 |  |
+| [saphid/frame-control](https://github.com/saphid/frame-control) | Cross-platform headset manager over SSH: view, install, files |  | pc |  | MIT | 221 | 2026-12-28 |  |
 | [nailuj05/framemate](https://github.com/nailuj05/framemate) | Phone companion app |  |  | autostart, injects, listens | GPL-3.0 | 198 | 2026-12-03 |  |
 | [saphid/chromium-webxr-steam-frame](https://github.com/saphid/chromium-webxr-steam-frame) | Chromium build with immersive WebXR | [compat-fix](#compatibility-fixes-13) |  | internet | BSD-3-Clause | 44 | 2026-12-27 |  |
 | [Cogential/frametanium](https://github.com/Cogential/frametanium) | App installer and updater that discovers Frame projects |  |  | autostart, listens, internet | none found | 41 | 2026-10-22 |  |
@@ -279,7 +279,7 @@ Also here: [saphid/chromium-webxr-steam-frame](#tooling-35), [konsti219/frame-mo
 | [SPD13/CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) | CitraVR, the 3DS emulator with VR modes, ported to the Steam Frame |  |  | home only | GPL-3.0 | 30 | 2026-10-13 |  |
 | [Cesarus85/mjolnir-vr](https://github.com/Cesarus85/mjolnir-vr) | Ringfall: Mjolnir VR – an unofficial VR mod for Halo: Combat Evolved on Meta Quest 3/3S and Steam Frame. Bring your own… |  |  | internet, mic | AGPL-3.0 | 28 | 2026-12-22 |  |
 | [simplysanatori/AzaharVR](https://github.com/simplysanatori/AzaharVR) | Azahar 3DS emulator with CitraVR's VR modes, native ARM64 on the headset |  | headset | patches, internet | GPL-3.0 | 25 | 2026-12-28 |  |
-| [dividebysandwich/stealth-mission-89](https://github.com/dividebysandwich/stealth-mission-89) | A spiritual successor to old DOS stealth fighter simulations, with dynamic realtime campaign, multiplayer and VR support |  |  |  | GPL-3.0 | 20 | 2026-12-27 |  |
+| [dividebysandwich/stealth-mission-89](https://github.com/dividebysandwich/stealth-mission-89) | A spiritual successor to old DOS stealth fighter simulations, with dynamic realtime campaign, multiplayer and VR support |  |  |  | GPL-3.0 | 20 | 2026-12-28 |  |
 | [davidciglesias/before-your-frames](https://github.com/davidciglesias/before-your-frames) | Before Your Eyes VR mod using the Frame's eye tracking | [eyes](#eyes-12) |  |  | MIT | 15 | 2026-11-03 |  |
 | [ClassicWasTaken/HaloSteamFrameMod](https://github.com/ClassicWasTaken/HaloSteamFrameMod) | Community Halo CE VR mod installer for Steam Frame. No retail game executable, ISO, maps, keys, or soundtrack included.… |  |  |  | other (see repo) | 10 | 2026-10-07 |  |
 | [SULSTERMINATOR/BotW-BetterVR](https://github.com/SULSTERMINATOR/BotW-BetterVR) | BotW VR mod for Cemu; this fork adds an unofficial Linux port (not tested on the Frame) |  |  |  | MIT | 10 | 2026-11-03 |  |
@@ -296,7 +296,7 @@ Also here: [saphid/chromium-webxr-steam-frame](#tooling-35), [konsti219/frame-mo
 | [astromaddie/gtasa-vr](https://github.com/astromaddie/gtasa-vr) | GTA San Andreas VR port |  |  |  | other (see repo) | 4 | 2026-10-11 |  |
 | [astromaddie/mariokart64-vr](https://github.com/astromaddie/mariokart64-vr) | Mario Kart 64 VR port |  |  |  | GPL-3.0 | 4 | 2026-10-11 |  |
 | [astromaddie/vicecity-vr](https://github.com/astromaddie/vicecity-vr) | Experimental standalone Vice City VR for Steam Frame. Tracked weapons and driving, 3D cinema, first/third-person views… |  |  |  | other (see repo) | 4 | 2026-10-11 |  |
-| [astromaddie/fzerox-vr](https://github.com/astromaddie/fzerox-vr) | Experimental standalone F-Zero X VR for Steam Frame, based on G-Diffuser. Bring your own game data. |  |  |  | other (see repo) | 2 | 2026-10-11 |  |
+| [astromaddie/fzerox-vr](https://github.com/astromaddie/fzerox-vr) | Experimental standalone F-Zero X VR for Steam Frame, based on G-Diffuser. Bring your own game data. |  |  |  | other (see repo) | 2 | 2026-12-28 |  |
 | [astromaddie/wipeout-vr](https://github.com/astromaddie/wipeout-vr) | WipEout Steam Frame standalone VR port (fork of phoboslab/wipeout-rewrite) |  |  |  | none found | 2 | 2026-10-11 |  |
 | [astromaddie/fzerox-frame-source](https://github.com/astromaddie/fzerox-frame-source) | Source dependency of the F-Zero X port |  |  |  | CC0-1.0 | 1 | 2026-11-10 |  |
 | [astromaddie/libultraship-fzerox-frame](https://github.com/astromaddie/libultraship-fzerox-frame) | Source dependency of the F-Zero X port |  |  |  | MIT | 1 | 2026-11-10 |  |
@@ -316,13 +316,13 @@ Also here: [saphid/chromium-webxr-steam-frame](#tooling-35), [konsti219/frame-mo
 
 Also here: [arealjim/heatlayer](#overlays-and-huds-17)
 
-### Not sorted yet (75)
+### Not sorted yet (77)
 
 Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.
 
 | Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |
 |---|---|---|---|---|---|---|---|---|
-| [nicolas-riera/Quest1-SteamOS](https://github.com/nicolas-riera/Quest1-SteamOS) | Native SteamOS on the Oculus Quest 1 |  |  |  | other (see repo) | 108 | 2026-12-28 |  |
+| [nicolas-riera/Quest1-SteamOS](https://github.com/nicolas-riera/Quest1-SteamOS) | Native SteamOS on the Oculus Quest 1 |  |  |  | other (see repo) | 110 | 2026-12-28 |  |
 | [NathanKneT/CloudpunkVRevival](https://github.com/NathanKneT/CloudpunkVRevival) | Free VR mod for Cloudpunk on PC, with motion controls (SteamVR). Fan-made. |  |  |  | MIT | 31 | 2026-12-24 |  |
 | [alferiko/FrameCommander](https://github.com/alferiko/FrameCommander) | Free Steam Frame manager for Windows and Linux. Install 90 of 150 community modules in two clicks, launch games, transf… |  |  |  | MIT | 17 | 2026-12-28 |  |
 | [PhantomRunner127/Reframed](https://github.com/PhantomRunner127/Reframed) | A simple easy to use Mod Manger for Steam Frame |  |  |  | MIT | 14 | 2026-12-25 |  |
@@ -349,15 +349,15 @@ Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.
 | [dhies23/PUKEY-GODDESS-SHOT-TRICK-VR-MOD](https://github.com/dhies23/PUKEY-GODDESS-SHOT-TRICK-VR-MOD) | 《酒鬼女神的酒诡》非官方 PC VR 模组 \| Steam Frame · Index · Quest Touch · Vive · Windows MR |  |  |  | none found | 2 | 2026-12-18 |  |
 | [Malorn44/steam-frame-polykey](https://github.com/Malorn44/steam-frame-polykey) | On-screen keyboard for Valve Steam Frame: layouts, multi-language input, prediction, swipe-typing, and offline dictation |  |  |  | MIT | 2 | 2026-12-03 |  |
 | [RxVreality/Portaballs](https://github.com/RxVreality/Portaballs) | VR proof of concept: throw paint by hand and the splats become portals you can walk through. Runs on s&amp;box built fr… |  |  |  | other (see repo) | 2 | 2026-11-21 |  |
+| [SolacianAllie/SplinterFrame](https://github.com/SolacianAllie/SplinterFrame) | Turn a Valve Steam Frame into cheap night-vision gear: keeps its built-in IR Room View Night Vision consistently ON (th… |  |  |  | GPL-3.0 | 2 | 2026-12-28 |  |
 | [AirPostall/frame-controller-dongle](https://github.com/AirPostall/frame-controller-dongle) | ESP32-S3 as a dongle for the Steam Frame Controllers allowing them to connect to any device! Woopiee!!! |  |  |  | none found | 1 | 2026-11-30 |  |
 | [eNotchy/aururaam](https://github.com/eNotchy/aururaam) | GUI helpers for command-line tools on the Steam Frame |  |  |  | none found | 1 | 2026-12-20 |  |
 | [GREYBE4RD/vrperf](https://github.com/GREYBE4RD/vrperf) | A lightweight, native Linux performance overlay for SteamVR, written in Rust. It displays PCVR frame timings and system… |  |  |  | GPL-3.0 | 1 | 2026-12-08 |  |
 | [HresTonoseZ/software-vr-frame-fx](https://github.com/HresTonoseZ/software-vr-frame-fx) | Sharpness, colour and levels for the whole Steam Frame image: Vulkan layer, presets, start with the headset, JSON API. |  |  |  | MIT | 1 | 2026-12-18 |  |
 | [information-redacted/framedragfix](https://github.com/information-redacted/framedragfix) | a fix for OVRAS SpaceDrag remote panel misalignment when streaming with the Steam Frame |  |  |  | none found | 1 | 2026-12-04 |  |
 | [jfbobier/airframexr-steamframe](https://github.com/jfbobier/airframexr-steamframe) | AirFrameXR client for Valve's Steam Frame: native SteamOS (arm64) OpenXR client with V4L2 hardware HEVC decoding, for t… |  |  |  | MIT | 1 | 2026-12-15 |  |
-| [kekkodance/frame-fixDACsleep](https://github.com/kekkodance/frame-fixDACsleep) | Fixes Steam Frame USB-C DAC battery-sleep kernel crash, wake re-enumeration, and auto-mute fade-in |  |  |  | other (see repo) | 1 | 2026-12-22 |  |
+| [kekkodance/frame-fixDACsleep](https://github.com/kekkodance/frame-fixDACsleep) | Fixes Steam Frame USB-C DAC battery-sleep kernel crash, wake re-enumeration, and auto-mute fade-in |  |  |  | other (see repo) | 1 | 2026-12-28 |  |
 | [Mass1milian0/FrameSync](https://github.com/Mass1milian0/FrameSync) | Sync your frame clipboard with windows and the other way around - WARNING: VIBECODED |  |  |  | none found | 1 | 2026-11-16 |  |
-| [SolacianAllie/SplinterFrame](https://github.com/SolacianAllie/SplinterFrame) | Turn a Valve Steam Frame into cheap night-vision gear: keeps its built-in IR Room View Night Vision consistently ON (th… |  |  |  | GPL-3.0 | 1 | 2026-12-28 |  |
 | [SteamLuaTools/SteamLuaTools](https://github.com/SteamLuaTools/SteamLuaTools) | SteamLuaTools Lua plugin helper suite for Millennium indexing manifest trees, Steam Deck theme layouts, and library com… |  |  |  | MIT | 1 | 2026-12-15 |  |
 | [adepssimius/frame-lights-out](https://github.com/adepssimius/frame-lights-out) | Framey plugin: turn off the Steam Frame's status LED from SteamVR Quick Settings |  |  |  | MIT | 0 | 2026-11-16 |  |
 | [alferiko/FrameORec](https://github.com/alferiko/FrameORec) | SteamVR screen recorder for Steam Frame. Record VR gameplay from your wrist with H.264 or HEVC, system audio and mic co… |  |  |  | none found | 0 | 2026-12-27 |  |
@@ -378,10 +378,12 @@ Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.
 | [HresTonoseZ/software-vr-frame-fan](https://github.com/HresTonoseZ/software-vr-frame-fan) | Runs the Steam Frame's fan your way: fan curves with a safety floor, instant hand-back to SteamVR, start with the heads… |  |  |  | none found | 0 | 2026-12-17 |  |
 | [HresTonoseZ/software-vr-frame-hands](https://github.com/HresTonoseZ/software-vr-frame-hands) | Hand tracking for the Steam Frame with its own cameras: hands in VR and in PC games, gestures, start with the headset,… |  |  |  | none found | 0 | 2026-12-18 |  |
 | [kayces/valve-steam-frame-45w-pd-6ghz-matrix](https://github.com/kayces/valve-steam-frame-45w-pd-6ghz-matrix) | Open compatibility matrix auditing 45W (15V/3A PDO) USB-C power banks, GaN chargers, UHS-I A2 microSD cards &amp; 6GHz… |  |  |  | MIT | 0 | 2026-12-25 |  |
+| [kekkodance/cornice](https://github.com/kekkodance/cornice) | Mod manager and SteamOS Settings panel for Steam Frame. |  |  |  | other (see repo) | 0 | 2026-12-28 |  |
+| [kekkodance/frame-passtrue](https://github.com/kekkodance/frame-passtrue) | Fixes washed-out greens on your Steam Frame when viewing your PC desktop in passthrough over Steam Link VR. |  |  |  | other (see repo) | 0 | 2026-12-28 |  |
 | [matteobuscicchio/steamOS-dictation](https://github.com/matteobuscicchio/steamOS-dictation) | Offline voice dictation for Steam Frame (SteamOS / SteamVR): push-to-talk speech-to-text typed into any app, powered by… |  |  |  | MIT | 0 | 2026-12-13 |  |
 | [Molier/PengVR](https://github.com/Molier/PengVR) | First-person VR for PengVIn on Linux, built for the Steam Frame (OpenXR, SteamVR). Work in progress. |  |  |  | GPL-3.0 | 0 | 2026-12-24 |  |
 | [ondorela/steamframe-disc-stream](https://github.com/ondorela/steamframe-disc-stream) | Watch DVDs (and unprotected Blu-rays) from your Windows PC's drive on a big screen in Steam Frame / PCのDVDと、コピー保護の無いBlu… |  |  |  | MIT | 0 | 2026-12-27 |  |
-| [owca6666/frame-shuttle](https://github.com/owca6666/frame-shuttle) | Drag files between a Windows PC and a Steam Frame |  |  |  | MIT | 0 | 2026-12-26 |  |
+| [owca6666/frame-shuttle](https://github.com/owca6666/frame-shuttle) | Drag files between a Windows PC and a Steam Frame |  |  |  | MIT | 0 | 2026-12-28 |  |
 | [Retr0MrWave/frame-adapter-mac](https://github.com/Retr0MrWave/frame-adapter-mac) | Stream SteamVR running in CrossOver on an Apple Silicon Mac to a Steam Frame through its wireless adapter |  |  |  | Apache-2.0 | 0 | 2026-12-22 |  |
 | [rsvr-apps/steam-frame-ssh](https://github.com/rsvr-apps/steam-frame-ssh) | Short guide: turn on SSH on a Steam Frame and log in from your PC with a key. |  |  |  | Apache-2.0 | 0 | 2026-12-01 |  |
 | [RxVreality/ocuframe](https://github.com/RxVreality/ocuframe) | OcuFrame: Meta/Oculus PC games on the Steam Frame (fork of LibreVR/Revive) |  |  |  | other (see repo) | 0 | 2026-11-29 |  |
@@ -398,7 +400,7 @@ Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.
 | [zipleen/screenpane](https://github.com/zipleen/screenpane) | Mac screen sharing for the Steam Frame |  |  |  | AGPL-3.0 | 0 | 2026-12-11 |  |
 | [zymooll/steam-frame-uu](https://github.com/zymooll/steam-frame-uu) | Run NetEase UU Accelerator standalone on Steam Frame (ARM64 SteamOS) via isolated netns, Framely VR plugin &amp; CLI |  |  |  | MIT | 0 | 2026-12-16 |  |
 
-230 projects, 8 with a `steam-frame.yml`, 61 with a *Touches* entry.
+232 projects, 8 with a `steam-frame.yml`, 61 with a *Touches* entry.
 <!-- catalog:end -->
 
 ## How it's built
