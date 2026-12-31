@@ -62,6 +62,7 @@ provides: [voice, input]
 | `install` | no | string | One shell command, or a URL to install instructions. |
 | `touches` | no | list of terms | What installing and running it changes on the headset, from the list below. `[]` means nothing beyond its own files in the home folder. |
 | `tested` | no | list of test records | One record per test. Add a line; don't edit old ones. |
+| `separate_project` | no | `true` \| `false` | For a fork: `true` says it has become its own project, so lists show it on its own rather than under the repo it was forked from. Default `false`. |
 
 ### `provides` vocabulary
 

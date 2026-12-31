@@ -53,6 +53,26 @@ otherwise it is our reading of the README and install steps on the date in `cata
 audit of the code. Blank means nobody has looked yet. Authors: a `touches:` line in your
 [manifest](spec/steam-frame-yml.md) replaces our reading.
 
+**Activity** is a fact about the last push, not a verdict on the project. It counts days from the
+repository's last push to any branch (GitHub's `pushed_at`) to the day of the build:
+
+| Mark | Means |
+|---|---|
+| active | pushed in the last 60 days |
+| quiet | last push 61 to 365 days ago |
+| dormant | no push for more than a year |
+| archived | the owner archived the repository on GitHub (wins over the push date) |
+
+The two numbers live in one place, `ACTIVE_DAYS` and `QUIET_DAYS` in
+[fccatalog/render.py](fccatalog/render.py). A quiet project may simply be finished.
+
+**Forks.** A fork whose original is also listed sits on an indented `↳ fork:` line under it.
+A fork of a fork goes under the topmost listed project. When the original is archived and a fork
+is not, the fork with the most stars takes the row and the original goes under it. A fork whose
+original is not in that section keeps its own row and says whose fork it is. A fork that
+has become its own project can say so with `separate_project: true` in its
+[`steam-frame.yml`](spec/steam-frame-yml.md) and gets its own row everywhere.
+
 <!-- catalog:start -->
 Each project has one row, in the section of the first thing it provides. *Also in* names the other sections it fits, and each section ends with the projects listed elsewhere that also fit it.
 
@@ -403,12 +423,34 @@ Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.
 232 projects, 8 with a `steam-frame.yml`, 61 with a *Touches* entry.
 <!-- catalog:end -->
 
+## catalog.json
+
+One object per project under `projects`, sorted by repo name. Keys:
+
+| Key | Meaning |
+|---|---|
+| `repo`, `url`, `description`, `license`, `stars`, `pushed_at`, `archived` | From GitHub. `pushed_at` is a date (YYYY-MM-DD). |
+| `note` | Our one-line summary from `data/projects.yml`, or null. |
+| `provides`, `implements`, `runs_on`, `install`, `tested` | From the project's `steam-frame.yml`, else its curated entry. |
+| `source` | `manifest`, `curated` or `topic`: where the sorting came from. |
+| `maintained` | `active`, `quiet`, `dormant` or `archived` as of `generated` (see Activity above); null without a push date. |
+| `fork` | true when GitHub marks the repo as a fork. |
+| `fork_of`, `fork_source` | The repo it was forked from, and the root of its fork network; null when not a fork. |
+| `separate_project` | true when the fork's manifest says it is its own project. |
+| `listed_under` | The listed project this fork is shown under, or null when it has its own row. |
+
+The top level also carries `generated`, `manifest_spec`, `license`, `vocabulary` and
+`maintained_days` (the two thresholds). New keys are only ever added, so a reader written for
+an older file keeps working; ignore keys you don't know.
+
 ## How it's built
 
 `fc-catalog build` reads the curated list, searches GitHub for the `steam-frame` topic and
 fetches each repo's `steam-frame.yml`. It then writes `catalog.json`, the tables above,
 [COMPAT.md](COMPAT.md) and [PROBLEMS.md](PROBLEMS.md) (manifests that failed to parse).
 A weekly GitHub Action runs it. It reads only public data and sends nothing anywhere.
+Forks found through the topic search cost one extra API call each, to learn what they were
+forked from.
 
 Compatibility reports filed with the issue form are checked by `fc-catalog reports` and kept in
 `data/compat-reports.json`: the project, the headset's SteamOS version and build, the result, a one-line note,

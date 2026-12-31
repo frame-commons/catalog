@@ -108,6 +108,9 @@ def _meta(r):
         "pushed_at": (r.get("pushed_at") or "")[:10],
         "archived": bool(r.get("archived")),
         "fork": bool(r.get("fork")),
+        # Only the single-repo endpoint carries parent/source; search results leave them out (see scan()).
+        "fork_of": (r.get("parent") or {}).get("full_name"),      # the repo it was forked from
+        "fork_source": (r.get("source") or {}).get("full_name"),  # the root of its fork network
         "default_branch": r.get("default_branch") or "main",
     }
 
@@ -135,6 +138,13 @@ def scan(curated, excluded, gh=None, log=print):
         cur = curated.get(key)
         if r.get("fork") and not cur:
             continue  # forks appear only when someone curates them in
+        if r.get("fork") and "parent" not in r:
+            # A search hit has no parent: one /repos call per listed fork (a handful), so the
+            # fork lines cost almost nothing against the anonymous rate limit.
+            try:
+                r = gh.repo(r["full_name"]) or r
+            except Exception as e:
+                log(f"no parent for fork {r.get('full_name')}: {type(e).__name__}: {e}")
         try:
             records.append(_record(gh, r, cur))
         except Exception as e:  # one repo's outage or oddity must not stop the build
@@ -147,12 +157,13 @@ def _record(gh, r, cur):
     """One catalog record: GitHub metadata, then the manifest, then the curated entry, then the bare topic hit."""
     rec = _meta(r)
     rec.update(provides=[], implements=[], runs_on=None, install=None, tested=[], touches=None,
-               touches_from=None, note=(cur or {}).get("note"), manifest_error=None)
+               touches_from=None, separate_project=False, note=(cur or {}).get("note"), manifest_error=None)
     text = gh.raw(rec["repo"], rec["default_branch"], MANIFEST_NAME)
     if text is not None:
         try:
             m = mf.parse(text)
-            rec.update({k: m[k] for k in ("provides", "implements", "runs_on", "install", "tested", "touches")})
+            rec.update({k: m[k] for k in ("provides", "implements", "runs_on", "install", "tested", "touches",
+                                       "separate_project")})
             rec["source"] = "manifest"
             if m["touches"] is not None:
                 rec["touches_from"] = "manifest"

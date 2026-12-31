@@ -1,3 +1,4 @@
+import datetime
 import json
 import os
 import pathlib
@@ -33,7 +34,12 @@ class ManifestTests(unittest.TestCase):
     def test_minimal(self):
         m = mf.parse("provides: voice\n")
         self.assertEqual(m, {"manifest": 0, "provides": ["voice"], "implements": [], "runs_on": None,
-                             "install": None, "tested": [], "touches": None})
+                             "install": None, "tested": [], "touches": None, "separate_project": False})
+
+    def test_separate_project(self):
+        self.assertTrue(mf.parse("provides: [eyes]\nseparate_project: true\n")["separate_project"])
+        with self.assertRaises(mf.ManifestError):
+            mf.parse("provides: [eyes]\nseparate_project: yes please\n")
 
     def test_touches(self):
         self.assertEqual(mf.parse("provides: voice\ntouches: [mic, autostart, mic]\n")["touches"],
@@ -184,7 +190,198 @@ class ScanTests(unittest.TestCase):
         self.assertNotIn("old", out)
 
 
+FIXTURE = json.loads(r'''{
+ "_comment": "Trimmed GitHub REST API responses (real field names and shapes, invented repos). search: what /search/repositories returns for topic:steam-frame, where forks carry no parent or source. repos: what /repos/{owner}/{repo} returns, which does. manifests: each repo's steam-frame.yml on its default branch.",
+ "search": {
+  "total_count": 4,
+  "incomplete_results": false,
+  "items": [
+   {"id": 1, "full_name": "orig/eyeosc", "html_url": "https://github.com/orig/eyeosc", "description": "Eye tracking over OSC",
+    "fork": false, "archived": false, "pushed_at": "2026-11-20T10:00:00Z", "stargazers_count": 75,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main", "topics": ["steam-frame"]},
+   {"id": 2, "full_name": "fan/eyeosc", "html_url": "https://github.com/fan/eyeosc", "description": "eyeosc with face",
+    "fork": true, "archived": false, "pushed_at": "2026-08-01T10:00:00Z", "stargazers_count": 134,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main", "topics": ["steam-frame"]},
+   {"id": 3, "full_name": "solo/eyeosc-plus", "html_url": "https://github.com/solo/eyeosc-plus", "description": "Its own project now",
+    "fork": true, "archived": false, "pushed_at": "2026-11-30T10:00:00Z", "stargazers_count": 20,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main", "topics": ["steam-frame"]},
+   {"id": 4, "full_name": "old/frame-tool", "html_url": "https://github.com/old/frame-tool", "description": "Retired",
+    "fork": false, "archived": true, "pushed_at": "2026-11-29T10:00:00Z", "stargazers_count": 3,
+    "license": null, "default_branch": "master", "topics": ["steam-frame"]}
+  ]
+ },
+ "repos": {
+  "fan/eyeosc": {"id": 2, "full_name": "fan/eyeosc", "html_url": "https://github.com/fan/eyeosc", "description": "eyeosc with face",
+    "fork": true, "archived": false, "pushed_at": "2026-08-01T10:00:00Z", "stargazers_count": 134,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main",
+    "parent": {"id": 1, "full_name": "orig/eyeosc", "html_url": "https://github.com/orig/eyeosc", "fork": false},
+    "source": {"id": 1, "full_name": "orig/eyeosc", "html_url": "https://github.com/orig/eyeosc", "fork": false}},
+  "solo/eyeosc-plus": {"id": 3, "full_name": "solo/eyeosc-plus", "html_url": "https://github.com/solo/eyeosc-plus", "description": "Its own project now",
+    "fork": true, "archived": false, "pushed_at": "2026-11-30T10:00:00Z", "stargazers_count": 20,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main",
+    "parent": {"id": 1, "full_name": "orig/eyeosc", "html_url": "https://github.com/orig/eyeosc", "fork": false},
+    "source": {"id": 1, "full_name": "orig/eyeosc", "html_url": "https://github.com/orig/eyeosc", "fork": false}},
+  "fan2/eyeosc": {"id": 5, "full_name": "fan2/eyeosc", "html_url": "https://github.com/fan2/eyeosc", "description": "A fork of the fork",
+    "fork": true, "archived": false, "pushed_at": "2025-10-01T10:00:00Z", "stargazers_count": 1,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main",
+    "parent": {"id": 2, "full_name": "fan/eyeosc", "html_url": "https://github.com/fan/eyeosc", "fork": true},
+    "source": {"id": 1, "full_name": "orig/eyeosc", "html_url": "https://github.com/orig/eyeosc", "fork": false}},
+  "lone/fork": {"id": 6, "full_name": "lone/fork", "html_url": "https://github.com/lone/fork", "description": "Fork of something unlisted",
+    "fork": true, "archived": false, "pushed_at": "2026-11-01T10:00:00Z", "stargazers_count": 2,
+    "license": {"key": "mit", "spdx_id": "MIT"}, "default_branch": "main",
+    "parent": {"id": 7, "full_name": "elsewhere/upstream", "html_url": "https://github.com/elsewhere/upstream", "fork": false},
+    "source": {"id": 7, "full_name": "elsewhere/upstream", "html_url": "https://github.com/elsewhere/upstream", "fork": false}}
+ },
+ "manifests": {
+  "orig/eyeosc": "manifest: 0\nprovides: [eyes]\n",
+  "solo/eyeosc-plus": "manifest: 0\nprovides: [eyes]\nseparate_project: true\n"
+ },
+ "curated": [
+  {"repo": "fan/eyeosc", "provides": ["eyes", "face"]},
+  {"repo": "fan2/eyeosc", "provides": ["eyes"]},
+  {"repo": "lone/fork", "provides": ["eyes"]},
+  {"repo": "solo/eyeosc-plus", "provides": ["eyes"]}
+ ]
+}''')
+NOW = datetime.datetime(2026, 12, 4, 12, 0, tzinfo=datetime.timezone.utc)
+
+
+class FixtureGitHub:
+    """Serves FIXTURE and counts /repos calls (the rate-limited ones)."""
+    def __init__(self):
+        self.repo_calls = []
+
+    def topic(self, _):
+        return FIXTURE["search"]["items"]
+
+    def repo(self, name):
+        self.repo_calls.append(name)
+        return FIXTURE["repos"].get(name)
+
+    def raw(self, name, branch, path):
+        return FIXTURE["manifests"].get(name)
+
+
+def fixture_scan():
+    gh = FixtureGitHub()
+    curated = {e["repo"].lower(): e for e in FIXTURE["curated"]}
+    return gh, scan.scan(curated, set(), gh=gh, log=lambda m: None)
+
+
+class MaintainedTests(unittest.TestCase):
+    def mark(self, pushed, archived=False):
+        return render.maintained({"pushed_at": pushed, "archived": archived}, NOW)
+
+    def test_thresholds(self):
+        day = lambda n: (NOW.date() - datetime.timedelta(days=n)).isoformat()
+        self.assertEqual(self.mark(day(0)), "active")
+        self.assertEqual(self.mark(day(render.ACTIVE_DAYS)), "active")
+        self.assertEqual(self.mark(day(render.ACTIVE_DAYS + 1)), "quiet")
+        self.assertEqual(self.mark(day(render.QUIET_DAYS)), "quiet")
+        self.assertEqual(self.mark(day(render.QUIET_DAYS + 1)), "dormant")
+
+    def test_archived_wins_and_missing_is_none(self):
+        self.assertEqual(self.mark("2026-12-01", archived=True), "archived")
+        self.assertIsNone(self.mark(""))
+        self.assertIsNone(self.mark(None))
+        self.assertIsNone(self.mark("not a date"))
+
+
+class ForkTests(unittest.TestCase):
+    def test_scan_fetches_parents_only_for_search_hit_forks(self):
+        gh, recs = fixture_scan()
+        by = {r["repo"]: r for r in recs}
+        self.assertEqual(set(by), {"orig/eyeosc", "fan/eyeosc", "fan2/eyeosc", "lone/fork",
+                                   "solo/eyeosc-plus", "old/frame-tool"})
+        # curated repos outside the search cost one call each (as before); the two forks that came
+        # from the search cost one more each, for their parent; nothing else is fetched
+        self.assertEqual(sorted(gh.repo_calls), ["fan/eyeosc", "fan2/eyeosc", "lone/fork", "solo/eyeosc-plus"])
+        self.assertEqual(by["fan/eyeosc"]["fork_of"], "orig/eyeosc")
+        self.assertEqual(by["fan2/eyeosc"]["fork_of"], "fan/eyeosc")
+        self.assertEqual(by["fan2/eyeosc"]["fork_source"], "orig/eyeosc")
+        self.assertTrue(by["solo/eyeosc-plus"]["separate_project"])
+        self.assertIsNone(by["orig/eyeosc"]["fork_of"])
+
+    def test_heads(self):
+        _, recs = fixture_scan()
+        heads = render.fork_heads(recs)
+        self.assertEqual(heads["fan/eyeosc"], "orig/eyeosc")
+        self.assertEqual(heads["fan2/eyeosc"], "orig/eyeosc")   # a fork of a fork goes to the top
+        self.assertIsNone(heads["solo/eyeosc-plus"])             # its manifest says separate project
+        self.assertIsNone(heads["lone/fork"])                    # its parent is not listed
+        self.assertIsNone(heads["orig/eyeosc"])
+
+    def test_fork_cycle_does_not_hang(self):
+        a = {"repo": "a/x", "fork": True, "fork_of": "b/x"}
+        b = {"repo": "b/x", "fork": True, "fork_of": "a/x"}
+        render.fork_heads([a, b])
+
+    def test_tables(self):
+        _, recs = fixture_scan()
+        lines = render.tables(recs, NOW).splitlines()
+        eyes = lines[lines.index("### Eyes (5)") + 4:]
+        eyes = eyes[: eyes.index("")]
+        names = [l.split(" | ")[0] for l in eyes]
+        # the fork with more stars still sits under its project, in star order beneath it
+        self.assertTrue(names[0].startswith("| [orig/eyeosc]"))
+        self.assertTrue(names[1].startswith("| &emsp;↳ fork: [fan/eyeosc]"))
+        self.assertTrue(names[2].startswith("| &emsp;↳ fork of fan/eyeosc: [fan2/eyeosc]"))
+        self.assertEqual(sum(n.startswith("| [solo/eyeosc-plus]") for n in names), 1)   # own row
+        self.assertNotIn("fork of", [n for n in names if "solo/" in n][0])
+        self.assertIn("(fork of [elsewhere/upstream](https://github.com/elsewhere/upstream))",
+                      [n for n in names if "lone/" in n][0])
+        # one row per project: Face only names the fork, which has its row under Eyes
+        self.assertEqual(lines[lines.index("### Face (1)") + 2], "Also here: [fan/eyeosc](#eyes-5)")
+        text = "\n".join(lines)
+        self.assertIn("| active · 2026-11-20 |", text)
+        self.assertIn("| quiet · 2026-08-01 |", text)
+        self.assertIn("| dormant · 2025-10-01 |", text)
+        self.assertIn("| archived · 2026-11-29 |", text)
+        self.assertIn("3 active, 1 quiet, 1 dormant, 1 archived as of 2026-12-04", lines[-1])
+
+    def test_living_fork_leads_an_archived_original(self):
+        def rec(name, stars, archived=False, of=None):
+            return {"repo": name, "url": f"https://github.com/{name}", "description": "d", "stars": stars,
+                    "license": "MIT", "pushed_at": "2026-11-20", "archived": archived, "provides": ["eyes"],
+                    "source": "curated", "fork": of is not None, "fork_of": of, "fork_source": of}
+        recs = [rec("orig/x", 76, archived=True), rec("live/x", 60, of="orig/x"), rec("small/x", 2, of="orig/x"),
+                rec("dead/x", 90, archived=True, of="orig/x")]
+        self.assertEqual(render.fork_heads(recs),
+                         {"orig/x": "live/x", "live/x": None, "small/x": "live/x", "dead/x": "live/x"})
+        lines = render.tables(recs, NOW).splitlines()
+        names = [l.split(" | ")[0] for l in lines if l.startswith("| ") and "github.com" in l]
+        self.assertTrue(names[0].startswith("| [live/x]"))
+        self.assertEqual([n.split("[")[0] for n in names[1:]],
+                         ["| &emsp;↳ fork of orig/x: ", "| &emsp;↳ original: ", "| &emsp;↳ fork of orig/x: "])
+        # nothing living to take over: the archived original keeps its row
+        self.assertEqual(render.fork_heads([recs[0], recs[3]]), {"orig/x": None, "dead/x": "orig/x"})
+
+    def test_catalog_json_only_adds_keys(self):
+        _, recs = fixture_scan()
+        projects = {p["repo"]: p for p in json.loads(render.catalog_json(recs, NOW))["projects"]}
+        old_keys = {"repo", "url", "description", "note", "license", "stars", "pushed_at", "archived",
+                    "provides", "implements", "runs_on", "install", "tested", "source"}
+        for p in projects.values():
+            self.assertLessEqual(old_keys, set(p))
+        self.assertEqual(projects["fan2/eyeosc"]["listed_under"], "orig/eyeosc")
+        self.assertIsNone(projects["solo/eyeosc-plus"]["listed_under"])
+        self.assertEqual(projects["fan/eyeosc"]["maintained"], "quiet")
+        self.assertEqual(projects["old/frame-tool"]["maintained"], "archived")
+        self.assertEqual(projects["fan/eyeosc"]["fork_of"], "orig/eyeosc")
+
+
 class CliTests(unittest.TestCase):
+    def test_render_reads_an_old_catalog(self):
+        # a catalog.json written before the new keys: render still works, marks count from "generated"
+        with tempfile.TemporaryDirectory() as d:
+            old = {"generated": "2026-11-09T16:27:48Z", "projects": [
+                {"repo": "x/y", "url": "https://github.com/x/y", "description": "d", "stars": 1, "license": "MIT",
+                 "pushed_at": "2026-10-01", "archived": False, "provides": ["eyes"], "tested": [], "source": "curated"}]}
+            pathlib.Path(d, "catalog.json").write_text(json.dumps(old))
+            pathlib.Path(d, "README.md").write_text(f"{render.START}\n{render.END}\n")
+            self.assertEqual(cli.main(["render", "--root", d]), 0)
+            self.assertIn("| active · 2026-10-01 |", pathlib.Path(d, "README.md").read_text())
+
     def test_check_exit_codes(self):
         with tempfile.TemporaryDirectory() as d:
             good, bad = os.path.join(d, "good.yml"), os.path.join(d, "bad.yml")

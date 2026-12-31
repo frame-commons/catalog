@@ -9,6 +9,7 @@
 """
 
 import argparse
+import datetime
 import json
 import os
 import sys
@@ -37,7 +38,7 @@ def cmd_check(args):
     return status
 
 
-def _write(root, records, catalog_text=None):
+def _write(root, records, catalog_text=None, now=None):
     if catalog_text is not None:
         with open(os.path.join(root, "catalog.json"), "w") as f:
             f.write(catalog_text)
@@ -45,7 +46,7 @@ def _write(root, records, catalog_text=None):
     with open(readme_path) as f:
         readme = f.read()
     with open(readme_path, "w") as f:
-        f.write(render.splice_readme(readme, records))
+        f.write(render.splice_readme(readme, records, now))
     with open(os.path.join(root, "COMPAT.md"), "w") as f:
         f.write(render.compat(records, reports=reports.load(os.path.join(root, REPORTS))))
     with open(os.path.join(root, "PROBLEMS.md"), "w") as f:
@@ -104,8 +105,12 @@ def cmd_build(args):
 
 def cmd_render(args):
     with open(os.path.join(args.root, "catalog.json")) as f:
-        records = json.load(f)["projects"]
-    _write(args.root, records)
+        data = json.load(f)
+    # marks count from the scan's date, so a re-render shows what the scan saw
+    now = None
+    if data.get("generated"):
+        now = datetime.datetime.strptime(data["generated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+    _write(args.root, data["projects"], now=now)
     return 0
 
 

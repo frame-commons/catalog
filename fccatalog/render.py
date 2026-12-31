@@ -18,18 +18,87 @@ ISSUES = "https://github.com/frame-commons/catalog/issues"
 REPORT_FORM = f"{ISSUES}/new?template=compat.yml"
 RESULT_MARK = {"works": "works", "partial": "partial", "broken": "**broken**"}
 
+# The maintained mark: a fact about the last push, not a judgement of the project.
+# Days since GitHub's pushed_at (a push to any branch), counted from the build date:
+#   active   pushed within ACTIVE_DAYS
+#   quiet    pushed within QUIET_DAYS, but not ACTIVE_DAYS
+#   dormant  no push for more than QUIET_DAYS
+#   archived the owner set GitHub's archived flag (wins over the push date)
+# Change the two numbers here and nowhere else; README "Activity" describes them.
+ACTIVE_DAYS = 60
+QUIET_DAYS = 365
+MAINTAINED = ("active", "quiet", "dormant", "archived")
+
+
+def _today(now):
+    return (now or datetime.datetime.now(datetime.timezone.utc)).date()
+
+
+def maintained(r, now=None):
+    """active | quiet | dormant | archived, or None when GitHub gave no push date."""
+    if r.get("archived"):
+        return "archived"
+    try:
+        pushed = datetime.date.fromisoformat((r.get("pushed_at") or "")[:10])
+    except ValueError:
+        return None
+    days = (_today(now) - pushed).days
+    if days <= ACTIVE_DAYS:
+        return "active"
+    if days <= QUIET_DAYS:
+        return "quiet"
+    return "dormant"
+
+
+def fork_heads(records):
+    """Map each listed project (lower-case repo) to the listed project it sits under, or None.
+
+    A fork sits under its parent when the parent is listed, else under the root of its fork
+    network when that is listed; chains collapse to the top listed project. A fork whose own
+    manifest says separate_project: true always gets its own row. When the top project is archived
+    and a fork of it is not, the unarchived fork with the most stars leads, and the archived
+    original and the other forks sit under it."""
+    by_key = {r["repo"].lower(): r for r in records}
+
+    def head(key, seen):
+        r = by_key[key]
+        if not r.get("fork") or r.get("separate_project") or key in seen:
+            return key
+        for up in (r.get("fork_of"), r.get("fork_source")):
+            if up and up.lower() in by_key and up.lower() != key:
+                return head(up.lower(), seen | {key})
+        return key
+
+    top = {key: head(key, frozenset()) for key in by_key}
+    lead = {}
+    for h in set(top.values()):
+        alive = [k for k in by_key if top[k] == h and not by_key[k].get("archived")]
+        lead[h] = min(alive, key=lambda k: (-by_key[k].get("stars", 0), k)) if by_key[h].get("archived") and alive else h
+    return {key: None if lead[h] == key else lead[h] for key, h in top.items()}
+
 
 def catalog_json(records, now=None):
     now = now or datetime.datetime.now(datetime.timezone.utc)
     keep = ("repo", "url", "description", "note", "license", "stars", "pushed_at", "archived",
-            "provides", "implements", "runs_on", "install", "tested", "touches", "touches_from", "source")
+            "provides", "implements", "runs_on", "install", "tested", "touches", "touches_from", "source",
+            # added 2026-12: new keys only, so older readers keep working
+            "fork", "fork_of", "fork_source", "separate_project")
+    heads = fork_heads(records)
+    names = {r["repo"].lower(): r["repo"] for r in records}
+    projects = []
+    for r in records:
+        p = {k: r.get(k) for k in keep}
+        p["maintained"] = maintained(r, now)
+        p["listed_under"] = names.get(heads.get(r["repo"].lower()))
+        projects.append(p)
     return json.dumps({
         "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "manifest_spec": 0,
         "license": "CC0-1.0",
         "vocabulary": list(VOCABULARY),
         "touches_vocabulary": list(TOUCHES),
-        "projects": [{k: r.get(k) for k in keep} for r in records],
+        "maintained_days": {"active": ACTIVE_DAYS, "quiet": QUIET_DAYS},
+        "projects": projects,
     }, indent=1, ensure_ascii=False) + "\n"
 
 
@@ -39,15 +108,29 @@ def _cell(text, limit=140):
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
-def _row(r, primary=None, counts=None):
-    name = f"[{r['repo']}]({r['url']})" + (" (archived)" if r.get("archived") else "")
+def _link(name):
+    return f"[{name}](https://github.com/{name})"
+
+
+def _row(r, now=None, primary=None, counts=None, under=None):
+    """One table row. under: the listed project this one is drawn beneath, if any."""
+    name = f"[{r['repo']}]({r['url']})"
+    up = r.get("fork_of") or r.get("fork_source")
+    if under is not None:
+        if not r.get("fork"):
+            name = f"&emsp;↳ original: {name}"
+        else:
+            name = "&emsp;↳ fork" + ("" if (up or "").lower() == under["repo"].lower() else f" of {up}") + f": {name}"
+    elif r.get("fork") and up and not r.get("separate_project"):
+        name += f" (fork of {_link(up)})"
     what = _cell(r.get("note") or r.get("description"), 120)
     counts = counts or {}
     also = ", ".join(f"[{t}](#{_anchor(t, counts[t])})" if t in counts else t
                      for t in r.get("provides", []) if t != primary)
     mark = "yes" if r.get("source") == "manifest" else ""
+    activity = " · ".join(x for x in (maintained(r, now), r.get("pushed_at")) if x)
     return (f"| {name} | {what} | {also} | {r.get('runs_on') or ''} | {_touches(r.get('touches'))} "
-            f"| {_licence(r.get('license'))} | {r.get('stars', 0)} | {r.get('pushed_at') or ''} | {mark} |")
+            f"| {_licence(r.get('license'))} | {r.get('stars', 0)} | {activity} | {mark} |")
 
 
 def _touches(touches):
@@ -65,7 +148,7 @@ def _licence(lic):
     return {None: "none found", "other": "other (see repo)"}.get(lic, lic)
 
 
-TABLE_HEAD = ("| Project | What it does | Also in | Runs on | Touches | Licence | Stars | Last push | Manifest |\n"
+TABLE_HEAD = ("| Project | What it does | Also in | Runs on | Touches | Licence | Stars | Activity | Manifest |\n"
               "|---|---|---|---|---|---|---|---|---|")
 
 
@@ -74,8 +157,27 @@ def _primary(r):
     return (r.get("provides") or [None])[0]
 
 
-def tables(records):
+def _table_rows(rows, heads, now, primary=None, counts=None):
+    """Rows in star order, each project with a head (fork_heads) drawn right under it when that head is
+    in the same table; otherwise it keeps its own row."""
+    here = {r["repo"].lower(): r for r in rows}
+    kids = {}
+    for r in rows:
+        h = heads.get(r["repo"].lower())
+        if h in here:
+            kids.setdefault(h, []).append(r)
+    out = []
+    for r in rows:
+        if heads.get(r["repo"].lower()) in here:
+            continue
+        out.append(_row(r, now, primary, counts))
+        out += [_row(k, now, primary, counts, under=r) for k in kids.get(r["repo"].lower(), [])]
+    return out
+
+
+def tables(records, now=None):
     by_stars = sorted(records, key=lambda r: (-r.get("stars", 0), r["repo"].lower()))
+    heads = fork_heads(records)
     fits = {t: [r for r in by_stars if t in r.get("provides", [])] for t in VOCABULARY}
     counts = {t: len(rows) for t, rows in fits.items() if rows}  # the heading counts every project that fits
     unsorted = [r for r in by_stars if not r.get("provides")]
@@ -90,26 +192,29 @@ def tables(records):
         elsewhere = [r for r in fits[term] if _primary(r) != term]
         out += [f"### {HEADINGS[term]} ({counts[term]})", ""]
         if rows:
-            out += [TABLE_HEAD] + [_row(r, term, counts) for r in rows] + [""]
+            out += [TABLE_HEAD] + _table_rows(rows, heads, now, term, counts) + [""]
         if elsewhere:
             names = ", ".join(f"[{r['repo']}](#{_anchor(_primary(r), counts[_primary(r)])})" for r in elsewhere)
             out += [f"Also here: {names}", ""]
     if unsorted:
         out += [f"### Not sorted yet ({len(unsorted)})", "",
                 "Tagged `steam-frame` on GitHub, with no manifest and no curated entry yet.", "",
-                TABLE_HEAD] + [_row(r, None, counts) for r in unsorted] + [""]
+                TABLE_HEAD] + _table_rows(unsorted, heads, now, None, counts) + [""]
     n_manifest = sum(r.get("source") == "manifest" for r in records)
     n_touch = sum(r.get("touches") is not None for r in records)
-    out.append(f"{len(records)} projects, {n_manifest} with a `steam-frame.yml`, {n_touch} with a *Touches* entry.")
+    marks = [maintained(r, now) for r in records]
+    tally = ", ".join(f"{marks.count(m)} {m}" for m in MAINTAINED if marks.count(m))
+    out.append(f"{len(records)} projects, {n_manifest} with a `steam-frame.yml`, {n_touch} with a *Touches* entry"
+               + (f"; {tally} as of {_today(now).isoformat()}." if tally else "."))
     return "\n".join(out)
 
 
-def splice_readme(readme, records):
+def splice_readme(readme, records, now=None):
     if START not in readme or END not in readme:
         raise ValueError(f"README needs the markers {START} and {END}")
     head, rest = readme.split(START, 1)
     _, tail = rest.split(END, 1)
-    return f"{head}{START}\n{tables(records)}\n{END}{tail}"
+    return f"{head}{START}\n{tables(records, now)}\n{END}{tail}"
 
 
 def _version_key(v):

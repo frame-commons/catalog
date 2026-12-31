@@ -113,6 +113,11 @@ def _parse(text):
 
     out["touches"], touch_problems = check_touches(raw.get("touches"))
     problems += touch_problems
+    separate = raw.get("separate_project", False)
+    if not isinstance(separate, bool):
+        problems.append("separate_project: true or false")
+        separate = False
+    out["separate_project"] = separate
 
     tested = raw.get("tested", [])
     if not isinstance(tested, list):
