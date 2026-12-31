@@ -5,10 +5,12 @@ import pathlib
 import sys
 import tempfile
 import unittest
+from unittest import mock
+from xml.etree import ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from fccatalog import cli, render, scan  # noqa: E402
+from fccatalog import changes, cli, render, scan  # noqa: E402
 from fccatalog import manifest as mf  # noqa: E402
 
 FULL = """
@@ -396,6 +398,121 @@ class CliTests(unittest.TestCase):
         for key, e in scan.load_curated(os.path.join(root, "data", "projects.yml")).items():
             self.assertTrue(e.get("provides"), key)
             self.assertFalse(set(e["provides"]) - set(mf.VOCABULARY), key)
+
+
+FIXTURES = pathlib.Path(__file__).parent  # catalog-old.json / catalog-new.json: an invented pair, no real repos
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def fixture(name):
+    return json.loads((FIXTURES / name).read_text())["projects"]
+
+
+class ChangesTests(unittest.TestCase):
+    NOW = datetime.datetime(2026, 12, 1, 6, 17, tzinfo=datetime.timezone.utc)
+
+    def found(self):
+        return changes.diff(fixture("catalog-old.json"), fixture("catalog-new.json"), {"f/excluded": "a list"})
+
+    def test_fixture_pair_gives_the_expected_facts(self):
+        kinds = {k: [f["kind"] for f in facts] for k, (_, facts) in self.found().items()}
+        self.assertEqual(kinds, {
+            "b/stars": ["stars"], "c/moves": ["sections"], "d/manifest": ["sections", "manifest"],
+            "e/archive": ["archived"], "f/excluded": ["removed"], "g/gone": ["removed"],
+            "h/flaky": ["removed"], "n/new": ["added"],
+        })  # a/stays is unchanged and i/small moved by fewer than STAR_JUMP stars
+        f = self.found()
+        self.assertEqual(f["f/excluded"][1][0], {"kind": "removed", "reason": "excluded", "why": "a list"})
+        self.assertEqual(f["g/gone"][1][0]["reason"], "gone")
+        self.assertEqual(f["c/moves"][1][0], {"kind": "sections", "from": ["Not sorted yet"], "to": ["Voice"]})
+        self.assertTrue(f["n/new"][1][0]["manifest"])
+
+    def test_star_news_is_relative_to_size(self):
+        old = [{"repo": "w/big", "stars": 1853}, {"repo": "w/mid", "stars": 236}]
+        new = [{"repo": "w/big", "stars": 1903}, {"repo": "w/mid", "stars": 311}]
+        found = changes.diff(old, new)
+        self.assertEqual(list(found), ["w/mid"])
+        self.assertEqual(changes.entry_title({"repo": "w/mid", "facts": found["w/mid"][1]}), "w/mid: +75 stars")
+
+    def test_builds_in_one_week_fold_together(self):
+        h = changes.record(None, self.found(), self.NOW)
+        self.assertEqual([w["week"] for w in h["weeks"]], ["2026-W49"])
+        later = self.NOW + datetime.timedelta(days=2)
+        new = fixture("catalog-new.json")
+        newer = [dict(p, stars=p["stars"] + 15) if p["repo"] == "b/stars" else p for p in new]
+        h = changes.record(h, changes.diff(new, newer), later)
+        b = next(e for e in h["weeks"][0]["entries"] if e["repo"] == "b/stars")
+        self.assertEqual(b["facts"], [{"kind": "stars", "from": 3, "to": 35}])
+        self.assertEqual(b["updated"], "2026-12-03T06:17:00Z")
+        back = [dict(p, stars=3) if p["repo"] == "b/stars" else p for p in newer]
+        h = changes.record(h, changes.diff(newer, back), later)  # back where the week began: no news
+        self.assertNotIn("b/stars", [e["repo"] for e in h["weeks"][0]["entries"]])
+
+    def test_only_twelve_weeks_kept(self):
+        h = None
+        for i in range(15):
+            h = changes.record(h, self.found(), self.NOW + datetime.timedelta(weeks=i))
+        self.assertEqual(len(h["weeks"]), changes.KEEP_WEEKS)
+        self.assertEqual(h["weeks"][0]["week"], "2027-W10")  # newest first (2026 has 53 ISO weeks)
+
+    def test_markdown_and_feed(self):
+        h = changes.record(None, self.found(), self.NOW)
+        md = changes.markdown(h)
+        self.assertIn("## Week of 2026-11-30 (2026-W49)", md)
+        self.assertIn("### New (1)", md)
+        self.assertIn("&lt;passthrough&gt;", md)
+        self.assertIn("excluded (a list)", md)
+        root = ET.fromstring(changes.atom(h))
+        self.assertEqual(root.tag, ATOM + "feed")
+        ids = [e.find(ATOM + "id").text for e in root.findall(ATOM + "entry")]
+        self.assertEqual(len(ids), 8)
+        self.assertEqual(len(set(ids)), 8)
+        self.assertIn(changes.TAG + "/2026-W49/n/new", ids)
+        self.assertEqual(root.find(ATOM + "updated").text, "2026-12-01T06:17:00Z")
+        self.assertEqual(changes.atom(h), changes.atom(json.loads(changes.to_json(h))))  # stable across a reload
+
+    def test_empty_history_still_renders(self):
+        self.assertIn("Nothing recorded yet", changes.markdown(None))
+        self.assertEqual(ET.fromstring(changes.atom(None)).findall(ATOM + "entry"), [])
+
+
+class BuildTests(unittest.TestCase):
+    def build(self, d):
+        new = fixture("catalog-new.json")
+
+        def fake_scan(curated, excluded, log=None, skipped=None, **_):
+            skipped.add("h/flaky")  # its fetch failed this week
+            return [dict(p) for p in new]
+        with mock.patch.object(scan, "scan", fake_scan):
+            self.assertEqual(cli.main(["build", "--root", d]), 0)
+
+    def test_build_on_a_fixture_writes_the_changes(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "data"))
+            pathlib.Path(d, "data", "projects.yml").write_text("[]\n")
+            pathlib.Path(d, "data", "excluded.yml").write_text('- {repo: f/excluded, why: "a list"}\n')
+            pathlib.Path(d, "README.md").write_text(f"top\n{render.START}\n{render.END}\n")
+            (pathlib.Path(d) / "catalog.json").write_text((FIXTURES / "catalog-old.json").read_text())
+            self.build(d)
+            md = pathlib.Path(d, "CHANGES.md").read_text()
+            self.assertIn("[n/new](https://github.com/n/new)", md)
+            self.assertIn("excluded (a list)", md)
+            self.assertNotIn("h/flaky", md)  # a failed fetch is not a departure
+            self.assertIn("h/flaky", pathlib.Path(d, "catalog.json").read_text())
+            entries = ET.parse(os.path.join(d, "changes.xml")).getroot().findall(ATOM + "entry")
+            self.assertEqual(len(entries), 7)
+            first = [pathlib.Path(d, n).read_text() for n in ("CHANGES.md", "changes.xml", "changes.json")]
+            self.build(d)  # same scan again: nothing new, nothing rewritten differently
+            self.assertEqual(first, [pathlib.Path(d, n).read_text() for n in ("CHANGES.md", "changes.xml", "changes.json")])
+
+    def test_first_build_records_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "data"))
+            pathlib.Path(d, "data", "projects.yml").write_text("[]\n")
+            pathlib.Path(d, "README.md").write_text(f"top\n{render.START}\n{render.END}\n")
+            self.build(d)
+            self.assertEqual(json.loads(pathlib.Path(d, "changes.json").read_text())["weeks"], [])
+            self.assertIn("Nothing recorded yet", pathlib.Path(d, "CHANGES.md").read_text())
 
 
 if __name__ == "__main__":

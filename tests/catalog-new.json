@@ -1,0 +1,136 @@
+{
+ "generated": "2026-11-30T06:17:00Z",
+ "manifest_spec": 0,
+ "license": "CC0-1.0",
+ "vocabulary": [],
+ "projects": [
+  {
+   "repo": "a/stays",
+   "url": "https://github.com/a/stays",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 5,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "hands"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "b/stars",
+   "url": "https://github.com/b/stars",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 20,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "game"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "c/moves",
+   "url": "https://github.com/c/moves",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 2,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "voice"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "d/manifest",
+   "url": "https://github.com/d/manifest",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 4,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "input",
+    "hands"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "manifest"
+  },
+  {
+   "repo": "e/archive",
+   "url": "https://github.com/e/archive",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 1,
+   "pushed_at": "2026-11-01",
+   "archived": true,
+   "provides": [
+    "tooling"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "i/small",
+   "url": "https://github.com/i/small",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 9,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "eyes"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "n/new",
+   "url": "https://github.com/n/new",
+   "description": "d",
+   "note": "Reads the <passthrough> cameras | fast",
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "camera",
+    "hands"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "manifest"
+  }
+ ]
+}

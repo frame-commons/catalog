@@ -89,10 +89,15 @@ def load_curated(path):
 
 
 def load_excluded(path):
+    return set(load_excluded_reasons(path))
+
+
+def load_excluded_reasons(path):
+    """data/excluded.yml as {lower-cased repo: why}."""
     if not os.path.exists(path):
-        return set()
+        return {}
     with open(path) as f:
-        return {e["repo"].lower() for e in (yaml.safe_load(f) or [])}
+        return {e["repo"].lower(): e.get("why") or "" for e in (yaml.safe_load(f) or [])}
 
 
 def _meta(r):
@@ -115,8 +120,10 @@ def _meta(r):
     }
 
 
-def scan(curated, excluded, gh=None, log=print):
-    """Return the list of catalog records, sorted by repo name."""
+def scan(curated, excluded, gh=None, log=print, skipped=None):
+    """Return the list of catalog records, sorted by repo name.
+
+    Repos that failed to fetch are left out; their lower-cased names go into `skipped` if given."""
     gh = gh or GitHub()
     found = {}
     for topic in TOPICS:
@@ -149,6 +156,8 @@ def scan(curated, excluded, gh=None, log=print):
             records.append(_record(gh, r, cur))
         except Exception as e:  # one repo's outage or oddity must not stop the build
             log(f"skipped {r.get('full_name')}: {type(e).__name__}: {e}")
+            if skipped is not None:
+                skipped.add(key)
     log(f"catalog: {len(records)} projects, {sum(r['source'] == 'manifest' for r in records)} with a manifest")
     return records
 

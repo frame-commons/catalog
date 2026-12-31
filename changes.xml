@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <id>tag:github.com,2026-11-01:frame-commons/catalog/changes</id>
+ <title>Steam Frame community software catalog: what changed</title>
+ <subtitle>Projects that arrived, left, were archived, moved section, published a steam-frame.yml, or moved by many stars.</subtitle>
+ <updated>2026-12-31T05:00:00Z</updated>
+ <link href="https://github.com/frame-commons/catalog/blob/main/CHANGES.md" rel="alternate" type="text/html" />
+ <link href="https://raw.githubusercontent.com/frame-commons/catalog/main/changes.xml" rel="self" type="application/atom+xml" />
+ <author>
+  <name>frame-commons catalog</name>
+ </author>
+ <rights>CC0 1.0</rights>
+</feed>

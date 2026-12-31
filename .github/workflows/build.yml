@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json README.md COMPAT.md PROBLEMS.md
+          git add catalog.json README.md COMPAT.md PROBLEMS.md CHANGES.md changes.json changes.xml
           if ! git diff --cached --quiet; then
             git commit -m "catalog: rebuild $(date -u +%F)"
             git pull --rebase -X theirs origin main   # generated files: keep this fresh build

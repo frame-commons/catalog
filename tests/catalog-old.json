@@ -1,0 +1,168 @@
+{
+ "generated": "2026-11-23T06:17:00Z",
+ "manifest_spec": 0,
+ "license": "CC0-1.0",
+ "vocabulary": [],
+ "projects": [
+  {
+   "repo": "a/stays",
+   "url": "https://github.com/a/stays",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 5,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "hands"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "b/stars",
+   "url": "https://github.com/b/stars",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 3,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "game"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "c/moves",
+   "url": "https://github.com/c/moves",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 2,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "topic"
+  },
+  {
+   "repo": "d/manifest",
+   "url": "https://github.com/d/manifest",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 4,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "input"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "e/archive",
+   "url": "https://github.com/e/archive",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 1,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "tooling"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "f/excluded",
+   "url": "https://github.com/f/excluded",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 1,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "game"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "g/gone",
+   "url": "https://github.com/g/gone",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 1,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "media"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "h/flaky",
+   "url": "https://github.com/h/flaky",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 7,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "voice"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  },
+  {
+   "repo": "i/small",
+   "url": "https://github.com/i/small",
+   "description": "d",
+   "note": null,
+   "license": "MIT",
+   "stars": 5,
+   "pushed_at": "2026-11-01",
+   "archived": false,
+   "provides": [
+    "eyes"
+   ],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "source": "curated"
+  }
+ ]
+}
