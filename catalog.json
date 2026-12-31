@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:47:36Z",
+ "generated": "2026-12-31T05:41:03Z",
  "manifest_spec": 0,
  "license": "CC0-1.0",
  "vocabulary": [
@@ -31,6 +31,10 @@
   "cameras",
   "mic"
  ],
+ "maintained_days": {
+  "active": 60,
+  "quiet": 365
+ },
  "projects": [
   {
    "repo": "adepssimius/frame-lights-out",
@@ -48,7 +52,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "AirPostall/frame-controller-dongle",
@@ -66,7 +76,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "alexandresanchograca/steam-frame-comfort",
@@ -86,7 +102,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "alferiko/FrameCommander",
@@ -94,8 +116,8 @@
    "description": "Free Steam Frame manager for Windows and Linux. Install 90 of 150 community modules in two clicks, launch games, transfer files over SFTP, stream VR with audio and monitor your headset.",
    "note": null,
    "license": "MIT",
-   "stars": 17,
-   "pushed_at": "2026-12-28",
+   "stars": 21,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -104,7 +126,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
+  },
+  {
+   "repo": "alferiko/FrameOBlack",
+   "url": "https://github.com/alferiko/FrameOBlack",
+   "description": "Adaptive contrast for Valve Steam Frame. Get deeper blacks in dark VR scenes with automatic LCD backlight control and a SteamVR overlay. Адаптивный контраст и управление подсветкой Steam Frame. RU / EN.",
+   "note": null,
+   "license": null,
+   "stars": 0,
+   "pushed_at": "2026-12-31",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "alferiko/FrameORec",
@@ -122,7 +174,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "AlistairBishop06/frametop-hands-only",
@@ -130,8 +188,8 @@
    "description": "A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR)",
    "note": "Frametop fork for full hand presence and hand interaction",
    "license": "MIT",
-   "stars": 109,
-   "pushed_at": "2026-12-16",
+   "stars": 108,
+   "pushed_at": "2026-12-29",
    "archived": false,
    "provides": [
     "hands"
@@ -147,7 +205,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "Frametop/frametop",
+   "fork_source": "Frametop/frametop",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": "Frametop/frametop"
   },
   {
    "repo": "ALXGtech/FrameGyroSteer",
@@ -165,7 +229,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Andalu30/frame-unboundedMouse-vibed",
@@ -185,7 +255,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "AnotherMike-exe/SteamFrameDongleFix",
@@ -205,7 +281,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "arealjim/frame-stream",
@@ -225,7 +307,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "arealjim/heatlayer",
@@ -255,7 +343,13 @@
     "autostart"
    ],
    "touches_from": "manifest",
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/banjo-vr",
@@ -263,7 +357,7 @@
    "description": "Banjo-Kazooie VR for the Steam Frame (BanjoRecomp + RT64 + OpenXR)",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 5,
+   "stars": 4,
    "pushed_at": "2026-12-02",
    "archived": false,
    "provides": [
@@ -275,7 +369,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/dk64-vr",
@@ -295,7 +395,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/fzerox-frame-source",
@@ -315,7 +421,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/fzerox-vr",
@@ -335,7 +447,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/gen1recomp-frame",
@@ -355,7 +473,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/goldeneye-vr",
@@ -375,7 +499,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/gta3-vr",
@@ -395,7 +525,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/gtasa-vr",
@@ -415,7 +551,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/lambda1-vr",
@@ -435,7 +577,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/libultraship-fzerox-frame",
@@ -455,7 +603,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/mariokart64-vr",
@@ -475,7 +629,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/oot-vr",
@@ -495,7 +655,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/sfvr",
@@ -515,7 +681,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/sm64-vr",
@@ -535,7 +707,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/time-crisis-vr",
@@ -555,7 +733,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/vicecity-vr",
@@ -575,7 +759,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "astromaddie/wipeout-vr",
@@ -595,7 +785,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "AstronautCheetah/frame-tweaks",
@@ -604,7 +800,7 @@
    "note": "Tweak installer",
    "license": "MIT",
    "stars": 6,
-   "pushed_at": "2026-12-21",
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "tooling",
@@ -691,7 +887,13 @@
    ],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "aussie1579/hw2-frame-vr",
@@ -711,7 +913,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "baketnk/frame-yap",
@@ -734,7 +942,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "bangfireball/Phonecast_VR",
@@ -757,7 +971,13 @@
     "listens"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "beko-kerbecotton/framecolor",
@@ -781,7 +1001,13 @@
     "patches"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "bigbossafman/VR-Mod-Vibecoding-Wizard",
@@ -802,7 +1028,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
+  },
+  {
+   "repo": "BloodshedRomance/media-assembly-tools",
+   "url": "https://github.com/BloodshedRomance/media-assembly-tools",
+   "description": "Turn Steam Frame game recordings (.m4s chunks) into one MP4 or MOV, without re-encoding. Also joins split video clips with FFmpeg.",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-30",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "bod09/frame-autopass",
@@ -824,7 +1080,13 @@
     "autostart"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "breferrari/frame-webapps",
@@ -832,7 +1094,7 @@
    "description": "Websites as Steam Frame apps with controller support",
    "note": "Websites as Steam library apps, in Chromium with DRM and controller support",
    "license": "MIT",
-   "stars": 34,
+   "stars": 38,
    "pushed_at": "2026-11-26",
    "archived": false,
    "provides": [
@@ -847,7 +1109,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "breferrari/vr-pixel-refresher",
@@ -865,7 +1133,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Brobert-in-aus/cuff",
@@ -890,7 +1164,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "C0ldbloodthe0ry/frame-usb-link",
@@ -908,7 +1188,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "C0ldbloodthe0ry/korg-gadget-vr-steamvr",
@@ -926,7 +1212,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Cesarus85/mjolnir-vr",
@@ -935,7 +1227,7 @@
    "note": null,
    "license": "AGPL-3.0",
    "stars": 28,
-   "pushed_at": "2026-12-22",
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "game"
@@ -949,7 +1241,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "chaosfox26/frame-fan",
@@ -957,7 +1255,7 @@
    "description": "Fan Control for Framey: live readings, presets, custom curves and a graph editor for the Steam Frame, with a stock-cooling fallback. AI-made, unofficial.",
    "note": "Fan control",
    "license": "GPL-2.0",
-   "stars": 3,
+   "stars": 4,
    "pushed_at": "2026-10-26",
    "archived": false,
    "provides": [
@@ -969,7 +1267,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "chaosfox26/framey",
@@ -977,8 +1281,8 @@
    "description": "Framey: a lightweight plugin loader for the Steam Frame. Install it with the Framey App. AI-made by ChaosFox, inspired by Decky Loader. Unofficial.",
    "note": "Plugin loader",
    "license": "GPL-2.0",
-   "stars": 13,
-   "pushed_at": "2026-11-25",
+   "stars": 14,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "tooling"
@@ -992,7 +1296,13 @@
     "injects"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "chaosfox26/framey-app",
@@ -1012,7 +1322,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "ClassicWasTaken/HaloSteamFrameMod",
@@ -1032,7 +1348,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Cogential/frametanium",
@@ -1040,7 +1362,7 @@
    "description": "Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium",
    "note": "App installer and updater that discovers Frame projects",
    "license": null,
-   "stars": 41,
+   "stars": 42,
    "pushed_at": "2026-10-22",
    "archived": false,
    "provides": [
@@ -1056,7 +1378,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "CreoleVR/QuestLHSync",
@@ -1064,7 +1392,7 @@
    "description": "Lighthouse trackers and controllers aligned to a rooted Quest's or Steam Frame's own tracking, from its cameras seeing SteamVR base stations",
    "note": "Aligns Lighthouse trackers and controllers to the Frame's tracking",
    "license": "MIT",
-   "stars": 332,
+   "stars": 331,
    "pushed_at": "2026-12-23",
    "archived": true,
    "provides": [
@@ -1081,7 +1409,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "Crypto90/FrameLoad",
@@ -1102,7 +1436,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "cryptofyre/Environmental",
@@ -1120,7 +1460,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "curiousjtuber/curiousj-framekit",
@@ -1142,7 +1488,13 @@
     "autostart"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Curtis-VL/FrameEyeCameraFeed",
@@ -1169,7 +1521,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Cuteminded/JellyXR",
@@ -1178,7 +1536,7 @@
    "note": "Jellyfin movies and shows in VR",
    "license": "Apache-2.0",
    "stars": 16,
-   "pushed_at": "2026-12-27",
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "media"
@@ -1189,7 +1547,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "daniel-lynch/ovrplugin-openxr-shim",
@@ -1209,7 +1573,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "danthedaniel/roommate-radar",
@@ -1230,7 +1600,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "davidciglesias/before-your-frames",
@@ -1251,7 +1627,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "DeeJanuz/steam-frame-pd100-mount",
@@ -1271,7 +1653,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "demonixis/oxrsys",
@@ -1279,7 +1667,7 @@
    "description": "OXRSys is an OpenXR runtime for MacOS, unlocking native PCVR on MacOS with various VR headsets, including Meta Quest and Apple Vision Pro",
    "note": "OpenXR runtime for macOS; its Steam Frame client is an open draft PR (#30)",
    "license": "MPL-2.0",
-   "stars": 148,
+   "stars": 149,
    "pushed_at": "2026-12-15",
    "archived": false,
    "provides": [
@@ -1291,7 +1679,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "DevctioN/FrameConnect",
@@ -1311,7 +1705,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "dhies23/PUKEY-GODDESS-SHOT-TRICK-VR-MOD",
@@ -1329,7 +1729,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "dhies23/steam-frame-fan-panel",
@@ -1350,7 +1756,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "DiscreteTom/bbvr",
@@ -1368,7 +1780,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "dividebysandwich/neon-lasertag",
@@ -1386,7 +1804,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "dividebysandwich/stealth-mission-89",
@@ -1395,7 +1819,7 @@
    "note": null,
    "license": "GPL-3.0",
    "stars": 20,
-   "pushed_at": "2026-12-28",
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "game"
@@ -1406,7 +1830,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "dpusceddu/BlackVR",
@@ -1424,7 +1854,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Echazu/time-crisis-vr",
@@ -1442,7 +1878,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "ElHombreAlex/FTL-Faster-Than-Light-VR",
@@ -1462,7 +1904,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "elliotttate/SteamFrame-Advanced-Options",
@@ -1470,7 +1918,7 @@
    "description": "Steam Frame streaming controls, live encoder/link diagnostics and a reversible bitrate-ceiling patcher for SteamVR on Windows",
    "note": "Windows app: streaming bitrate and foveation controls, encoder diagnostics, driver bitrate patch",
    "license": "MIT",
-   "stars": 89,
+   "stars": 90,
    "pushed_at": "2026-10-16",
    "archived": false,
    "provides": [
@@ -1483,7 +1931,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Elter71/magic-keyboard-linux-pair",
@@ -1501,7 +1955,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "EncidXVII/FoveaXR",
@@ -1509,7 +1969,7 @@
    "description": "Foveated rendering for SteamVR and OpenXR games: less GPU work per frame on any PC VR headset.",
    "note": "Foveated rendering for SteamVR and OpenXR games on a PC, using the Frame's eye tracking",
    "license": "GPL-3.0",
-   "stars": 47,
+   "stars": 49,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
@@ -1521,7 +1981,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "EncidXVII/SweatXR",
@@ -1529,7 +1995,7 @@
    "description": "VR fitness tracker for every SteamVR game: calories, active minutes and heart rate. Your data stays on your PC.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 4,
+   "stars": 5,
    "pushed_at": "2026-12-25",
    "archived": false,
    "provides": [],
@@ -1539,7 +2005,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "EncidXVII/WristXR",
@@ -1548,7 +2020,7 @@
    "note": null,
    "license": "GPL-3.0",
    "stars": 5,
-   "pushed_at": "2026-12-26",
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1557,7 +2029,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "eNotchy/aururaam",
@@ -1575,7 +2053,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "EpicGazel/frame-battery",
@@ -1593,7 +2077,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "ericsandu/steamframe-mirror",
@@ -1611,7 +2101,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "FauxxYT/StreamXR",
@@ -1631,7 +2127,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
+  },
+  {
+   "repo": "fengmang06-boop/usb-socket-gauge",
+   "url": "https://github.com/fengmang06-boop/usb-socket-gauge",
+   "description": "Printable USB extension socket gauge and adjustable mount fit calculator. Works offline.",
+   "note": null,
+   "license": null,
+   "stars": 0,
+   "pushed_at": "2026-12-31",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "finaea/Babble-Frame-Runtime",
@@ -1657,7 +2183,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "Project-Babble/Babble-Frame-Runtime",
+   "fork_source": "Project-Babble/Babble-Frame-Runtime",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": "Project-Babble/Babble-Frame-Runtime"
   },
   {
    "repo": "frame-commons/catalog",
@@ -1665,8 +2197,8 @@
    "description": "Catalog of Steam Frame community software, the steam-frame.yml manifest spec, and a compatibility table",
    "note": null,
    "license": "MIT",
-   "stars": 19,
-   "pushed_at": "2026-12-28",
+   "stars": 20,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "tooling"
@@ -1677,7 +2209,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "frame-commons/charge-watch",
@@ -1686,7 +2224,7 @@
    "note": "Warns out loud when the headset is plugged in but not charging, and says why (stuck QPH2 charger, no input, weak charger, 5 V only)",
    "license": "MIT",
    "stars": 15,
-   "pushed_at": "2026-12-21",
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "tooling"
@@ -1697,7 +2235,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "frame-commons/frame-starter",
@@ -1717,7 +2261,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "frame-commons/xr-tweak",
@@ -1737,7 +2287,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Frametop/frametop",
@@ -1745,8 +2301,8 @@
    "description": "Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR)",
    "note": "Multi-screen KDE Plasma desktop, 3D mouse and gaze input; ships ft-camd (tracking-camera frames into a shared-memory ring) and camera hand tracking (experimental, with optional NPU offload)",
    "license": "MIT",
-   "stars": 481,
-   "pushed_at": "2026-12-27",
+   "stars": 487,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "desktop",
@@ -1768,7 +2324,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Futuremappermydud/hexecutor-frame",
@@ -1777,7 +2339,7 @@
    "note": null,
    "license": null,
    "stars": 0,
-   "pushed_at": "2026-12-25",
+   "pushed_at": "2026-12-29",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -1786,7 +2348,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "geekexile/frame-pad-bridge",
@@ -1804,7 +2372,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "geri43/steam-frame-sensor-logger",
@@ -1822,7 +2396,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "GlitchNullCore/Thirl",
@@ -1840,7 +2420,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "goodpuppies/petplay",
@@ -1849,7 +2435,7 @@
    "note": "Modular overlay and augmented-reality system",
    "license": "MIT",
    "stars": 25,
-   "pushed_at": "2026-12-28",
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "overlay"
@@ -1860,7 +2446,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "GREYBE4RD/vrperf",
@@ -1878,7 +2470,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "groffta/whisper-frame",
@@ -1899,7 +2497,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "guix8/framedepth",
@@ -1922,7 +2526,13 @@
     "listens"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "guix8/framedock",
@@ -1930,7 +2540,7 @@
    "description": "Performance HUD, colour correction, in-game dock, browser panel and device controls for the Steam Frame (SteamVR overlay)",
    "note": "Wrist dock: performance HUD, colour correction, browser panel, device controls, gaze-following sharpening",
    "license": "MIT",
-   "stars": 18,
+   "stars": 19,
    "pushed_at": "2026-11-26",
    "archived": false,
    "provides": [
@@ -1945,7 +2555,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "hakumaguro/vrcft-steam-frame",
@@ -1966,7 +2582,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Haritan4141/SteamFrame-QuestStyle-VRChat-Bindings",
@@ -1984,7 +2606,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "HresTonoseZ/software-vr-frame-awake",
@@ -2002,7 +2630,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "HresTonoseZ/software-vr-frame-fan",
@@ -2020,7 +2654,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "HresTonoseZ/software-vr-frame-fx",
@@ -2038,7 +2678,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "HresTonoseZ/software-vr-frame-hands",
@@ -2056,7 +2702,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "huntergcook/SquintThru",
@@ -2077,7 +2729,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "HynoR/frame-vrc",
@@ -2095,7 +2753,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "HynoR/frameclash",
@@ -2115,7 +2779,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Inazumanotenshi/Framey-Plugins",
@@ -2135,7 +2805,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "information-redacted/framedragfix",
@@ -2153,7 +2829,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "isaac-ranger/sleepframe",
@@ -2173,7 +2855,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "its-ven/FrameDepth",
@@ -2193,7 +2881,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "jareqpl/steam-frame-fixes",
@@ -2213,7 +2907,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "jfbobier/airframexr-steamframe",
@@ -2231,7 +2931,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "JonahSimon/steam-frame-harness",
@@ -2251,7 +2957,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "josethevrtech/magicshelf-sonic-tiger",
@@ -2271,7 +2983,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "joshmanpro79-create/SteamFrame-Tools",
@@ -2291,7 +3009,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "juanramosjr1/frame-voice",
@@ -2312,7 +3036,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "kallupx/controller-utils",
@@ -2320,7 +3050,7 @@
    "description": "Steam Controller tracking and utilities for the Steam Frame",
    "note": "Tracks the Steam Controller on the headset: laser-pointer navigation and touchpad typing in VR",
    "license": "other",
-   "stars": 56,
+   "stars": 59,
    "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
@@ -2339,7 +3069,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "kayces/valve-steam-frame-45w-pd-6ghz-matrix",
@@ -2357,16 +3093,22 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "kekkodance/cornice",
    "url": "https://github.com/kekkodance/cornice",
-   "description": "Mod manager and SteamOS Settings panel for Steam Frame.",
+   "description": "Unified Mod Manager that brings many Quality-of-Life improvements and fixes to Steam Frame.",
    "note": null,
    "license": "other",
-   "stars": 0,
-   "pushed_at": "2026-12-28",
+   "stars": 32,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -2375,7 +3117,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "kekkodance/frame-fixDACsleep",
@@ -2385,7 +3133,7 @@
    "license": "other",
    "stars": 1,
    "pushed_at": "2026-12-28",
-   "archived": false,
+   "archived": true,
    "provides": [],
    "implements": [],
    "runs_on": null,
@@ -2393,7 +3141,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "kekkodance/frame-passtrue",
@@ -2403,7 +3157,7 @@
    "license": "other",
    "stars": 0,
    "pushed_at": "2026-12-28",
-   "archived": false,
+   "archived": true,
    "provides": [],
    "implements": [],
    "runs_on": null,
@@ -2411,7 +3165,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "kekkodance/frame-SLO",
@@ -2421,7 +3181,7 @@
    "license": "other",
    "stars": 3,
    "pushed_at": "2026-12-28",
-   "archived": false,
+   "archived": true,
    "provides": [],
    "implements": [],
    "runs_on": null,
@@ -2429,7 +3189,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "khvn26/steam-frame-dictation",
@@ -2453,7 +3219,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "KominoVR/frame-passthrough-shortcuts",
@@ -2461,7 +3233,7 @@
    "description": "Controller shortcuts for translucent and opaque passthrough on Steam Frame.",
    "note": "Controller shortcuts for passthrough, including the colour camera module",
    "license": "MIT",
-   "stars": 31,
+   "stars": 32,
    "pushed_at": "2026-11-04",
    "archived": false,
    "provides": [
@@ -2477,7 +3249,13 @@
     "patches"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "konsti219/frame-monado",
@@ -2503,7 +3281,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "konsti219/frame-shell",
@@ -2511,7 +3295,7 @@
    "description": "A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from WayVR and WiVRn.",
    "note": "Standalone shell that replaces SteamVR, on a Frame build of Monado, built from WayVR and WiVRn",
    "license": "GPL-3.0",
-   "stars": 72,
+   "stars": 76,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -2529,7 +3313,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "konsti219/frameeyeosc",
@@ -2549,7 +3339,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": "sasaken1102r/frameeyeosc"
   },
   {
    "repo": "legowerewolf/deck-tailscale",
@@ -2567,7 +3363,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "lhns/steam-frame-nix",
@@ -2593,7 +3395,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "lostpanda85/frame-docs",
@@ -2611,7 +3419,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Lropss/SteamFrame-Advanced-Options",
@@ -2632,7 +3446,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "elliotttate/SteamFrame-Advanced-Options",
+   "fork_source": "elliotttate/SteamFrame-Advanced-Options",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": "elliotttate/SteamFrame-Advanced-Options"
   },
   {
    "repo": "Malorn44/steam-frame-polykey",
@@ -2650,7 +3470,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "marcus-universe/frame-audio-mixer",
@@ -2671,7 +3497,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Mass1milian0/FrameSync",
@@ -2689,7 +3521,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "matteobuscicchio/steamOS-dictation",
@@ -2707,7 +3545,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "MichaelScottsman/LiquidAss-Frame",
@@ -2730,7 +3574,13 @@
     "injects"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "MichaelScottsman/nso-frame-bridge",
@@ -2750,7 +3600,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Minty245/UmeFrame",
@@ -2758,7 +3614,7 @@
    "description": "Hand Tracking for Steam Frame using UmeTrack & MediaPipe",
    "note": "Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link; default model is CC BY-NC",
    "license": "MIT",
-   "stars": 138,
+   "stars": 148,
    "pushed_at": "2026-12-26",
    "archived": false,
    "provides": [
@@ -2774,7 +3630,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "mitch030504/Wiicompiled_VR_Frame",
@@ -2794,7 +3656,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "iChris4/Wiicompiled_VR",
+   "fork_source": "patchzyy/Wiicompiled",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "miyu0-bit/frameeye-helper",
@@ -2815,7 +3683,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "mog422/index-frame-relay",
@@ -2823,7 +3697,7 @@
    "description": "Relay Valve Index controllers to Steam Frame's native SteamVR environment, enabling full headset UI interaction and guardian.",
    "note": null,
    "license": "MIT",
-   "stars": 4,
+   "stars": 6,
    "pushed_at": "2026-11-05",
    "archived": false,
    "provides": [],
@@ -2833,7 +3707,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Molier/openxr-dispatcher-open",
@@ -2853,7 +3733,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Molier/PengVR",
@@ -2871,27 +3757,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
-   "repo": "MrDarkMoon/phone-screen",
-   "url": "https://github.com/MrDarkMoon/phone-screen",
-   "description": "Your real Android phone inside VR on the Steam Frame: tracked by the headset cameras, its motion sensors and selfie camera, with its screen, touches and sound in VR. Self-learning.",
-   "note": "Tracks a real phone with the tracking cameras and shows it in VR",
+   "repo": "MrDarkMoon/real-phone-vr",
+   "url": "https://github.com/MrDarkMoon/real-phone-vr",
+   "description": "Your real Android phone inside VR on the Steam Frame: tracked by six small lights on its screen and its motion sensors, with its apps, touches and sound in VR",
+   "note": null,
    "license": "MIT",
    "stars": 1,
-   "pushed_at": "2026-11-19",
+   "pushed_at": "2026-12-30",
    "archived": false,
-   "provides": [
-    "camera"
-   ],
+   "provides": [],
    "implements": [],
    "runs_on": null,
    "install": null,
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "nailuj05/framemate",
@@ -2899,8 +3795,8 @@
    "description": "Steam Frame Companion App",
    "note": "Phone companion app",
    "license": "GPL-3.0",
-   "stars": 198,
-   "pushed_at": "2026-12-03",
+   "stars": 200,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "tooling"
@@ -2915,7 +3811,13 @@
     "listens"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "NathanKneT/CloudpunkVRevival",
@@ -2923,7 +3825,7 @@
    "description": "Free VR mod for Cloudpunk on PC, with motion controls (SteamVR). Fan-made.",
    "note": null,
    "license": "MIT",
-   "stars": 31,
+   "stars": 30,
    "pushed_at": "2026-12-24",
    "archived": false,
    "provides": [],
@@ -2933,7 +3835,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "NathanKneT/VRTRAKILL",
@@ -2941,7 +3849,7 @@
    "description": "VR mod for ULTRAKILL on the current Steam version, no downgrade. Motion controls, through SteamVR. Continues whateverusername0's VRTRAKILL.",
    "note": null,
    "license": "AGPL-3.0",
-   "stars": 6,
+   "stars": 7,
    "pushed_at": "2026-12-23",
    "archived": false,
    "provides": [],
@@ -2951,7 +3859,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "neitey/OpenXWA-Quest",
@@ -2974,7 +3888,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "nickgkg/FrameCast",
@@ -2997,7 +3917,13 @@
     "autostart"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "nicolas-riera/Quest1-SteamOS",
@@ -3005,8 +3931,8 @@
    "description": "Native SteamOS on the Oculus Quest 1",
    "note": null,
    "license": "other",
-   "stars": 110,
-   "pushed_at": "2026-12-28",
+   "stars": 115,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3015,7 +3941,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Nieko27/Frame-Workshop",
@@ -3035,7 +3967,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "nihas101/steamos-scripts",
@@ -3055,7 +3993,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "NoricForge/frame-sbs-toggle",
@@ -3075,7 +4019,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "ObeseCatLord/Gurumin-Enhanced-Rendering",
@@ -3093,7 +4043,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Oliver-S3/frameassist",
@@ -3114,7 +4070,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "ondorela/steamframe-disc-stream",
@@ -3132,7 +4094,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "oofz/framedesktop",
@@ -3150,7 +4118,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "owca6666/frame-shuttle",
@@ -3168,7 +4142,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "owca6666/wifi-congestion-vr",
@@ -3176,8 +4156,8 @@
    "description": "See, map and fix your Wi-Fi in VR on Steam Frame, and find out why PC streaming stutters",
    "note": null,
    "license": "MIT",
-   "stars": 3,
-   "pushed_at": "2026-12-27",
+   "stars": 4,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3186,7 +4166,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "PhantomRunner127/Reframed",
@@ -3195,7 +4181,7 @@
    "note": null,
    "license": "MIT",
    "stars": 14,
-   "pushed_at": "2026-12-25",
+   "pushed_at": "2026-12-29",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3204,7 +4190,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "phit/video2webxr",
@@ -3224,7 +4216,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "PhoenixSheppy/lhctl",
@@ -3254,7 +4252,13 @@
    ],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Pixelplanet/Pixel-VR-Player",
@@ -3262,8 +4266,8 @@
    "description": "",
    "note": "Native video player: flat, 180 and 360 degree, mono and stereo",
    "license": "MIT",
-   "stars": 14,
-   "pushed_at": "2026-12-28",
+   "stars": 15,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "media"
@@ -3274,7 +4278,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "PodeCaradox/GalaxyFrame",
@@ -3294,7 +4304,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Project-Babble/Babble-Frame-Runtime",
@@ -3302,8 +4318,8 @@
    "description": "Steam Frame Babble Runtime",
    "note": "Eye and mouth expressions on the headset, into VRCFaceTracking",
    "license": "GPL-3.0",
-   "stars": 103,
-   "pushed_at": "2026-12-26",
+   "stars": 109,
+   "pushed_at": "2026-12-28",
    "archived": false,
    "provides": [
     "eyes",
@@ -3319,7 +4335,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Puffy288/steamvr-home-frame",
@@ -3327,7 +4349,7 @@
    "description": "Unofficial, experimental installer for SteamVR Home on Steam Frame. *Created with AI assistance*",
    "note": "Experimental SteamVR Home installer",
    "license": "other",
-   "stars": 3,
+   "stars": 4,
    "pushed_at": "2026-10-25",
    "archived": false,
    "provides": [
@@ -3339,7 +4361,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Rangermike96/steam-frame-audio-fix",
@@ -3359,7 +4387,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "ravngr/3dscan-ArcturusCamera",
@@ -3379,16 +4413,22 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "remotesojourner/frameplayerx",
    "url": "https://github.com/remotesojourner/frameplayerx",
-   "description": "A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.",
+   "description": "A VR video player for the Valve Steam Frame and SteamVR. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs standalone on the Frame, where it plays 8K video smoothly with the display at 120 Hz, or on a Windows or Linux PC through SteamVR, which streams it to the Frame",
    "note": "Native video player: local files and media servers, hardware decode",
    "license": "Apache-2.0",
-   "stars": 198,
-   "pushed_at": "2026-12-28",
+   "stars": 234,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "media"
@@ -3402,7 +4442,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Retr0MrWave/frame-adapter-mac",
@@ -3420,7 +4466,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "royal32/Frame-HEV-Power-Level-SFX",
@@ -3428,7 +4480,7 @@
    "description": "",
    "note": "Double-tap the power button to hear the battery level in the Half-Life HEV suit voice",
    "license": "GPL-3.0",
-   "stars": 27,
+   "stars": 28,
    "pushed_at": "2026-10-06",
    "archived": false,
    "provides": [
@@ -3442,7 +4494,13 @@
     "autostart"
    ],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "rsvr-apps/steam-frame-ssh",
@@ -3460,7 +4518,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Rulez777/FramePicoTracker",
@@ -3468,7 +4532,7 @@
    "description": "Community research handoff for PICO Swift tracking on Steam Frame using onboard Roy. Source, research history and firmware diffs. Full body tracking is not complete.",
    "note": "Research on using PICO body trackers with the Frame",
    "license": "MIT",
-   "stars": 30,
+   "stars": 32,
    "pushed_at": "2026-12-18",
    "archived": false,
    "provides": [
@@ -3486,7 +4550,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "RxVreality/FrameGrab",
@@ -3494,7 +4564,7 @@
    "description": "Play a Switch 2 (or any HDMI source) through a USB capture card on a big screen in the Steam Frame, natively on the headset.",
    "note": null,
    "license": "MIT",
-   "stars": 8,
+   "stars": 9,
    "pushed_at": "2026-12-01",
    "archived": false,
    "provides": [],
@@ -3504,7 +4574,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "RxVreality/fratio",
@@ -3513,7 +4589,7 @@
    "note": null,
    "license": "MIT",
    "stars": 10,
-   "pushed_at": "2026-12-27",
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -3522,7 +4598,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "RxVreality/ocuframe",
@@ -3540,7 +4622,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "RxVreality/Portaballs",
@@ -3558,7 +4646,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "RxVreality/UTMTFTM",
@@ -3582,7 +4676,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "saphid/chromium-webxr-steam-frame",
@@ -3605,7 +4705,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "saphid/frame-control",
@@ -3613,8 +4719,8 @@
    "description": "Frame Control: a free, open-source app for Valve Steam Frame on macOS, Windows, Linux and iPhone. View the headset, install games and apps, transfer files, and manage your Frame.",
    "note": "Cross-platform headset manager over SSH: view, install, files",
    "license": "MIT",
-   "stars": 221,
-   "pushed_at": "2026-12-28",
+   "stars": 227,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "tooling"
@@ -3625,7 +4731,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sasaken1102r/frame-aux-shortcuts",
@@ -3633,7 +4745,7 @@
    "description": "Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands for 1-5 presses and a long press (unofficial) / Steam Frame の aux ボタンのショートカット（非公式）",
    "note": "Shortcuts on the auxiliary buttons",
    "license": "MIT",
-   "stars": 15,
+   "stars": 16,
    "pushed_at": "2026-12-18",
    "archived": false,
    "provides": [
@@ -3648,7 +4760,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sasaken1102r/frame-jp-keyboard",
@@ -3657,7 +4775,7 @@
    "note": "Japanese flick keyboard",
    "license": "MIT",
    "stars": 7,
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "input"
@@ -3668,7 +4786,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sasaken1102r/frame-mic-tuner",
@@ -3692,7 +4816,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sasaken1102r/frame-perf-overlay",
@@ -3700,7 +4830,7 @@
    "description": "Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame 用のパフォーマンス表示オーバーレイ（非公式）",
    "note": "Frame rate, CPU and GPU load, temperatures, power and link overlay",
    "license": "MIT",
-   "stars": 67,
+   "stars": 68,
    "pushed_at": "2026-12-13",
    "archived": false,
    "provides": [
@@ -3715,7 +4845,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sasaken1102r/frameeyeosc",
@@ -3723,7 +4859,7 @@
    "description": "Steam Frame eye tracking for VRChat: gaze, eyelids with widen and squint, pupils from the eye cameras, and optional brows. Sends over OSC, LiveLink or its own VRCFaceTracking module. Fork of konsti219/frameeyeosc.",
    "note": "frameeyeosc fork: gaze, eyelids, pupils over OSC, LiveLink and a VRCFT module",
    "license": "MIT",
-   "stars": 171,
+   "stars": 176,
    "pushed_at": "2026-12-27",
    "archived": false,
    "provides": [
@@ -3740,7 +4876,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "konsti219/frameeyeosc",
+   "fork_source": "konsti219/frameeyeosc",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "seaweeduk/VideoFrameVR",
@@ -3748,8 +4890,8 @@
    "description": "VR video player for Linux and the Steam Frame: smooth 8K HEVC playback, eye-tracked foveated rendering at 120 Hz, passthrough videos, stereo focus for 3D video, and media server integration.",
    "note": "Native video player with hardware decode and eye-tracked foveated rendering",
    "license": "GPL-3.0",
-   "stars": 79,
-   "pushed_at": "2026-12-28",
+   "stars": 82,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "media"
@@ -3763,7 +4905,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sframelab/frame-hands",
@@ -3784,7 +4932,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Shark1nat0r/frame-eyecal",
@@ -3792,8 +4946,8 @@
    "description": "Eye tracking calibration and accuracy test for the Steam Frame",
    "note": "Eye-tracking calibration by hand, and an accuracy test",
    "license": "MIT",
-   "stars": 41,
-   "pushed_at": "2026-12-26",
+   "stars": 43,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "eyes",
@@ -3810,7 +4964,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "ShigemoriYuuya/roy-controller-finger-smoother",
@@ -3828,7 +4988,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "ShigemoriYuuya/roy-finger-tracking-research",
@@ -3846,7 +5012,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "simplysanatori/AzaharVR",
@@ -3854,8 +5026,8 @@
    "description": "Azahar 3DS (DS, GBA, and GB/GBC) emulator with improved CitraVR's 6DoF VR modes, running natively on the Steam Frame (with PCVR and Quest support)",
    "note": "Azahar 3DS emulator with CitraVR's VR modes, native ARM64 on the headset",
    "license": "GPL-3.0",
-   "stars": 25,
-   "pushed_at": "2026-12-28",
+   "stars": 26,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "game"
@@ -3869,7 +5041,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "simplysanatori/moonlight-xr-lepton",
@@ -3889,7 +5067,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "Gilleece/moonlight-android-xr",
+   "fork_source": "moonlight-stream/moonlight-android",
+   "separate_project": false,
+   "maintained": "archived",
+   "listed_under": null
   },
   {
    "repo": "simplysanatori/moonlight-xr-steam-frame",
@@ -3912,7 +5096,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "moonlight-stream/moonlight-qt",
+   "fork_source": "moonlight-stream/moonlight-qt",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "sirrenderstudios/Lainframe",
@@ -3920,7 +5110,7 @@
    "description": "Lain Iwakura (Serial Experiments Lain) as a companion on the Valve Steam Frame's Steam menu, plus 'The Wired': a live rainy skybox. Unofficial, non-commercial fan project.",
    "note": "A character companion in the Steam menu",
    "license": "other",
-   "stars": 0,
+   "stars": 1,
    "pushed_at": "2026-10-31",
    "archived": false,
    "provides": [
@@ -3932,7 +5122,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
+  },
+  {
+   "repo": "snowbowls/mapmule",
+   "url": "https://github.com/snowbowls/mapmule",
+   "description": "Carries your Beat Saber maps between your Windows PC and your Steam Frame, both ways.",
+   "note": null,
+   "license": "MIT",
+   "stars": 0,
+   "pushed_at": "2026-12-31",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SolacianAllie/SplinterFrame",
@@ -3950,7 +5170,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SPD13/CitraVR-steam-frame",
@@ -3958,7 +5184,7 @@
    "description": "Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.",
    "note": "CitraVR, the 3DS emulator with VR modes, ported to the Steam Frame",
    "license": "GPL-3.0",
-   "stars": 30,
+   "stars": 31,
    "pushed_at": "2026-10-13",
    "archived": false,
    "provides": [
@@ -3970,7 +5196,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "amwatson/CitraVR",
+   "fork_source": "amwatson/CitraVR",
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "SpeedBreakerProject/speedbreaker",
@@ -3978,8 +5210,8 @@
    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Most Wanted (2005): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus Windows and Android betas (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 788,
-   "pushed_at": "2026-12-26",
+   "stars": 794,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "game"
@@ -3992,7 +5224,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SpeedBreakerProject/speedbreaker-carbon",
@@ -4000,8 +5238,8 @@
    "description": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus a Windows beta (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
    "note": null,
    "license": "GPL-3.0",
-   "stars": 94,
-   "pushed_at": "2026-12-05",
+   "stars": 93,
+   "pushed_at": "2026-12-29",
    "archived": false,
    "provides": [
     "game"
@@ -4012,7 +5250,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Spencer0187/steam-frame-0999-dongle-research",
@@ -4030,7 +5274,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "spoopyghosty0/frameport",
@@ -4038,7 +5288,7 @@
    "description": "Port games to work with the Steam Frame",
    "note": "Installs and patches games to run on the headset",
    "license": "GPL-3.0",
-   "stars": 334,
+   "stars": 337,
    "pushed_at": "2026-12-13",
    "archived": false,
    "provides": [
@@ -4057,7 +5307,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "spyjacob/steam-frame-chroma-key",
@@ -4078,7 +5334,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "spyjacob/steam-frame-hand-tracking",
@@ -4102,7 +5364,13 @@
     "cameras"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SteamFramelyHomebrew/framely",
@@ -4122,7 +5390,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SteamLuaTools/SteamLuaTools",
@@ -4140,7 +5414,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SteffanDonal/SRanipatch",
@@ -4148,7 +5428,7 @@
    "description": "Unofficial SRanipal runtime for the VIVE Facial Tracker & VRCFT on Windows and Steam Frame",
    "note": "VIVE Facial Tracker on the headset, into VRCFaceTracking, without the SRanipal SDK",
    "license": null,
-   "stars": 7,
+   "stars": 8,
    "pushed_at": "2026-11-17",
    "archived": false,
    "provides": [
@@ -4172,7 +5452,13 @@
    ],
    "touches": null,
    "touches_from": null,
-   "source": "manifest"
+   "source": "manifest",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "SteffanDonal/steam-frame-stuff",
@@ -4192,7 +5478,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "SULSTERMINATOR/BotW-BetterVR",
@@ -4212,7 +5504,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "Crementif/BotW-BetterVR",
+   "fork_source": "Crementif/BotW-BetterVR",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "superpaiku/plusmenu-settings",
@@ -4232,7 +5530,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
+  },
+  {
+   "repo": "system-vr/PyrolinkVR",
+   "url": "https://github.com/system-vr/PyrolinkVR",
+   "description": "Low-latency PC-VR over Wi-Fi to standalone headsets, with a GPU wavelet codec (Pyrowave) tuned for aggressive eye-tracked foveation.",
+   "note": null,
+   "license": "MIT",
+   "stars": 5,
+   "pushed_at": "2026-12-30",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "TaiKeid/steam-frame-full-keyboard",
@@ -4240,8 +5568,8 @@
    "description": "Steam Frame keyboard: full-size replacement for the built-in VR keyboard. Ctrl, Alt, F-keys, swipe typing, dictation, and 47 languages.",
    "note": "Full-size replacement for the built-in VR keyboard, with on-device dictation",
    "license": "other",
-   "stars": 157,
-   "pushed_at": "2026-12-26",
+   "stars": 159,
+   "pushed_at": "2026-12-31",
    "archived": false,
    "provides": [
     "input",
@@ -4256,7 +5584,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "TakeyaSaito/frame-remote",
@@ -4274,7 +5608,37 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
+  },
+  {
+   "repo": "Tamayura707/steam-frame-6ghz-softap-fix",
+   "url": "https://github.com/Tamayura707/steam-frame-6ghz-softap-fix",
+   "description": "An unofficial investigation and workaround for Steam Frame 6 GHz wireless adapter connection failures caused by a softapmanager busy loop.",
+   "note": null,
+   "license": "other",
+   "stars": 0,
+   "pushed_at": "2026-12-29",
+   "archived": false,
+   "provides": [],
+   "implements": [],
+   "runs_on": null,
+   "install": null,
+   "tested": [],
+   "touches": null,
+   "touches_from": null,
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "techieyann/frame-voice",
@@ -4300,7 +5664,13 @@
     "mic"
    ],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "thejerf/baijiSteamVR",
@@ -4320,7 +5690,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "iChris4/dolphinXR",
+   "fork_source": "dolphin-emu/dolphin",
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "thunderheronight/splat-workshop",
@@ -4341,7 +5717,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "Toastconcern/FrameStudio",
@@ -4349,7 +5731,7 @@
    "description": "Custom environment creator and render for the Steam Frame (SteamOS ARM64)",
    "note": "Custom environments",
    "license": "AGPL-3.0",
-   "stars": 37,
+   "stars": 39,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
@@ -4366,7 +5748,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "TobseF/CozyMarbles-VR-Mod",
@@ -4384,7 +5772,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "tovakai/frametop",
@@ -4404,7 +5798,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "Frametop/frametop",
+   "fork_source": "Frametop/frametop",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": "Frametop/frametop"
   },
   {
    "repo": "tpmullan/steam-frame-android",
@@ -4429,7 +5829,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "travelerdev/frameloader",
@@ -4437,7 +5843,7 @@
    "description": "Frameloader is a drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.",
    "note": "Sideloads APKs and Linux apps",
    "license": "MIT",
-   "stars": 29,
+   "stars": 30,
    "pushed_at": "2026-12-17",
    "archived": false,
    "provides": [
@@ -4449,7 +5855,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "turboncelucionce/steam-frame-drawing-tablet",
@@ -4467,7 +5879,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "TylerK26/framewall",
@@ -4485,12 +5903,18 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Ultraman287/3t",
    "url": "https://github.com/Ultraman287/3t",
-   "description": "3T (sounds like 3D): an unofficial, eye-tracked T3 Code client for the Steam Frame, written in Blood.",
+   "description": "3T: an unofficial, eye-tracked T3 Code client for the Steam Frame, written in Blood.",
    "note": null,
    "license": "MIT",
    "stars": 0,
@@ -4503,7 +5927,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "uxandy/frame-input",
@@ -4523,7 +5953,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "vaclavik-xyz/frame-iphone",
@@ -4541,7 +5977,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "vaclavik-xyz/stream-frame",
@@ -4550,7 +5992,7 @@
    "note": null,
    "license": "MIT",
    "stars": 0,
-   "pushed_at": "2026-11-01",
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [],
    "implements": [],
@@ -4559,7 +6001,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Vamprigamer005/Babble-Frame-Runtime",
@@ -4580,7 +6028,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": true,
+   "fork_of": "Project-Babble/Babble-Frame-Runtime",
+   "fork_source": "Project-Babble/Babble-Frame-Runtime",
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": "Project-Babble/Babble-Frame-Runtime"
   },
   {
    "repo": "verified-real/audioshield-steam-frame-fix",
@@ -4598,7 +6052,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "vesper8/Quest2Frame",
@@ -4618,7 +6078,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "quiet",
+   "listed_under": null
   },
   {
    "repo": "VioletTides/KnockThru",
@@ -4643,7 +6109,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "wassan0330/frame-finger-correction",
@@ -4666,7 +6138,13 @@
     "injects"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "wayvr-org/wayvr",
@@ -4674,8 +6152,8 @@
    "description": "Your way to enjoy VR on Linux, incl. Frame. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.",
    "note": "Wayland and X11 windows in VR",
    "license": "GPL-3.0",
-   "stars": 1576,
-   "pushed_at": "2026-12-27",
+   "stars": 1582,
+   "pushed_at": "2026-12-30",
    "archived": false,
    "provides": [
     "desktop",
@@ -4687,7 +6165,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "wazooda/cockpit-portal",
@@ -4708,7 +6192,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "WilliamJizh/chromium-frame",
@@ -4726,7 +6216,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "WiVRn/WiVRn",
@@ -4734,7 +6230,7 @@
    "description": "The Linux OpenXR streaming application to standalone headsets",
    "note": "OpenXR streaming from a Linux PC",
    "license": "GPL-3.0",
-   "stars": 1966,
+   "stars": 1971,
    "pushed_at": "2026-12-20",
    "archived": false,
    "provides": [
@@ -4746,7 +6242,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "Wurby/sideframe",
@@ -4764,7 +6266,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "xhuytox/scrcpy4Frame",
@@ -4772,7 +6280,7 @@
    "description": "scrcpy wrapper for Steam Frame",
    "note": "Android phone mirroring in VR",
    "license": "MIT",
-   "stars": 29,
+   "stars": 30,
    "pushed_at": "2026-11-08",
    "archived": false,
    "provides": [
@@ -4784,7 +6292,13 @@
    "tested": [],
    "touches": [],
    "touches_from": "catalog 2026-12-17",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "yellkell/frameplayer",
@@ -4807,7 +6321,13 @@
     "internet"
    ],
    "touches_from": "catalog 2026-12-21",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "zipleen/screenpane",
@@ -4825,7 +6345,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "ZoliSoft/FrameWork",
@@ -4850,7 +6376,13 @@
     "injects"
    ],
    "touches_from": "catalog 2026-12-28",
-   "source": "curated"
+   "source": "curated",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   },
   {
    "repo": "zymooll/steam-frame-uu",
@@ -4868,7 +6400,13 @@
    "tested": [],
    "touches": null,
    "touches_from": null,
-   "source": "topic"
+   "source": "topic",
+   "fork": false,
+   "fork_of": null,
+   "fork_source": null,
+   "separate_project": false,
+   "maintained": "active",
+   "listed_under": null
   }
  ]
 }

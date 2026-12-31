@@ -3,11 +3,95 @@
  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes</id>
  <title>Steam Frame community software catalog: what changed</title>
  <subtitle>Projects that arrived, left, were archived, moved section, published a steam-frame.yml, or moved by many stars.</subtitle>
- <updated>2026-12-31T05:00:00Z</updated>
+ <updated>2026-12-31T05:41:03Z</updated>
  <link href="https://github.com/frame-commons/catalog/blob/main/CHANGES.md" rel="alternate" type="text/html" />
  <link href="https://raw.githubusercontent.com/frame-commons/catalog/main/changes.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>frame-commons catalog</name>
  </author>
  <rights>CC0 1.0</rights>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/tamayura707/steam-frame-6ghz-softap-fix</id>
+  <title>Tamayura707/steam-frame-6ghz-softap-fix: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/Tamayura707/steam-frame-6ghz-softap-fix" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: An unofficial investigation and workaround for Steam Frame 6 GHz wireless adapter connection failures caused by a softapmanager busy loop; in Not sorted yet.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/system-vr/pyrolinkvr</id>
+  <title>system-vr/PyrolinkVR: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/system-vr/PyrolinkVR" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: Low-latency PC-VR over Wi-Fi to standalone headsets, with a GPU wavelet codec (Pyrowave) tuned for aggressive eye-tracked foveation; in Not sorted yet.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/snowbowls/mapmule</id>
+  <title>snowbowls/mapmule: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/snowbowls/mapmule" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: Carries your Beat Saber maps between your Windows PC and your Steam Frame, both ways; in Not sorted yet.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/mrdarkmoon/real-phone-vr</id>
+  <title>MrDarkMoon/real-phone-vr: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/MrDarkMoon/real-phone-vr" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: Your real Android phone inside VR on the Steam Frame: tracked by six small lights on its screen and its motion sensors, with its apps, touches and sound in VR; in Not sorted yet.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/mrdarkmoon/phone-screen</id>
+  <title>MrDarkMoon/phone-screen: left the catalog</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/MrDarkMoon/phone-screen" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. Left the catalog: no longer found on GitHub (deleted, renamed, made private or untagged).</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/kekkodance/frame-slo</id>
+  <title>kekkodance/frame-SLO: archived</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/kekkodance/frame-SLO" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. Archived by its owner.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/kekkodance/frame-passtrue</id>
+  <title>kekkodance/frame-passtrue: archived</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/kekkodance/frame-passtrue" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. Archived by its owner.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/kekkodance/frame-fixdacsleep</id>
+  <title>kekkodance/frame-fixDACsleep: archived</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/kekkodance/frame-fixDACsleep" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. Archived by its owner.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/kekkodance/cornice</id>
+  <title>kekkodance/cornice: +32 stars</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/kekkodance/cornice" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. Stars: 0 → 32 (+32).</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/fengmang06-boop/usb-socket-gauge</id>
+  <title>fengmang06-boop/usb-socket-gauge: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/fengmang06-boop/usb-socket-gauge" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: Printable USB extension socket gauge and adjustable mount fit calculator. Works offline; in Not sorted yet.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/bloodshedromance/media-assembly-tools</id>
+  <title>BloodshedRomance/media-assembly-tools: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/BloodshedRomance/media-assembly-tools" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: Turn Steam Frame game recordings (.m4s chunks) into one MP4 or MOV, without re-encoding. Also joins split video clips with FFmpeg; in Not sorted yet.</summary>
+ </entry>
+ <entry>
+  <id>tag:github.com,2026-11-01:frame-commons/catalog/changes/2026-W53/alferiko/frameoblack</id>
+  <title>alferiko/FrameOBlack: new in Not sorted yet</title>
+  <updated>2026-12-31T05:41:03Z</updated>
+  <link href="https://github.com/alferiko/FrameOBlack" rel="alternate" />
+  <summary type="text">Week of 2026-12-28. New: Adaptive contrast for Valve Steam Frame. Get deeper blacks in dark VR scenes with automatic LCD backlight control and a SteamVR overlay. Адаптивный контраст и управление подсветкой Steam Frame. RU / EN; in Not sorted yet.</summary>
+ </entry>
 </feed>

@@ -1,4 +1,176 @@
 {
  "started": "2026-12-31T05:00:00Z",
- "weeks": []
+ "weeks": [
+  {
+   "week": "2026-W53",
+   "monday": "2026-12-28",
+   "entries": [
+    {
+     "repo": "alferiko/FrameOBlack",
+     "url": "https://github.com/alferiko/FrameOBlack",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "Adaptive contrast for Valve Steam Frame. Get deeper blacks in dark VR scenes with automatic LCD backlight control and a SteamVR overlay. Адаптивный контраст и управление подсветкой Steam Frame. RU / EN.",
+       "manifest": false,
+       "stars": 0
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "BloodshedRomance/media-assembly-tools",
+     "url": "https://github.com/BloodshedRomance/media-assembly-tools",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "Turn Steam Frame game recordings (.m4s chunks) into one MP4 or MOV, without re-encoding. Also joins split video clips with FFmpeg.",
+       "manifest": false,
+       "stars": 0
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "fengmang06-boop/usb-socket-gauge",
+     "url": "https://github.com/fengmang06-boop/usb-socket-gauge",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "Printable USB extension socket gauge and adjustable mount fit calculator. Works offline.",
+       "manifest": false,
+       "stars": 0
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "kekkodance/cornice",
+     "url": "https://github.com/kekkodance/cornice",
+     "facts": [
+      {
+       "kind": "stars",
+       "from": 0,
+       "to": 32
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "kekkodance/frame-fixDACsleep",
+     "url": "https://github.com/kekkodance/frame-fixDACsleep",
+     "facts": [
+      {
+       "kind": "archived"
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "kekkodance/frame-passtrue",
+     "url": "https://github.com/kekkodance/frame-passtrue",
+     "facts": [
+      {
+       "kind": "archived"
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "kekkodance/frame-SLO",
+     "url": "https://github.com/kekkodance/frame-SLO",
+     "facts": [
+      {
+       "kind": "archived"
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "MrDarkMoon/phone-screen",
+     "url": "https://github.com/MrDarkMoon/phone-screen",
+     "facts": [
+      {
+       "kind": "removed",
+       "reason": "gone"
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "MrDarkMoon/real-phone-vr",
+     "url": "https://github.com/MrDarkMoon/real-phone-vr",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "Your real Android phone inside VR on the Steam Frame: tracked by six small lights on its screen and its motion sensors, with its apps, touches and sound in VR",
+       "manifest": false,
+       "stars": 1
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "snowbowls/mapmule",
+     "url": "https://github.com/snowbowls/mapmule",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "Carries your Beat Saber maps between your Windows PC and your Steam Frame, both ways.",
+       "manifest": false,
+       "stars": 0
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "system-vr/PyrolinkVR",
+     "url": "https://github.com/system-vr/PyrolinkVR",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "Low-latency PC-VR over Wi-Fi to standalone headsets, with a GPU wavelet codec (Pyrowave) tuned for aggressive eye-tracked foveation.",
+       "manifest": false,
+       "stars": 5
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    },
+    {
+     "repo": "Tamayura707/steam-frame-6ghz-softap-fix",
+     "url": "https://github.com/Tamayura707/steam-frame-6ghz-softap-fix",
+     "facts": [
+      {
+       "kind": "added",
+       "sections": [
+        "Not sorted yet"
+       ],
+       "what": "An unofficial investigation and workaround for Steam Frame 6 GHz wireless adapter connection failures caused by a softapmanager busy loop.",
+       "manifest": false,
+       "stars": 0
+      }
+     ],
+     "updated": "2026-12-31T05:41:03Z"
+    }
+   ]
+  }
+ ]
 }
